@@ -89,6 +89,8 @@ Leave either list empty to disable that direction. Each side can contain a diffe
 
 ## Action layouts
 
+![Six examples showing both drag directions, square and rounded full-height corners, inset spacing, and four actions on a single side](https://raw.githubusercontent.com/Anurag-Dubey12/animated_swipe/main/docs/media/layout-options.png)
+
 ### Full-height
 
 Use the default `actionInsets: EdgeInsets.zero` to fill the height of the row. Set `cornerRadius: 0` for square corners or pass a radius of your choice.
@@ -106,11 +108,26 @@ const insetSwipe = SwipeConfiguration(
 );
 ```
 
-Pass `configuration: insetSwipe` and `cornerRadius: 16` to `SwipeableListItem`. On each action, use `label`, `icon`, or `customWidget` to define its content. Set `backgroundColor` and `foregroundColor` independently for each action.
+Pass `configuration: insetSwipe` and `cornerRadius: 16` to `SwipeableListItem`.
+
+## Action content and colors
+
+![Archive and Delete buttons rendered as text only, icon only, icon with text, and custom pill widgets](https://raw.githubusercontent.com/Anurag-Dubey12/animated_swipe/main/docs/media/content-options.png)
+
+| Design | Set on `SwipeAction` |
+| --- | --- |
+| Text only | `label` |
+| Icon only | `icon` and a localized `semanticLabel` |
+| Icon and text | `icon` and `label` |
+| Custom design | `customWidget` and a localized `semanticLabel` |
+
+Set `backgroundColor` and `foregroundColor` for each action. For finer control, use `labelStyle` for the built-in text and `borderRadius` to round an individual button independently of the panel.
 
 ## Full swipe and settling
 
 Keep `enableFullSwipeLeft` or `enableFullSwipeRight` enabled to let a full swipe trigger an action. Set `isPrimary: true` on the intended action. The first visible action is used when none is marked primary. The action fires after the exit animation. Remove the row in the callback to dismiss it, or keep it in the list and the row will close.
+
+![Keyboard action menu opened without swiping, alongside a deep drag in which Delete expands across the exposed panel](https://raw.githubusercontent.com/Anurag-Dubey12/animated_swipe/main/docs/media/interaction-options.png)
 
 | Setting | What it controls |
 | --- | --- |
@@ -119,7 +136,12 @@ Keep `enableFullSwipeLeft` or `enableFullSwipeRight` enabled to let a full swipe
 | `fullSwipeVelocityThreshold` | Let a fast flick commit once the row is halfway open and the current drag has moved it outward by at least 15% of its width. |
 | `onFullSwipeLeft` and `onFullSwipeRight` | Override the primary callback on the corresponding full swipe. |
 | `snapDuration`, `snapCurve`, and `useSpringPhysics` | Tune the settle animation. With spring physics enabled, use `springResponse` and `springDamping`. |
-| `enableHaptics` and `SwipeAction.enableHaptic` | Control haptics for the row and for individual action taps. |
+
+## Haptics
+
+Set `SwipeConfiguration(enableHaptics: false)` to turn off all swipe and tap feedback for a row. Set `SwipeAction(enableHaptic: false, …)` on an individual action to silence its tap feedback. The demo's haptics toggle switches between the vibration and phone icons.
+
+![The example app toolbar shows a vibration icon when haptics are on and a phone icon when they are off](https://raw.githubusercontent.com/Anurag-Dubey12/animated_swipe/main/docs/media/haptics-options.png)
 
 ## Coordinate open rows
 
@@ -133,6 +155,8 @@ Screen readers can invoke a row's actions while its panel is closed. Set `SwipeA
 
 ## Demo app and API
 
-The inbox demo includes both layouts, content choices for labels and icons, a corner-radius control, and a haptics toggle. [Demo source](https://github.com/Anurag-Dubey12/animated_swipe/tree/main/example) · [API reference](https://pub.dev/documentation/echo_animated_swipe/latest/)
+The inbox demo includes both layouts, all four content styles, a corner-radius control, and a haptics toggle. [Demo source](https://github.com/Anurag-Dubey12/animated_swipe/tree/main/example)
+
+See every option and its default in the [configuration reference](https://github.com/Anurag-Dubey12/animated_swipe/blob/main/docs/configuration.md) and browse classes in the [API reference](https://pub.dev/documentation/echo_animated_swipe/latest/).
 
 MIT licensed. [License](https://github.com/Anurag-Dubey12/animated_swipe/blob/main/LICENSE)
