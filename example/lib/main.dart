@@ -276,6 +276,29 @@ class _MailInboxPageState extends State<MailInboxPage> {
             controller: _controller,
             itemHeight: 80,
             cornerRadius: _cornerRadius,
+            confirmFullSwipe: (direction) async {
+              if (_insetActions || direction != SwipeDirection.left) {
+                return true;
+              }
+              return await showDialog<bool>(
+                    context: context,
+                    builder: (context) => AlertDialog(
+                      title: const Text('Delete message?'),
+                      content: Text(msg.subject),
+                      actions: [
+                        TextButton(
+                          onPressed: () => Navigator.pop(context, false),
+                          child: const Text('Cancel'),
+                        ),
+                        FilledButton(
+                          onPressed: () => Navigator.pop(context, true),
+                          child: const Text('Delete'),
+                        ),
+                      ],
+                    ),
+                  ) ??
+                  false;
+            },
             leftActions: _insetActions
                 ? [
                     _action(
@@ -330,7 +353,11 @@ class _MailInboxPageState extends State<MailInboxPage> {
                   ? const EdgeInsets.symmetric(horizontal: 8, vertical: 12)
                   : EdgeInsets.zero,
             ),
-            child: _MailTile(message: msg),
+            child: _MailTile(
+              message: msg,
+              onShowActions: () =>
+                  _controller.open(msg.id, direction: SwipeDirection.left),
+            ),
           );
         },
       ),
@@ -339,9 +366,10 @@ class _MailInboxPageState extends State<MailInboxPage> {
 }
 
 class _MailTile extends StatelessWidget {
-  const _MailTile({required this.message});
+  const _MailTile({required this.message, required this.onShowActions});
 
   final MailMessage message;
+  final VoidCallback onShowActions;
 
   @override
   Widget build(BuildContext context) {
@@ -408,6 +436,11 @@ class _MailTile extends StatelessWidget {
                 ),
               ],
             ),
+          ),
+          IconButton(
+            onPressed: onShowActions,
+            icon: const Icon(Icons.more_horiz),
+            tooltip: 'Show message actions',
           ),
         ],
       ),

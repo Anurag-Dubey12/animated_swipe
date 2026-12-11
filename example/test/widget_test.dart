@@ -11,6 +11,26 @@ void main() {
     expect(find.text('Inbox'), findsOneWidget);
   });
 
+  testWidgets('a row can reveal actions and cancel a full-swipe delete', (
+    tester,
+  ) async {
+    await tester.pumpWidget(const AnimatedSwipeExampleApp());
+    final row = find.byKey(const ValueKey('msg_0'));
+    await tester.tap(find.byTooltip('Show message actions').first);
+    await tester.pumpAndSettle();
+    expect(find.byKey(const ValueKey('delete_msg_0')), findsOneWidget);
+
+    await tester.tap(find.byTooltip('Close all'));
+    await tester.pumpAndSettle();
+    await tester.drag(row, const Offset(-620, 0));
+    await tester.pumpAndSettle();
+    expect(find.text('Delete message?'), findsOneWidget);
+    await tester.tap(find.text('Cancel'));
+    await tester.pumpAndSettle();
+    expect(row, findsOneWidget);
+    expect(find.byKey(const ValueKey('delete_msg_0')), findsNothing);
+  });
+
   testWidgets('demo controls change both sides and toggle haptics', (
     tester,
   ) async {

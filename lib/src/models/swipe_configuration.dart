@@ -18,6 +18,13 @@ class SwipeConfiguration {
   /// Range: 0.0–1.0. Default: 0.70. The trigger stays past the open panel.
   final double fullSwipeThreshold;
 
+  /// Fraction of row width where the primary action starts expanding.
+  ///
+  /// The animation starts beyond the resting panel. This setting only changes
+  /// the visual transition. `fullSwipeThreshold` controls distance-based
+  /// activation.
+  final double takeoverThreshold;
+
   /// Opening velocity in pixels per second that can trigger a full swipe
   /// once the row is halfway open and this drag has moved it outward by at
   /// least 15% of the row width.
@@ -97,6 +104,7 @@ class SwipeConfiguration {
   const SwipeConfiguration({
     this.actionRevealThreshold = SwipeConstants.defaultRevealThreshold,
     this.fullSwipeThreshold = SwipeConstants.defaultFullSwipeThreshold,
+    this.takeoverThreshold = SwipeConstants.takeoverThreshold,
     this.fullSwipeVelocityThreshold =
         SwipeConstants.defaultFullSwipeVelocityThreshold,
     this.gestureHorizontalBias = SwipeConstants.defaultHorizontalBias,
@@ -118,6 +126,7 @@ class SwipeConfiguration {
     this.actionInsets = EdgeInsets.zero,
   }) : assert(actionRevealThreshold >= 0 && actionRevealThreshold <= 1),
        assert(fullSwipeThreshold >= 0 && fullSwipeThreshold <= 1),
+       assert(takeoverThreshold >= 0 && takeoverThreshold <= 1),
        assert(fullSwipeVelocityThreshold > 0),
        assert(gestureHorizontalBias > 0),
        assert(gestureStartThreshold >= 0),

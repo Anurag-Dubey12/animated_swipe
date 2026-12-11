@@ -1,9 +1,10 @@
+import 'dart:async';
 import 'dart:math' as math;
 
 import 'package:flutter/gestures.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter/semantics.dart';
 import 'package:flutter/services.dart';
+import 'package:flutter/widgets.dart';
 
 import '../controller/swipe_controller.dart';
 import '../gestures/swipe_gesture_recognizer.dart';
@@ -13,6 +14,7 @@ import '../models/swipe_configuration.dart';
 import '../models/swipe_item_state.dart';
 import '../physics/swipe_physics.dart';
 import '../utils/swipe_constants.dart';
+import 'swipe_action_menu.dart';
 import 'swipe_action_panel.dart';
 
 /// Reveals action buttons as the foreground child is dragged horizontally.
@@ -31,6 +33,12 @@ class SwipeableListItem extends StatefulWidget {
   /// Actions revealed by a left-to-right drag, on the left edge.
   final List<SwipeAction> rightActions;
 
+  /// Actions revealed on the leading edge in the ambient text direction.
+  final List<SwipeAction> startActions;
+
+  /// Actions revealed on the trailing edge in the ambient text direction.
+  final List<SwipeAction> endActions;
+
   final SwipeController? controller;
   final SwipeConfiguration configuration;
 
@@ -43,6 +51,12 @@ class SwipeableListItem extends StatefulWidget {
   /// Overrides the primary action callback for a left-to-right full swipe.
   final VoidCallback? onFullSwipeRight;
 
+  /// Approves a pending full swipe before the exit animation and action.
+  ///
+  /// Receives the physical drag direction. Returning false closes the row.
+  /// A new drag or action tap is blocked while the decision is pending.
+  final FutureOr<bool> Function(SwipeDirection direction)? confirmFullSwipe;
+
   final bool enabled;
 
   /// Radius of the panel's outer corners. Defaults to 12 logical pixels.
@@ -54,11 +68,14 @@ class SwipeableListItem extends StatefulWidget {
     required this.child,
     this.leftActions = const [],
     this.rightActions = const [],
+    this.startActions = const [],
+    this.endActions = const [],
     this.controller,
     this.configuration = const SwipeConfiguration.defaults(),
     this.itemHeight,
     this.onFullSwipeLeft,
     this.onFullSwipeRight,
+    this.confirmFullSwipe,
     this.enabled = true,
     this.cornerRadius = 12.0,
   }) : assert(cornerRadius >= 0);
@@ -74,7 +91,9 @@ class _SwipeableListItemState extends State<SwipeableListItem>
   late final AnimationController _animation;
 
   ScrollPosition? _scrollPosition;
+  TextDirection? _textDirection;
   SwipeOpenState? _animationTarget;
+  bool _openingAcrossSides = false;
   int _animationRevision = 0;
   bool _dragActive = false;
   bool _showKeyboardFocus = false;
@@ -91,12 +110,23 @@ class _SwipeableListItemState extends State<SwipeableListItem>
     _animation = AnimationController.unbounded(vsync: this)
       ..addListener(_onAnimationTick);
     _state.addListener(_onCloseRequested);
-    widget.controller?.register(widget.itemId, _state);
+    _registerController();
   }
+
+  void _registerController() =>
+      widget.controller?.register(widget.itemId, _state, onOpen: _open);
 
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
+    final direction = Directionality.maybeOf(context) ?? TextDirection.ltr;
+    final previousDirection = _textDirection;
+    _textDirection = direction;
+    if (previousDirection != null &&
+        previousDirection != direction &&
+        (widget.startActions.isNotEmpty || widget.endActions.isNotEmpty)) {
+      _requestClose();
+    }
     final position = Scrollable.maybeOf(context, axis: Axis.vertical)?.position;
     if (_scrollPosition == position) return;
     _scrollPosition?.isScrollingNotifier.removeListener(_onScrollChanged);
@@ -110,7 +140,7 @@ class _SwipeableListItemState extends State<SwipeableListItem>
     final changedItem = oldWidget.itemId != widget.itemId;
     if (changedItem || oldWidget.controller != widget.controller) {
       oldWidget.controller?.unregister(oldWidget.itemId);
-      widget.controller?.register(widget.itemId, _state);
+      _registerController();
     }
     if (changedItem) {
       _dragActive = false;
@@ -118,7 +148,9 @@ class _SwipeableListItemState extends State<SwipeableListItem>
       _state.value = const SwipeItemState.closed();
     } else if (!widget.enabled ||
         (_state.value.activeDirection != SwipeDirection.none &&
-            !_canDrag(_state.value.activeDirection))) {
+            (!_canDrag(_state.value.activeDirection) ||
+                (_state.value.isFullSwiping &&
+                    !_canCommit(_state.value.activeDirection))))) {
       _requestClose();
     }
   }
@@ -133,19 +165,29 @@ class _SwipeableListItemState extends State<SwipeableListItem>
     super.dispose();
   }
 
-  List<SwipeAction> _actionsFor(SwipeDirection direction) =>
-      direction == SwipeDirection.right
-      ? widget.rightActions
-      : widget.leftActions;
+  List<SwipeAction> _actionsFor(SwipeDirection direction) {
+    final rtl = _textDirection == TextDirection.rtl;
+    return switch (direction) {
+      SwipeDirection.left =>
+        widget.leftActions.isNotEmpty
+            ? widget.leftActions
+            : (rtl ? widget.startActions : widget.endActions),
+      SwipeDirection.right =>
+        widget.rightActions.isNotEmpty
+            ? widget.rightActions
+            : (rtl ? widget.endActions : widget.startActions),
+      SwipeDirection.none => const [],
+    };
+  }
 
   bool _canDrag(SwipeDirection direction) {
     return switch (direction) {
       SwipeDirection.left =>
         _config.enableLeftActions &&
-            widget.leftActions.any((action) => action.flex > 0),
+            _actionsFor(direction).any((action) => action.flex > 0),
       SwipeDirection.right =>
         _config.enableRightActions &&
-            widget.rightActions.any((action) => action.flex > 0),
+            _actionsFor(direction).any((action) => action.flex > 0),
       SwipeDirection.none => false,
     };
   }
@@ -312,7 +354,12 @@ class _SwipeableListItemState extends State<SwipeableListItem>
     );
 
     if (target.isInfinite) {
-      _commit(direction, velocity);
+      final confirm = widget.confirmFullSwipe;
+      if (confirm == null) {
+        _commit(direction, velocity);
+      } else {
+        unawaited(_confirmAndCommit(direction, velocity, confirm));
+      }
       return;
     }
 
@@ -329,6 +376,30 @@ class _SwipeableListItemState extends State<SwipeableListItem>
     if (_dragActive) _requestClose();
   }
 
+  bool _open(SwipeDirection direction) {
+    if (!widget.enabled || _state.value.isFullSwiping || !_canDrag(direction)) {
+      return false;
+    }
+    final renderObject = context.findRenderObject();
+    if (renderObject is! RenderBox || !renderObject.hasSize) return false;
+    final rowWidth = renderObject.size.width;
+    final width = _openWidth(direction, rowWidth);
+    if (width <= 0) return false;
+
+    _rowWidth = rowWidth;
+    _dragActive = false;
+    if (_state.value.dragOffset == 0) {
+      _state.value = _state.value.copyWith(activeDirection: direction);
+    }
+    final controller = widget.controller;
+    _settle(direction == SwipeDirection.right ? width : -width);
+    controller?.notifyOpened(
+      widget.itemId,
+      allowSimultaneous: _config.allowSimultaneousSwipe,
+    );
+    return true;
+  }
+
   void _settle(double offset, {double velocity = 0}) {
     final closing = offset == 0;
     if (_animationTarget == SwipeOpenState.closing && closing) return;
@@ -336,6 +407,7 @@ class _SwipeableListItemState extends State<SwipeableListItem>
     final revision = _beginAnimation(
       closing ? SwipeOpenState.closing : SwipeOpenState.opening,
     );
+    _openingAcrossSides = !closing && from != 0 && from.sign != offset.sign;
     if (offset == from || _reduceMotion) {
       _finishSettle(offset, from);
       return;
@@ -362,6 +434,7 @@ class _SwipeableListItemState extends State<SwipeableListItem>
 
   void _finishSettle(double offset, double from) {
     _animationTarget = null;
+    _openingAcrossSides = false;
     if (offset == 0) {
       _state.value = const SwipeItemState.closed();
       if (from != 0) _haptics.onSnapClose();
@@ -401,13 +474,49 @@ class _SwipeableListItemState extends State<SwipeableListItem>
     );
   }
 
-  void _commit(SwipeDirection direction, double velocity) {
+  Future<void> _confirmAndCommit(
+    SwipeDirection direction,
+    double velocity,
+    FutureOr<bool> Function(SwipeDirection) confirm,
+  ) async {
+    final primaryId = _primaryAction(direction)?.id;
+    final revision = _beginAnimation(SwipeOpenState.fullSwiping);
+    bool approved;
+    try {
+      approved = await confirm(direction);
+    } catch (error, stack) {
+      if (mounted && revision == _animationRevision) {
+        _settle(0);
+        FlutterError.reportError(
+          FlutterErrorDetails(
+            exception: error,
+            stack: stack,
+            library: 'echo_animated_swipe',
+            context: ErrorDescription('while confirming a full swipe'),
+          ),
+        );
+      }
+      return;
+    }
+    if (!mounted || revision != _animationRevision) return;
+    if (approved && _primaryAction(direction)?.id == primaryId) {
+      _commit(direction, velocity, confirmedActionId: primaryId);
+    } else {
+      _settle(0);
+    }
+  }
+
+  void _commit(
+    SwipeDirection direction,
+    double velocity, {
+    String? confirmedActionId,
+  }) {
     final target = direction == SwipeDirection.right ? _rowWidth : -_rowWidth;
     final from = _state.value.dragOffset;
     final revision = _beginAnimation(SwipeOpenState.fullSwiping);
 
     if (target == from || _reduceMotion) {
-      _firePrimaryAction(direction, target);
+      _firePrimaryAction(direction, target, confirmedActionId);
       return;
     }
 
@@ -425,26 +534,42 @@ class _SwipeableListItemState extends State<SwipeableListItem>
         .animateTo(target, duration: motion.duration, curve: motion.curve)
         .then((_) {
           if (mounted && revision == _animationRevision) {
-            _firePrimaryAction(direction, target);
+            _firePrimaryAction(direction, target, confirmedActionId);
           }
         });
   }
 
-  void _firePrimaryAction(SwipeDirection direction, double target) {
+  void _firePrimaryAction(
+    SwipeDirection direction,
+    double target,
+    String? confirmedActionId,
+  ) {
+    final primary = _primaryAction(direction);
+    if (confirmedActionId != null && primary?.id != confirmedActionId) {
+      _settle(0);
+      return;
+    }
     _state.value = _state.value.copyWith(dragOffset: target);
     final callback = direction == SwipeDirection.right
         ? widget.onFullSwipeRight
         : widget.onFullSwipeLeft;
-    final actions = _actionsFor(direction).where((action) => action.flex > 0);
     final revision = _animationRevision;
     if (callback != null) {
       callback();
-    } else if (actions.isNotEmpty) {
-      actions
-          .firstWhere((action) => action.isPrimary, orElse: () => actions.first)
-          .onTap();
+    } else {
+      primary?.onTap();
     }
     if (mounted && revision == _animationRevision) _settle(0);
+  }
+
+  SwipeAction? _primaryAction(SwipeDirection direction) {
+    final actions = _actionsFor(direction).where((action) => action.flex > 0);
+    return actions.isEmpty
+        ? null
+        : actions.firstWhere(
+            (action) => action.isPrimary,
+            orElse: () => actions.first,
+          );
   }
 
   bool get _reduceMotion =>
@@ -463,6 +588,7 @@ class _SwipeableListItemState extends State<SwipeableListItem>
   void _stopAnimation() {
     _animationRevision++;
     _animationTarget = null;
+    _openingAcrossSides = false;
     _animation.stop();
   }
 
@@ -470,6 +596,13 @@ class _SwipeableListItemState extends State<SwipeableListItem>
     if (!_animation.isAnimating) return;
     final state = _state.value;
     final value = _animation.value;
+    if (_openingAcrossSides) {
+      _state.value = state.copyWith(
+        dragOffset: value,
+        activeDirection: _directionOf(value),
+      );
+      return;
+    }
     _state.value = state.copyWith(
       dragOffset: state.activeDirection == SwipeDirection.right
           ? math.max(0, value)
@@ -532,7 +665,9 @@ class _SwipeableListItemState extends State<SwipeableListItem>
           decoration: BoxDecoration(
             border: _showKeyboardFocus
                 ? Border.all(
-                    color: Theme.of(context).colorScheme.primary,
+                    color:
+                        DefaultTextStyle.of(context).style.color ??
+                        const Color(0xFF007AFF),
                     width: 2,
                   )
                 : null,
@@ -544,29 +679,12 @@ class _SwipeableListItemState extends State<SwipeableListItem>
   }
 
   Future<void> _showActionMenu(Map<String, SwipeAction> actions) async {
-    final overlay = Navigator.maybeOf(
-      context,
-    )?.overlay?.context.findRenderObject();
-    final row = context.findRenderObject();
-    if (overlay is! RenderBox ||
-        row is! RenderBox ||
-        _state.value.isFullSwiping) {
+    if (Navigator.maybeOf(context) == null || _state.value.isFullSwiping) {
       return;
     }
 
     final itemId = widget.itemId;
-    final selected = await showMenu<SwipeAction>(
-      context: context,
-      position: RelativeRect.fromSize(
-        row.localToGlobal(Offset.zero, ancestor: overlay) & row.size,
-        overlay.size,
-      ),
-      requestFocus: true,
-      items: [
-        for (final entry in actions.entries)
-          PopupMenuItem(value: entry.value, child: Text(entry.key)),
-      ],
-    );
+    final selected = await showSwipeActionMenu(context, actions);
     if (mounted && selected != null && widget.itemId == itemId) {
       _onActionTap(selected);
     }
@@ -638,12 +756,9 @@ class _SwipeableListItemState extends State<SwipeableListItem>
       return const SizedBox.shrink();
     }
 
-    final start = math.max(
-      openWidth,
-      rowWidth * SwipeConstants.takeoverThreshold,
-    );
+    final start = math.max(openWidth, rowWidth * _config.takeoverThreshold);
     final end = math.min(rowWidth, start + rowWidth * 0.15);
-    final progress = _canCommit(direction)
+    final progress = _canCommit(direction) && width >= start
         ? SwipePhysics.fullSwipeProgress(
             currentOffset: width,
             fullSwipeStartOffset: start,

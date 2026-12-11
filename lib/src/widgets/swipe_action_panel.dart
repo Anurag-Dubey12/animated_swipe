@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 
 import '../models/swipe_action.dart';
 import '../models/swipe_item_state.dart';

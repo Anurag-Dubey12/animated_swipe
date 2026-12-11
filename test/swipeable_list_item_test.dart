@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:echo_animated_swipe/echo_animated_swipe.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/semantics.dart';
@@ -48,16 +50,25 @@ void main() {
     },
   );
 
-  testWidgets('keyboard users can select an action without opening the panel', (
+  testWidgets('keyboard actions work without a Material app or an open panel', (
     tester,
   ) async {
     var calls = 0;
-    await _mount(
-      tester,
-      _row(
-        'a',
-        leftActions: [_action('Archive', onTap: () => calls++)],
-        rightActions: [],
+    await tester.pumpWidget(
+      WidgetsApp(
+        color: const Color(0xFFFFFFFF),
+        pageRouteBuilder: <T>(settings, builder) => PageRouteBuilder<T>(
+          settings: settings,
+          pageBuilder: (context, _, _) => builder(context),
+        ),
+        home: Align(
+          alignment: Alignment.topLeft,
+          child: _row(
+            'a',
+            leftActions: [_action('Archive', onTap: () => calls++)],
+            rightActions: [],
+          ),
+        ),
       ),
     );
     await tester.sendKeyEvent(LogicalKeyboardKey.tab);
@@ -475,6 +486,202 @@ void main() {
     expect(controller.openItemId, 'a');
     expect(find.byKey(const ValueKey('a-primary')), findsOneWidget);
   });
+
+  for (final inset in [false, true]) {
+    for (final direction in [SwipeDirection.left, SwipeDirection.right]) {
+      testWidgets('confirmation gates $direction full swipe, inset $inset', (
+        tester,
+      ) async {
+        var decision = Completer<bool>();
+        var requests = 0;
+        var calls = 0;
+        final controller = SwipeController();
+        addTearDown(controller.dispose);
+        await _mount(
+          tester,
+          _row(
+            'a',
+            controller: controller,
+            configuration: SwipeConfiguration(
+              actionInsets: inset ? const EdgeInsets.all(8) : EdgeInsets.zero,
+              enableHaptics: false,
+              actionWidth: 80,
+            ),
+            confirmFullSwipe: (requestedDirection) {
+              expect(requestedDirection, direction);
+              requests++;
+              return decision.future;
+            },
+            onFullSwipeLeft: () => calls++,
+            onFullSwipeRight: () => calls++,
+          ),
+        );
+        final offset = direction == SwipeDirection.left ? -305.0 : 305.0;
+        await _reveal(tester, 'a', offset);
+        final content = find.byKey(const ValueKey('a-content'));
+        expect(tester.getTopLeft(content).dx, offset);
+        expect(controller.open('a', direction: direction), isFalse);
+        expect(calls, 0);
+        decision.complete(false);
+        await tester.pumpAndSettle();
+        expect(tester.getTopLeft(content).dx, 0);
+        expect(calls, 0);
+
+        decision = Completer<bool>();
+        await _reveal(tester, 'a', offset);
+        decision.complete(true);
+        await tester.pumpAndSettle();
+        expect(requests, 2);
+        expect(calls, 1);
+        expect(tester.getTopLeft(content).dx, 0);
+      });
+    }
+  }
+
+  testWidgets('a late confirmation cannot act on a recycled row', (
+    tester,
+  ) async {
+    final decision = Completer<bool>();
+    var calls = 0;
+    Widget item(String id) => SwipeableListItem(
+      itemId: id,
+      itemHeight: 64,
+      leftActions: [_action('delete', onTap: () => calls++)],
+      confirmFullSwipe: (_) => decision.future,
+      child: const ColoredBox(color: Colors.white),
+    );
+    final original = item('original');
+    await _mount(tester, SizedBox(width: 400, child: original));
+    await tester.drag(find.byWidget(original), const Offset(-320, 0));
+    await tester.pumpAndSettle();
+    await _mount(tester, SizedBox(width: 400, child: item('replacement')));
+    decision.complete(true);
+    await tester.pumpAndSettle();
+    expect(calls, 0);
+  });
+
+  testWidgets('takeover timing can change without committing the action', (
+    tester,
+  ) async {
+    var calls = 0;
+    await _mount(
+      tester,
+      _row(
+        'a',
+        onLeft: () => calls++,
+        configuration: const SwipeConfiguration(
+          actionWidth: 48,
+          takeoverThreshold: 0.30,
+          fullSwipeThreshold: 0.85,
+          fullSwipeVelocityThreshold: 1e6,
+          enableHaptics: false,
+        ),
+      ),
+    );
+    final drag = await tester.startGesture(
+      tester.getCenter(find.byKey(const ValueKey('a'))),
+    );
+    await drag.moveBy(const Offset(-184, 0));
+    await tester.pump();
+    expect(
+      tester.getSize(find.byKey(const ValueKey('a-secondary'))).width,
+      closeTo(0, 0.01),
+    );
+    await drag.up();
+    await tester.pumpAndSettle();
+    expect(calls, 0);
+    expect(tester.getSize(find.byKey(const ValueKey('a-secondary'))).width, 48);
+  });
+
+  testWidgets('programmatic opening switches sides and closes other rows', (
+    tester,
+  ) async {
+    final controller = SwipeController();
+    addTearDown(controller.dispose);
+    await _mount(
+      tester,
+      Column(
+        children: [
+          _row('a', controller: controller),
+          _row('b', controller: controller, rightActions: []),
+        ],
+      ),
+    );
+    expect(controller.open('missing', direction: SwipeDirection.left), isFalse);
+    expect(controller.open('b', direction: SwipeDirection.right), isFalse);
+    expect(controller.open('a', direction: SwipeDirection.left), isTrue);
+    await tester.pumpAndSettle();
+    expect(find.byKey(const ValueKey('a-primary')), findsOneWidget);
+    expect(controller.open('a', direction: SwipeDirection.right), isTrue);
+    await tester.pumpAndSettle();
+    expect(find.byKey(const ValueKey('a-primary')), findsNothing);
+    expect(find.byKey(const ValueKey('a-right')), findsOneWidget);
+
+    expect(controller.open('b', direction: SwipeDirection.left), isTrue);
+    await tester.pumpAndSettle();
+    expect(controller.openItemId, 'b');
+    expect(find.byKey(const ValueKey('a-right')), findsNothing);
+    expect(find.byKey(const ValueKey('b-primary')), findsOneWidget);
+  });
+
+  for (final textDirection in TextDirection.values) {
+    testWidgets('logical actions follow $textDirection', (tester) async {
+      await _mount(
+        tester,
+        Directionality(
+          textDirection: textDirection,
+          child: _row(
+            'a',
+            leftActions: [],
+            rightActions: [],
+            startActions: [_action('start')],
+            endActions: [_action('end')],
+          ),
+        ),
+      );
+      final ltr = textDirection == TextDirection.ltr;
+      await _reveal(tester, 'a', 100);
+      expect(find.byKey(ValueKey(ltr ? 'start' : 'end')), findsOneWidget);
+      await _reveal(tester, 'a', -200);
+      expect(find.byKey(ValueKey(ltr ? 'end' : 'start')), findsOneWidget);
+    });
+  }
+
+  testWidgets('four actions stay reachable on a narrow row with large text', (
+    tester,
+  ) async {
+    final controller = SwipeController();
+    addTearDown(controller.dispose);
+    var calls = 0;
+    await _mount(
+      tester,
+      MediaQuery(
+        data: const MediaQueryData(textScaler: TextScaler.linear(2)),
+        child: SizedBox(
+          width: 260,
+          child: _row(
+            'a',
+            controller: controller,
+            leftActions: [
+              for (final label in ['Archive', 'Mute', 'Mark as read', 'Delete'])
+                _action(label, onTap: () => calls++),
+            ],
+          ),
+        ),
+      ),
+    );
+    final delete = find.byKey(const ValueKey('Delete'));
+    for (var action = 0; action < 4; action++) {
+      expect(controller.open('a', direction: SwipeDirection.left), isTrue);
+      await tester.pumpAndSettle();
+      expect(tester.takeException(), isNull);
+      final label = ['Archive', 'Mute', 'Mark as read', 'Delete'][action];
+      expect(tester.getSize(delete).width, greaterThan(0));
+      await tester.tap(find.byKey(ValueKey(label)));
+      await tester.pumpAndSettle();
+      expect(calls, action + 1);
+    }
+  });
 }
 
 Future<void> _mount(WidgetTester tester, Widget child) {
@@ -501,8 +708,12 @@ Widget _row(
   ),
   VoidCallback? onLeft,
   VoidCallback? onFullSwipeLeft,
+  VoidCallback? onFullSwipeRight,
+  FutureOr<bool> Function(SwipeDirection)? confirmFullSwipe,
   List<SwipeAction>? leftActions,
   List<SwipeAction>? rightActions,
+  List<SwipeAction> startActions = const [],
+  List<SwipeAction> endActions = const [],
 }) {
   return SizedBox(
     width: 400,
@@ -514,6 +725,10 @@ Widget _row(
       controller: controller,
       configuration: configuration,
       onFullSwipeLeft: onFullSwipeLeft,
+      onFullSwipeRight: onFullSwipeRight,
+      confirmFullSwipe: confirmFullSwipe,
+      startActions: startActions,
+      endActions: endActions,
       leftActions:
           leftActions ??
           [

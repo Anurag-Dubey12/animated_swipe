@@ -3,10 +3,10 @@ enum SwipeDirection {
   /// No active swipe.
   none,
 
-  /// Swiping from right to left (reveals left-side actions).
+  /// Swiping from right to left (reveals actions on the right).
   left,
 
-  /// Swiping from left to right (reveals right-side actions).
+  /// Swiping from left to right (reveals actions on the left).
   right,
 }
 
@@ -62,12 +62,12 @@ class SwipeItemState {
 
   /// Fully closed resting state.
   const SwipeItemState.closed()
-      : dragOffset = 0.0,
-        openState = SwipeOpenState.closed,
-        activeDirection = SwipeDirection.none,
-        isFullSwiping = false,
-        hapticFiredAtThreshold = false,
-        hapticFiredAtFullSwipe = false;
+    : dragOffset = 0.0,
+      openState = SwipeOpenState.closed,
+      activeDirection = SwipeDirection.none,
+      isFullSwiping = false,
+      hapticFiredAtThreshold = false,
+      hapticFiredAtFullSwipe = false;
 
   /// Absolute pixel offset regardless of swipe direction.
   double get absOffset => dragOffset.abs();
@@ -118,11 +118,11 @@ class SwipeItemState {
 
   @override
   int get hashCode => Object.hash(
-        dragOffset,
-        openState,
-        activeDirection,
-        isFullSwiping,
-        hapticFiredAtThreshold,
-        hapticFiredAtFullSwipe,
-      );
+    dragOffset,
+    openState,
+    activeDirection,
+    isFullSwiping,
+    hapticFiredAtThreshold,
+    hapticFiredAtFullSwipe,
+  );
 }

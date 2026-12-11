@@ -11,12 +11,14 @@ Use the screenshots and animation in the [package README](../README.md) to choos
 | `child` | Required | Supply the foreground row the user drags. |
 | `leftActions` | Empty | Reveal these actions on the right when the user drags left. |
 | `rightActions` | Empty | Reveal these actions on the left when the user drags right. |
+| `startActions`, `endActions` | Empty | Position actions on the leading and trailing edges in the ambient text direction. A nonempty physical list overrides the logical list for that edge. |
 | `controller` | Omitted | Share one `SwipeController` to coordinate rows in a list. |
 | `configuration` | `SwipeConfiguration.defaults()` | Set the layout, gesture, and animation options below. |
 | `itemHeight` | Child's layout | Set a fixed height in logical pixels. |
 | `cornerRadius` | `12.0` | Set the panel's outer corner radius in logical pixels. |
 | `enabled` | `true` | Enable interactions on the row. |
 | `onFullSwipeLeft`, `onFullSwipeRight` | Omitted | Override the primary callback for the matching drag direction. |
+| `confirmFullSwipe` | Omitted | Return `true` to approve the full swipe or `false` to close the row. The callback receives the physical drag direction and can return a `Future<bool>`. The row rejects additional drags and action taps while waiting. |
 
 Configure one action list for a single swipe direction and both lists for bidirectional swipes. The lists can have different action counts. The gallery shows a row with four actions on one side. Give each action enough width for its content, especially on narrow screens.
 
@@ -40,6 +42,8 @@ Configure one action list for a single swipe direction and both lists for bidire
 
 Supply at least one of `label`, `icon`, or `customWidget`. A custom widget replaces the standard content layout. Give icon-only and custom buttons a meaningful `semanticLabel` when their purpose is not described by a label.
 
+The [styling gallery](../README.md#colors-and-corner-radius) shows radius values of 0, 12, and 24 for full-height panels, two inset radii, and a panel with different radii on each action.
+
 ## Panel, gesture, and animation
 
 | `SwipeConfiguration` option | Default | Use |
@@ -50,6 +54,7 @@ Supply at least one of `label`, `icon`, or `customWidget`. A custom widget repla
 | `enableFullSwipeLeft`, `enableFullSwipeRight` | Both `true` | Allow the corresponding gesture to invoke the primary action on release. |
 | `actionRevealThreshold` | `0.15` | Set the fraction of the panel width needed to settle open. |
 | `fullSwipeThreshold` | `0.70` | Set the release threshold as a fraction of row width. The trigger stays beyond the open panel. |
+| `takeoverThreshold` | `0.50` | Set the fraction of row width where the primary action starts expanding on a full-swipe-enabled side. The start is clamped to at least the resting panel width. |
 | `fullSwipeVelocityThreshold` | `1200.0` | Set the opening velocity in logical pixels per second required for a qualifying fast flick. |
 | `gestureHorizontalBias` | `1.5` | Raise the horizontal-to-vertical ratio to reduce accidental swipes while scrolling. |
 | `gestureStartThreshold` | `8.0` | Set the movement in logical pixels before the recognizer evaluates the gesture. |
@@ -66,3 +71,5 @@ Supply at least one of `label`, `icon`, or `customWidget`. A custom widget repla
 ## Controller
 
 Create one `SwipeController` per independent list group. Call `close(itemId)` to close one row, or `closeAll()` to close the group. Read `hasOpenItem` and `openItemId` to track whether any row is open and which row opened most recently. Dispose the controller when its owner is removed.
+
+Call `open(itemId, direction: SwipeDirection.left)` after the row has been laid out to reveal the actions on its right. Use `SwipeDirection.right` for the left edge. The request returns `false` when the target row is unavailable, the direction is disabled, or a full swipe is in progress. Opening requires a mounted row and follows `allowSimultaneousSwipe`.

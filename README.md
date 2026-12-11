@@ -12,7 +12,8 @@ Add swipe actions to Flutter list rows. A short swipe reveals buttons for tappin
 - Full-height panels and rounded inset buttons.
 - Primary-action takeover, with full-swipe activation configurable on each side.
 - Text, icons, or custom widgets with optional haptics.
-- A shared controller for closing open rows and keyboard and screen-reader access to actions.
+- Optional confirmation for full swipes and a shared controller to open or close rows.
+- Logical action placement for right-to-left layouts and keyboard and screen-reader access to actions.
 
 ## Installation
 
@@ -26,7 +27,7 @@ To edit `pubspec.yaml` directly, add the hosted dependency.
 
 ```yaml
 dependencies:
-  echo_animated_swipe: ^1.0.2
+  echo_animated_swipe: ^1.1.0
 ```
 
 ## Quick start
@@ -87,6 +88,8 @@ Widget taskRow({
 
 Leave either list empty to disable that direction. Each side can contain a different number of actions. List the actions from the outside edge toward the row. Start a swipe on the foreground content. Exposed buttons respond to taps.
 
+Use `startActions` and `endActions` to anchor the panel to the leading or trailing edge. In right-to-left layouts, the leading edge is on the right. A nonempty physical action list takes precedence on its edge.
+
 ## Action layouts
 
 ![Six examples showing both drag directions, square and rounded full-height corners, inset spacing, and four actions on a single side](https://raw.githubusercontent.com/Anurag-Dubey12/animated_swipe/main/docs/media/layout-options.png)
@@ -110,7 +113,7 @@ const insetSwipe = SwipeConfiguration(
 
 Pass `configuration: insetSwipe` and `cornerRadius: 16` to `SwipeableListItem`.
 
-## Action content and colors
+## Action content
 
 ![Archive and Delete buttons rendered as text only, icon only, icon with text, and custom pill widgets](https://raw.githubusercontent.com/Anurag-Dubey12/animated_swipe/main/docs/media/content-options.png)
 
@@ -121,7 +124,21 @@ Pass `configuration: insetSwipe` and `cornerRadius: 16` to `SwipeableListItem`.
 | Icon and text | `icon` and `label` |
 | Custom design | `customWidget` and a localized `semanticLabel` |
 
-Set `backgroundColor` and `foregroundColor` for each action. For finer control, use `labelStyle` for the built-in text and `borderRadius` to round an individual button independently of the panel.
+## Colors and corner radius
+
+![Six swipe styles from the Flutter package. Full-height panels use radii 0, 12, and 24 in slate and red, blue and amber, and violet and teal. Inset panels use radii 8 and 20, plus an example with different radii on each button.](https://raw.githubusercontent.com/Anurag-Dubey12/animated_swipe/main/docs/media/style-options.png)
+
+Set `SwipeableListItem.cornerRadius` for the panel. Set `SwipeAction.borderRadius` to round a button within that panel. Each action owns its `backgroundColor`, `foregroundColor`, and optional `labelStyle`. For example, the amber **Done** button uses a dark label for contrast.
+
+```dart
+SwipeAction(
+  id: 'done',
+  label: 'Done',
+  backgroundColor: const Color(0xFFFBBF24),
+  foregroundColor: const Color(0xFF1C1917),
+  onTap: onDone,
+)
+```
 
 ## Full swipe and settling
 
@@ -132,10 +149,15 @@ Keep `enableFullSwipeLeft` or `enableFullSwipeRight` enabled to let a full swipe
 | Setting | What it controls |
 | --- | --- |
 | `actionWidth` and `SwipeAction.flex` | Set the resting width and distribute available space among actions. |
+| `takeoverThreshold` | Set when the primary button starts expanding. The default is halfway across the row. The transition starts at or beyond the open panel. |
 | `fullSwipeThreshold` | Set the distance-based trigger as a fraction of the row width. The default is 0.70, and the trigger stays beyond the open panel. |
 | `fullSwipeVelocityThreshold` | Let a fast flick commit once the row is halfway open and the current drag has moved it outward by at least 15% of its width. |
 | `onFullSwipeLeft` and `onFullSwipeRight` | Override the primary callback on the corresponding full swipe. |
 | `snapDuration`, `snapCurve`, and `useSpringPhysics` | Tune the settle animation. With spring physics enabled, use `springResponse` and `springDamping`. |
+
+### Confirm a full swipe
+
+Pass `confirmFullSwipe` to ask the user before a full swipe runs its action. The callback receives the physical drag direction. Return `true` to play the exit animation and invoke the action, or `false` to close the row. Apply confirmation inside your action callback if button taps also need it.
 
 ## Haptics
 
@@ -147,7 +169,9 @@ Set `SwipeConfiguration(enableHaptics: false)` to turn off all swipe and tap fee
 
 Create one `SwipeController` in the list's owning `State`, pass it to all rows in that group, and dispose it with the owner. Opening one row normally closes the others. Set `allowSimultaneousSwipe: true` when several rows can stay open.
 
-Call `controller.close(itemId)` to close a specific row or `controller.closeAll()` to close the group. By default, the open panel closes when its enclosing vertical list scrolls. Set `closeOnScroll: false` to keep it open. Set `SwipeAction.closeOnTap: false` when a tap should leave that panel open.
+Call `controller.open(itemId, direction: SwipeDirection.left)` after the row is laid out to reveal its right-side panel. The method returns whether the row accepted the request. Call `controller.close(itemId)` to close a specific row or `controller.closeAll()` to close the group.
+
+By default, the open panel closes when its enclosing vertical list scrolls. Set `closeOnScroll: false` to keep it open. Set `SwipeAction.closeOnTap: false` when a tap should leave that panel open.
 
 ## Accessibility
 
