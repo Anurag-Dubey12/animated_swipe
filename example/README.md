@@ -1,16 +1,25 @@
-# animated_swipe_example
+# Echo Animated Swipe demo
 
-A new Flutter project.
+The inbox example lets you try full-height and inset actions in both directions.
 
-## Getting Started
+## Run the demo
 
-This project is a starting point for a Flutter application.
+From the repository root, switch to the example app and launch it on a Flutter device.
 
-A few resources to get you started if this is your first Flutter project:
+```sh
+cd example
+flutter run
+```
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Android builds use a locally installed JDK 17 for Gradle.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Try the gestures
+
+- Drag a message left to reveal Archive and Delete, or right to reveal Read and Flag.
+- Keep dragging to see the primary action expand. Reverse the drag to bring the other button back.
+- Use **Action layout** to switch to the inset button.
+- Use **Action content** to switch between text, icons, both, and a custom widget.
+- Use **Corner radius** to change the panel shape. The vibration button toggles haptics.
+- Use **Close all** to close any open demo panels.
+
+[Watch the demo (MP4)](https://raw.githubusercontent.com/Anurag-Dubey12/animated_swipe/main/docs/media/swipe-demo.mp4)

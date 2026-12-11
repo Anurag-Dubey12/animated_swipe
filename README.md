@@ -1,88 +1,138 @@
 # echo_animated_swipe
 
-Add horizontal swipe actions to any Flutter row. The foreground tracks the drag, action buttons open behind it, and continued movement expands the primary action while compressing the others. A short drag settles back or leaves the buttons open for tapping.
+Add swipe actions to Flutter list rows. A short swipe reveals buttons for tapping. On a deeper swipe, the primary button expands across the panel. Drag back and the other buttons reappear.
 
-## Install from this repository
+[![A full-height swipe reveals Archive and Delete, expands Delete, then restores both actions as the drag reverses](https://raw.githubusercontent.com/Anurag-Dubey12/animated_swipe/main/docs/media/reveal.gif)](https://raw.githubusercontent.com/Anurag-Dubey12/animated_swipe/main/docs/media/full-height.png)
 
-Use Flutter 3.35.5 or later. Add this checkout as a path dependency in your app's `pubspec.yaml`.
+[Watch or download both layouts (MP4)](https://raw.githubusercontent.com/Anurag-Dubey12/animated_swipe/main/docs/media/swipe-demo.mp4)
+
+## Features
+
+- Independent horizontal swipe actions in either direction.
+- Full-height panels and rounded inset buttons.
+- Primary-action takeover, with full-swipe activation configurable on each side.
+- Text, icons, or custom widgets with optional haptics.
+- A shared controller for closing open rows and keyboard and screen-reader access to actions.
+
+## Installation
+
+Requires Flutter 3.35.5 or later. Run this command from your Flutter app directory.
+
+```sh
+flutter pub add echo_animated_swipe
+```
+
+To edit `pubspec.yaml` directly, add the hosted dependency.
 
 ```yaml
 dependencies:
-  echo_animated_swipe:
-    path: ../animated_swipe
+  echo_animated_swipe: ^1.0.2
 ```
 
-## Wrap a row
+## Quick start
+
+Wrap a row in `SwipeableListItem` and give it a stable ID and key. In this example, dragging left reveals Archive. Dragging right reveals Done. Both actions run when tapped.
 
 ```dart
 import 'package:echo_animated_swipe/echo_animated_swipe.dart';
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 
-Widget swipeableTask({
+Widget taskRow({
   required String id,
   required String title,
-  required VoidCallback onComplete,
   required VoidCallback onArchive,
-  required VoidCallback onDelete,
+  required VoidCallback onDone,
   SwipeController? controller,
 }) {
   return SwipeableListItem(
     key: ValueKey(id),
     itemId: id,
     controller: controller,
-    cornerRadius: 0,
-    configuration: const SwipeConfiguration(actionWidth: 88),
+    configuration: const SwipeConfiguration(
+      actionWidth: 88,
+      enableFullSwipeLeft: false,
+      enableFullSwipeRight: false,
+    ),
     leftActions: [
       SwipeAction(
-        id: 'delete',
-        icon: const Icon(Icons.delete_outline),
-        backgroundColor: Colors.red,
-        isPrimary: true,
-        onTap: onDelete,
-      ),
-      SwipeAction(
         id: 'archive',
-        icon: const Icon(Icons.archive_outlined),
-        backgroundColor: Colors.indigo,
+        label: 'Archive',
+        backgroundColor: const Color(0xFF5052B5),
         onTap: onArchive,
       ),
     ],
     rightActions: [
       SwipeAction(
-        id: 'complete',
-        icon: const Icon(Icons.check),
-        backgroundColor: Colors.blue,
-        onTap: onComplete,
+        id: 'done',
+        label: 'Done',
+        backgroundColor: const Color(0xFF17645B),
+        onTap: onDone,
       ),
     ],
-    child: ListTile(title: Text(title)),
+    child: ColoredBox(
+      color: const Color(0xFFFFFFFF),
+      child: Padding(
+        padding: const EdgeInsets.all(16),
+        child: Text(title),
+      ),
+    ),
   );
 }
 ```
 
-`leftActions` reveal on the right during a leftward drag. `rightActions` reveal on the left during a rightward drag. Within a side, list actions from the outside edge toward the row.
+| Drag direction | Set this property | Panel appears on |
+| --- | --- | --- |
+| Right to left | `leftActions` | Right |
+| Left to right | `rightActions` | Left |
 
-Each side takes its own list, so you can use different counts, such as two actions on one side and four on the other. Leave a side empty to disable it. To swipe an open row, start the drag on the foreground content. The exposed actions can be tapped, and a drag starting there keeps the panel open.
+Leave either list empty to disable that direction. Each side can contain a different number of actions. List the actions from the outside edge toward the row. Start a swipe on the foreground content. Exposed buttons respond to taps.
 
-Share a `SwipeController` across your rows, give each row a stable ID, and dispose of the controller with its owner. Call `close(id)` or `closeAll()` to close rows programmatically. An open row closes when its enclosing vertical list scrolls by default.
+## Action layouts
 
-Screen readers can invoke a row's actions through its accessibility actions while the panel is closed. Keyboard users can focus the row with Tab and open its action menu with Shift+F10 or the Menu key. Set `SwipeAction.semanticLabel` to a localized name for icon-only and custom actions.
+### Full-height
 
-## Customize the swipe
+Use the default `actionInsets: EdgeInsets.zero` to fill the height of the row. Set `cornerRadius: 0` for square corners or pass a radius of your choice.
 
-| Setting | Behavior |
+### Inset
+
+Add horizontal and vertical insets and set a corner radius on the row. The panel enters as a smaller button and grows in height as the drag continues.
+
+[![An inset Hide action grows as the row slides and a full swipe removes the demo item](https://raw.githubusercontent.com/Anurag-Dubey12/animated_swipe/main/docs/media/inset.gif)](https://raw.githubusercontent.com/Anurag-Dubey12/animated_swipe/main/docs/media/inset.png)
+
+```dart
+const insetSwipe = SwipeConfiguration(
+  actionWidth: 72,
+  actionInsets: EdgeInsets.symmetric(horizontal: 8, vertical: 10),
+);
+```
+
+Pass `configuration: insetSwipe` and `cornerRadius: 16` to `SwipeableListItem`. On each action, use `label`, `icon`, or `customWidget` to define its content. Set `backgroundColor` and `foregroundColor` independently for each action.
+
+## Full swipe and settling
+
+Keep `enableFullSwipeLeft` or `enableFullSwipeRight` enabled to let a full swipe trigger an action. Set `isPrimary: true` on the intended action. The first visible action is used when none is marked primary. The action fires after the exit animation. Remove the row in the callback to dismiss it, or keep it in the list and the row will close.
+
+| Setting | What it controls |
 | --- | --- |
-| `actionWidth` and `SwipeAction.flex` | Control each button's natural width. Buttons scale to fit narrow rows. |
-| `actionInsets` and `cornerRadius` | Use zero insets for full-height actions. Set `cornerRadius` to round either layout, or use 0 for square corners. |
-| `enableFullSwipeLeft` / `enableFullSwipeRight` | Turn off automatic action invocation on either side while keeping its buttons tappable. |
-| `fullSwipeThreshold` | Set the release threshold as a fraction of the row width. The trigger stays beyond the open panel. The default is 0.70. |
-| `fullSwipeVelocityThreshold` | Allow a fast flick to commit once the row is halfway open and the current drag has moved it outward by at least 15% of its width. |
-| `onFullSwipeLeft` / `onFullSwipeRight` | Override the corresponding primary action for a full swipe. The first visible action is the fallback when no action is marked primary. |
-| `snapDuration` / `snapCurve` | Cap the duration of the default velocity-aware slide or set a fixed duration and custom curve. Set `useSpringPhysics: true` to settle with `springResponse` and `springDamping`. |
-| `enableHaptics` / `SwipeAction.enableHaptic` | Control row-wide haptics and individual tap feedback. |
+| `actionWidth` and `SwipeAction.flex` | Set the resting width and distribute available space among actions. |
+| `fullSwipeThreshold` | Set the distance-based trigger as a fraction of the row width. The default is 0.70, and the trigger stays beyond the open panel. |
+| `fullSwipeVelocityThreshold` | Let a fast flick commit once the row is halfway open and the current drag has moved it outward by at least 15% of its width. |
+| `onFullSwipeLeft` and `onFullSwipeRight` | Override the primary callback on the corresponding full swipe. |
+| `snapDuration`, `snapCurve`, and `useSpringPhysics` | Tune the settle animation. With spring physics enabled, use `springResponse` and `springDamping`. |
+| `enableHaptics` and `SwipeAction.enableHaptic` | Control haptics for the row and for individual action taps. |
 
-A full swipe invokes its callback after the exit animation. Update your list in the callback to remove the row, or keep the row and let it close. Set `closeOnTap: false` on an action if its panel should stay open after a tap.
+## Coordinate open rows
 
-Run the [example](example/lib/main.dart) with `flutter run` from `example/`. Use **Action layout** to switch between full-height and inset actions, **Action content** to try text, icons, or a custom widget, and **Corner radius** to change the rounding. The vibration button toggles haptics.
+Create one `SwipeController` in the list's owning `State`, pass it to all rows in that group, and dispose it with the owner. Opening one row normally closes the others. Set `allowSimultaneousSwipe: true` when several rows can stay open.
 
-The Android example uses a locally installed JDK 17 for Gradle.
+Call `controller.close(itemId)` to close a specific row or `controller.closeAll()` to close the group. By default, the open panel closes when its enclosing vertical list scrolls. Set `closeOnScroll: false` to keep it open. Set `SwipeAction.closeOnTap: false` when a tap should leave that panel open.
+
+## Accessibility
+
+Screen readers can invoke a row's actions while its panel is closed. Set `SwipeAction.semanticLabel` to a localized name for icon-only and custom actions. Keyboard users can focus a row with **Tab**, open its action menu with **Shift+F10** or the **Menu key**, and activate a focused action with **Enter**.
+
+## Demo app and API
+
+The inbox demo includes both layouts, content choices for labels and icons, a corner-radius control, and a haptics toggle. [Demo source](https://github.com/Anurag-Dubey12/animated_swipe/tree/main/example) · [API reference](https://pub.dev/documentation/echo_animated_swipe/latest/)
+
+MIT licensed. [License](https://github.com/Anurag-Dubey12/animated_swipe/blob/main/LICENSE)
