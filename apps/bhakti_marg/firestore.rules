@@ -1,0 +1,19 @@
+rules_version = '2';
+// Content is public and read-only from the app (edit it from the Firebase
+// console or tool/firestore/upload_seed.mjs). Each devotee can only read and
+// write their own sadhana under users/{uid}.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /{content}/{id} {
+      allow read: if content in ['deities', 'prayers', 'festivals', 'verses', 'jaap_mantras'];
+      allow write: if false;
+    }
+    match /users/{uid} {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+      match /{sub}/{doc} {
+        allow read, write: if request.auth != null && request.auth.uid == uid
+          && sub in ['jaap_sessions', 'puja_records', 'favorites'];
+      }
+    }
+  }
+}

@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/foundation.dart';
 import 'package:home_widget/home_widget.dart';
 
@@ -12,20 +14,32 @@ class HomeWidgetService {
   /// Screen a widget tap asked for at cold start (consumed by the splash).
   String? pendingRoute;
 
+  /// Completes with whether the native plugin answered during [init].
+  final Completer<bool> _ready = Completer<bool>();
+
   Future<void> init() async {
-    if (!_supported) return;
+    if (_ready.isCompleted) return;
+    if (!_supported) return _ready.complete(false);
     try {
       await HomeWidget.setAppGroupId(appGroupId);
       pendingRoute = routeFor(await HomeWidget.initiallyLaunchedFromHomeWidget());
+      _ready.complete(true);
     } catch (e) {
       debugPrint('Home widget init: $e');
+      _ready.complete(false);
     }
   }
 
   /// Widget taps while the app is already running.
-  Stream<String> get taps => _supported
-      ? HomeWidget.widgetClicked.map(routeFor).where((r) => r != null).cast<String>()
-      : const Stream.empty();
+  /// Only listens once [init] has reached the native side, so platforms or
+  /// hosts without the plugin never open the event channel.
+  Stream<String> get taps async* {
+    if (!await _ready.future) return;
+    await for (final uri in HomeWidget.widgetClicked) {
+      final route = routeFor(uri);
+      if (route != null) yield route;
+    }
+  }
 
   /// `bhaktimarg://jaap` opens the mala; any other tap opens home.
   static String? routeFor(Uri? uri) => switch (uri?.host) {
