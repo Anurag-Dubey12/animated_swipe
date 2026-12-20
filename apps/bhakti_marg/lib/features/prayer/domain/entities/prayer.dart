@@ -13,8 +13,7 @@ enum PrayerType {
   final String label;
   final String labelHi;
 
-  static PrayerType parse(String? raw) =>
-      PrayerType.values.firstWhere((t) => t.name == raw, orElse: () => PrayerType.mantra);
+  static PrayerType parse(String? raw) => PrayerType.values.firstWhere((t) => t.name == raw, orElse: () => PrayerType.mantra);
 }
 
 class Prayer extends Equatable {
@@ -40,29 +39,31 @@ class Prayer extends Equatable {
   final String lyrics;
   final String transliteration;
   final String meaning;
+
   /// `https://...` (e.g. Firebase Storage) or `asset:assets/audio/x.wav`.
   final String audioUrl;
   final int order;
+
   /// Language of the text: sa (Sanskrit), hi, mr, gu, pa, bn, ta, pi (Pali), pra (Prakrit)…
   final String language;
 
   /// Human label for [language], shown as a small badge.
   String get languageLabel => switch (language) {
-        'sa' => 'संस्कृत',
-        'hi' => 'हिन्दी',
-        'mr' => 'मराठी',
-        'gu' => 'ગુજરાતી',
-        'pa' => 'ਪੰਜਾਬੀ',
-        'bn' => 'বাংলা',
-        'ta' => 'தமிழ்',
-        'te' => 'తెలుగు',
-        'kn' => 'ಕನ್ನಡ',
-        'ml' => 'മലയാളം',
-        'or' => 'ଓଡ଼ିଆ',
-        'pi' => 'Pali',
-        'pra' => 'Prakrit',
-        _ => '',
-      };
+    'sa' => 'संस्कृत',
+    'hi' => 'हिन्दी',
+    'mr' => 'मराठी',
+    'gu' => 'ગુજરાતી',
+    'pa' => 'ਪੰਜਾਬੀ',
+    'bn' => 'বাংলা',
+    'ta' => 'தமிழ்',
+    'te' => 'తెలుగు',
+    'kn' => 'ಕನ್ನಡ',
+    'ml' => 'മലയാളം',
+    'or' => 'ଓଡ଼ିଆ',
+    'pi' => 'Pali',
+    'pra' => 'Prakrit',
+    _ => '',
+  };
 
   bool get hasAudio => audioUrl.isNotEmpty;
 

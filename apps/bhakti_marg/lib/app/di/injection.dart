@@ -68,6 +68,7 @@ import '../../features/prayer/data/repositories/prayer_repository_impl.dart';
 import '../../features/prayer/domain/repositories/prayer_repository.dart';
 import '../../features/prayer/domain/usecases/get_prayer_by_id.dart';
 import '../../features/prayer/domain/usecases/get_prayers.dart';
+import '../../features/prayer/domain/usecases/record_paath.dart';
 import '../../features/prayer/domain/usecases/search_prayers.dart';
 import '../../features/prayer/presentation/cubit/library_cubit.dart';
 import '../../features/prayer/presentation/cubit/prayer_detail_cubit.dart';
@@ -77,6 +78,27 @@ import '../../features/puja/data/repositories/puja_repository_impl.dart';
 import '../../features/puja/domain/repositories/puja_repository.dart';
 import '../../features/puja/domain/usecases/puja_usecases.dart';
 import '../../features/puja/presentation/cubit/puja_cubit.dart';
+import '../../core/services/entitlements.dart';
+import '../../features/likhit_jaap/data/datasources/likhit_local_data_source.dart';
+import '../../features/likhit_jaap/data/repositories/likhit_repository_impl.dart';
+import '../../features/likhit_jaap/domain/repositories/likhit_repository.dart';
+import '../../features/likhit_jaap/domain/usecases/likhit_usecases.dart';
+import '../../features/likhit_jaap/presentation/cubit/likhit_jaap_cubit.dart';
+import '../../features/premium/data/datasources/store_billing_data_source.dart';
+import '../../features/premium/data/repositories/premium_repository_impl.dart';
+import '../../features/premium/domain/repositories/premium_repository.dart';
+import '../../features/premium/domain/usecases/premium_usecases.dart';
+import '../../features/premium/presentation/cubit/premium_cubit.dart';
+import '../../features/sankalp/data/datasources/sankalp_local_data_source.dart';
+import '../../features/sankalp/data/repositories/sankalp_repository_impl.dart';
+import '../../features/sankalp/domain/repositories/sankalp_repository.dart';
+import '../../features/sankalp/domain/usecases/sankalp_usecases.dart';
+import '../../features/sankalp/presentation/cubit/sankalp_cubit.dart';
+import '../../features/tirtha/data/datasources/tirtha_data_sources.dart';
+import '../../features/tirtha/data/repositories/tirtha_repository_impl.dart';
+import '../../features/tirtha/domain/repositories/tirtha_repository.dart';
+import '../../features/tirtha/domain/usecases/tirtha_usecases.dart';
+import '../../features/tirtha/presentation/cubit/tirtha_cubit.dart';
 import '../../features/settings/data/datasources/settings_local_data_source.dart';
 import '../../features/settings/data/repositories/settings_repository_impl.dart';
 import '../../features/settings/domain/repositories/settings_repository.dart';
@@ -101,7 +123,8 @@ Future<void> configureDependencies({required bool firebaseReady, required bool b
     ..registerLazySingleton(HapticsService.new)
     ..registerLazySingleton(NotificationService.new)
     ..registerLazySingleton(AdsService.new)
-    ..registerLazySingleton(HomeWidgetService.new);
+    ..registerLazySingleton(HomeWidgetService.new)
+    ..registerLazySingleton(Entitlements.new);
 
   // ---- Settings
   sl
@@ -158,7 +181,17 @@ Future<void> configureDependencies({required bool firebaseReady, required bool b
     ..registerLazySingleton(() => GetPrayerById(sl()))
     ..registerLazySingleton(() => SearchPrayers(sl()))
     ..registerFactory(() => LibraryCubit(sl()))
-    ..registerFactory(() => PrayerDetailCubit(getPrayer: sl(), getDeity: sl()));
+    ..registerLazySingleton(() => GetPaathCount(sl()))
+    ..registerLazySingleton(() => RecordPaath(sl()))
+    ..registerFactory(() => PrayerDetailCubit(
+          getPrayer: sl(),
+          getDeity: sl(),
+          getPaathCount: sl(),
+          recordPaath: sl(),
+          recordSankalp: sl(),
+          sfx: sl(),
+          haptics: sl(),
+        ));
 
   // ---- Festivals & panchang
   sl
@@ -208,8 +241,60 @@ Future<void> configureDependencies({required bool firebaseReady, required bool b
           haptics: sl(),
           ads: sl(),
           homeWidget: sl(),
+          recordSankalp: sl(),
         ))
     ..registerFactory(() => JaapHistoryCubit(getHistory: sl(), deleteSession: sl(), saveSession: sl()));
+
+  // ---- Sankalp (registered before jaap/likhit, which report progress to it)
+  sl
+    ..registerLazySingleton<SankalpLocalDataSource>(() => SankalpLocalDataSourceImpl(sl()))
+    ..registerLazySingleton<SankalpRepository>(() => SankalpRepositoryImpl(sl()))
+    ..registerLazySingleton(() => WatchSankalps(sl()))
+    ..registerLazySingleton(() => GetSankalps(sl()))
+    ..registerLazySingleton(() => SaveSankalp(sl()))
+    ..registerLazySingleton(() => DeleteSankalp(sl()))
+    ..registerLazySingleton(() => RecordSankalpProgress(sl()))
+    ..registerFactory(() => SankalpCubit(
+          getSankalps: sl(),
+          watchSankalps: sl(),
+          saveSankalp: sl(),
+          deleteSankalp: sl(),
+          entitlements: sl(),
+        ));
+
+  // ---- Likhit jaap
+  sl
+    ..registerLazySingleton<LikhitLocalDataSource>(() => LikhitLocalDataSourceImpl(sl()))
+    ..registerLazySingleton<LikhitRepository>(() => LikhitRepositoryImpl(sl()))
+    ..registerLazySingleton(() => GetLikhitStats(sl()))
+    ..registerLazySingleton(() => WriteNaam(sl()))
+    ..registerFactory(() => LikhitJaapCubit(getStats: sl(), writeNaam: sl(), recordSankalp: sl(), sfx: sl(), haptics: sl()));
+
+  // ---- Tirtha yatra
+  sl
+    ..registerLazySingleton<TirthaLocalDataSource>(() => TirthaLocalDataSourceImpl(sl(), sl()))
+    ..registerLazySingleton<TirthaRepository>(() => TirthaRepositoryImpl(sl()))
+    ..registerLazySingleton(() => GetTirthas(sl()))
+    ..registerLazySingleton(() => GetTirthaMarks(sl()))
+    ..registerLazySingleton(() => ToggleVisited(sl()))
+    ..registerLazySingleton(() => ToggleWishlist(sl()))
+    ..registerFactory(() => TirthaCubit(getTirthas: sl(), getMarks: sl(), toggleVisited: sl(), toggleWishlist: sl()));
+
+  // ---- Bhakti Plus (in-app purchase)
+  sl
+    ..registerLazySingleton(() => StoreBillingDataSource(sl()))
+    ..registerLazySingleton<PremiumRepository>(() => PremiumRepositoryImpl(sl()))
+    ..registerLazySingleton(() => GetPremiumOffers(sl()))
+    ..registerLazySingleton(() => BuyPremium(sl()))
+    ..registerLazySingleton(() => RestorePremium(sl()))
+    ..registerLazySingleton(() => PremiumCubit(
+          repository: sl(),
+          getOffers: sl(),
+          buy: sl(),
+          restore: sl(),
+          entitlements: sl(),
+          ads: sl(),
+        ));
 
   // ---- Puja
   sl

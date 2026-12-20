@@ -74,7 +74,9 @@ class LibraryPage extends StatelessWidget {
                   if (s.status == LoadStatus.loading || s.status == LoadStatus.initial)
                     const SliverFillRemaining(child: LoadingView())
                   else if (s.visible.isEmpty)
-                    SliverFillRemaining(child: MessageView(title: context.l10n.noResults, icon: Icons.search_off_rounded))
+                    SliverFillRemaining(
+                      child: MessageView(title: context.l10n.noResults, icon: Icons.search_off_rounded),
+                    )
                   else
                     SliverPadding(
                       padding: const EdgeInsets.fromLTRB(20, 4, 20, 0),

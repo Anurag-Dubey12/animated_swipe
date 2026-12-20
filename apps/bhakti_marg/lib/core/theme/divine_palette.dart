@@ -27,8 +27,19 @@ class DivinePalette {
     glow: Color(0xFFFFC46B),
   );
 
+  /// Bhakti Plus exclusive: temple gold on deep maroon.
+  static const swarna = DivinePalette(
+    id: 'swarna',
+    name: 'Swarna (Bhakti Plus)',
+    primary: Color(0xFFB8860B),
+    secondary: Color(0xFF7B1E1E),
+    glow: Color(0xFFFFE08A),
+  );
+
+  static const premiumIds = {'swarna'};
+
   /// Saffron first, then one palette per deity (generated from deities.json).
-  static const all = <String, DivinePalette>{'default': saffron, ...deityPalettes};
+  static const all = <String, DivinePalette>{'default': saffron, 'swarna': swarna, ...deityPalettes};
 
   static DivinePalette of(String? id) => all[id] ?? saffron;
 }

@@ -6,6 +6,14 @@ abstract final class AppConstants {
   static const jaapTargets = [11, 21, 51, 108, 216, 540, 1008];
 }
 
+/// Store product ids for Bhakti Plus. Create these in Play Console
+/// (one-time product + subscription) and App Store Connect.
+abstract final class PremiumProducts {
+  static const lifetime = 'bhakti_plus_lifetime';
+  static const yearly = 'bhakti_plus_yearly';
+  static const all = {lifetime, yearly};
+}
+
 /// Firestore collection names. Content collections are public read-only,
 /// user collections live under `users/{uid}/...`.
 abstract final class Collections {

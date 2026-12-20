@@ -8,11 +8,12 @@ import '../../../../app/router/routes.dart';
 import '../../../../core/theme/divine_colors.dart';
 import '../../../../core/widgets/divine_background.dart';
 import '../../../deity/presentation/cubit/deity_list_cubit.dart';
+import '../../../../l10n/app_localizations.dart';
 import '../../../settings/presentation/cubit/settings_cubit.dart';
 import '../cubit/onboarding_cubit.dart';
 import '../widgets/onboarding_steps.dart';
 
-/// Five calm steps: welcome -> what you can do -> choose your Ishta Devta
+/// Six calm steps: language -> welcome -> what you can do -> Ishta Devta
 /// (the app re-themes live) -> name & reminders -> a blessing to begin.
 class OnboardingPage extends StatefulWidget {
   const OnboardingPage({super.key});
@@ -65,7 +66,7 @@ class _OnboardingPageState extends State<OnboardingPage> {
                             child: IconButton(onPressed: s.page > 0 ? cubit.back : null, icon: const Icon(Icons.arrow_back_rounded)),
                           ),
                           const Spacer(),
-                          if (s.page < 2) TextButton(onPressed: () => cubit.goTo(2), child: const Text('Skip')),
+                          if (s.page > 0 && s.page < OnboardingState.ishtaPage) TextButton(onPressed: () => cubit.goTo(OnboardingState.ishtaPage), child: Text(context.l10n.skip)),
                         ],
                       ),
                     ),
@@ -74,6 +75,7 @@ class _OnboardingPageState extends State<OnboardingPage> {
                         controller: _pager,
                         physics: const NeverScrollableScrollPhysics(),
                         children: const [
+                          LanguageStep(),
                           WelcomeStep(),
                           FeaturesStep(),
                           IshtaStep(),
@@ -92,8 +94,13 @@ class _OnboardingPageState extends State<OnboardingPage> {
                           child: AnimatedSwitcher(
                             duration: const Duration(milliseconds: 250),
                             child: Text(
-                              switch (s.page) { 0 => 'Begin the journey', 2 when s.ishtaId == null => 'Choose a deity', 4 => 'Enter the mandir 🙏', _ => 'Continue' },
-                              key: ValueKey('${s.page}${s.ishtaId}'),
+                              switch (s.page) {
+                                1 => context.l10n.beginJourney,
+                                OnboardingState.ishtaPage when s.ishtaId == null => context.l10n.chooseDeityFirst,
+                                5 => context.l10n.enterMandir,
+                                _ => context.l10n.continueLabel,
+                              },
+                              key: ValueKey('${s.page}${s.ishtaId}${context.l10n.languageCode}'),
                             ),
                           ),
                         ),

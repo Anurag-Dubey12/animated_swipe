@@ -1,0 +1,1299 @@
+[
+ {
+  "id": "somnath",
+  "name": "Somnath",
+  "nameNative": "सोमनाथ",
+  "place": "Prabhas Patan",
+  "state": "Gujarat",
+  "categories": [
+   "jyotirlinga"
+  ],
+  "deityIds": [
+   "shiva"
+  ],
+  "tradition": "hindu",
+  "description": "First of the twelve Jyotirlingas, on the Arabian Sea shore; rebuilt many times through history.",
+  "bestTime": "Oct–Mar",
+  "lat": 20.888,
+  "lng": 70.401,
+  "order": 0
+ },
+ {
+  "id": "mallikarjuna",
+  "name": "Mallikarjuna",
+  "nameNative": "శ్రీశైలం మల్లికార్జున",
+  "place": "Srisailam",
+  "state": "Andhra Pradesh",
+  "categories": [
+   "jyotirlinga",
+   "shakti_peeth"
+  ],
+  "deityIds": [
+   "shiva",
+   "parvati"
+  ],
+  "tradition": "hindu",
+  "description": "Jyotirlinga and Shakti Peeth together on the Nallamala hills above the Krishna river.",
+  "bestTime": "Oct–Feb",
+  "lat": 16.074,
+  "lng": 78.868,
+  "order": 1
+ },
+ {
+  "id": "mahakaleshwar",
+  "name": "Mahakaleshwar",
+  "nameNative": "महाकालेश्वर",
+  "place": "Ujjain",
+  "state": "Madhya Pradesh",
+  "categories": [
+   "jyotirlinga"
+  ],
+  "deityIds": [
+   "shiva"
+  ],
+  "tradition": "hindu",
+  "description": "The south-facing Jyotirlinga famed for the pre-dawn Bhasma Aarti; host of the Simhastha Kumbh.",
+  "bestTime": "Oct–Mar",
+  "lat": 23.183,
+  "lng": 75.768,
+  "order": 2
+ },
+ {
+  "id": "omkareshwar",
+  "name": "Omkareshwar",
+  "nameNative": "ओंकारेश्वर",
+  "place": "Mandhata island",
+  "state": "Madhya Pradesh",
+  "categories": [
+   "jyotirlinga"
+  ],
+  "deityIds": [
+   "shiva"
+  ],
+  "tradition": "hindu",
+  "description": "Jyotirlinga on an Om-shaped island in the Narmada.",
+  "bestTime": "Oct–Mar",
+  "lat": 22.245,
+  "lng": 76.151,
+  "order": 3
+ },
+ {
+  "id": "kedarnath",
+  "name": "Kedarnath",
+  "nameNative": "केदारनाथ",
+  "place": "Rudraprayag",
+  "state": "Uttarakhand",
+  "categories": [
+   "jyotirlinga",
+   "chota_char_dham"
+  ],
+  "deityIds": [
+   "shiva"
+  ],
+  "tradition": "hindu",
+  "description": "Himalayan Jyotirlinga at 3,583 m, open roughly May to November; reached by a 16 km trek.",
+  "bestTime": "May–Jun, Sep–Oct",
+  "lat": 30.735,
+  "lng": 79.067,
+  "order": 4
+ },
+ {
+  "id": "bhimashankar",
+  "name": "Bhimashankar",
+  "nameNative": "भीमाशंकर",
+  "place": "Pune district",
+  "state": "Maharashtra",
+  "categories": [
+   "jyotirlinga"
+  ],
+  "deityIds": [
+   "shiva"
+  ],
+  "tradition": "hindu",
+  "description": "Jyotirlinga in the Sahyadri forests, source of the Bhima river.",
+  "bestTime": "Aug–Feb",
+  "lat": 19.072,
+  "lng": 73.536,
+  "order": 5
+ },
+ {
+  "id": "kashi_vishwanath",
+  "name": "Kashi Vishwanath",
+  "nameNative": "काशी विश्वनाथ",
+  "place": "Varanasi",
+  "state": "Uttar Pradesh",
+  "categories": [
+   "jyotirlinga"
+  ],
+  "deityIds": [
+   "shiva",
+   "annapurna",
+   "bhairav"
+  ],
+  "tradition": "hindu",
+  "description": "The lord of Kashi, the eternal city on the Ganga; Ganga Aarti at Dashashwamedh ghat each evening.",
+  "bestTime": "Oct–Mar",
+  "lat": 25.311,
+  "lng": 83.011,
+  "order": 6
+ },
+ {
+  "id": "trimbakeshwar",
+  "name": "Trimbakeshwar",
+  "nameNative": "त्र्यंबकेश्वर",
+  "place": "Nashik",
+  "state": "Maharashtra",
+  "categories": [
+   "jyotirlinga"
+  ],
+  "deityIds": [
+   "shiva"
+  ],
+  "tradition": "hindu",
+  "description": "Jyotirlinga with three faces of Brahma, Vishnu and Shiva, near the source of the Godavari.",
+  "bestTime": "Jul–Mar",
+  "lat": 19.932,
+  "lng": 73.531,
+  "order": 7
+ },
+ {
+  "id": "vaidyanath",
+  "name": "Baidyanath",
+  "nameNative": "बैद्यनाथ",
+  "place": "Deoghar",
+  "state": "Jharkhand",
+  "categories": [
+   "jyotirlinga",
+   "shakti_peeth"
+  ],
+  "deityIds": [
+   "shiva"
+  ],
+  "tradition": "hindu",
+  "description": "Jyotirlinga where kanwariyas offer Ganga jal through Shravan.",
+  "bestTime": "Jul–Aug, Oct–Mar",
+  "lat": 24.492,
+  "lng": 86.7,
+  "order": 8
+ },
+ {
+  "id": "nageshwar",
+  "name": "Nageshwar",
+  "nameNative": "नागेश्वर",
+  "place": "Dwarka",
+  "state": "Gujarat",
+  "categories": [
+   "jyotirlinga"
+  ],
+  "deityIds": [
+   "shiva"
+  ],
+  "tradition": "hindu",
+  "description": "Jyotirlinga near Dwarka, protector from all poisons.",
+  "bestTime": "Oct–Mar",
+  "lat": 22.336,
+  "lng": 69.087,
+  "order": 9
+ },
+ {
+  "id": "rameswaram",
+  "name": "Ramanathaswamy",
+  "nameNative": "ராமநாதசுவாமி",
+  "place": "Rameswaram",
+  "state": "Tamil Nadu",
+  "categories": [
+   "jyotirlinga",
+   "char_dham"
+  ],
+  "deityIds": [
+   "shiva",
+   "rama"
+  ],
+  "tradition": "hindu",
+  "description": "Jyotirlinga worshipped by Shri Rama; its corridors are the longest of any Indian temple.",
+  "bestTime": "Oct–Apr",
+  "lat": 9.288,
+  "lng": 79.317,
+  "order": 10
+ },
+ {
+  "id": "grishneshwar",
+  "name": "Grishneshwar",
+  "nameNative": "घृष्णेश्वर",
+  "place": "Ellora",
+  "state": "Maharashtra",
+  "categories": [
+   "jyotirlinga"
+  ],
+  "deityIds": [
+   "shiva"
+  ],
+  "tradition": "hindu",
+  "description": "The twelfth Jyotirlinga, beside the Ellora caves.",
+  "bestTime": "Oct–Mar",
+  "lat": 20.025,
+  "lng": 75.17,
+  "order": 11
+ },
+ {
+  "id": "badrinath",
+  "name": "Badrinath",
+  "nameNative": "बद्रीनाथ",
+  "place": "Chamoli",
+  "state": "Uttarakhand",
+  "categories": [
+   "char_dham",
+   "chota_char_dham"
+  ],
+  "deityIds": [
+   "vishnu"
+  ],
+  "tradition": "hindu",
+  "description": "Abode of Badri Narayan on the Alaknanda, one of the Char Dham; open roughly May to November.",
+  "bestTime": "May–Jun, Sep–Oct",
+  "lat": 30.744,
+  "lng": 79.493,
+  "order": 12
+ },
+ {
+  "id": "dwarka",
+  "name": "Dwarkadhish",
+  "nameNative": "द्वारकाधीश",
+  "place": "Dwarka",
+  "state": "Gujarat",
+  "categories": [
+   "char_dham"
+  ],
+  "deityIds": [
+   "dwarkadhish",
+   "krishna"
+  ],
+  "tradition": "hindu",
+  "description": "Krishna's kingdom on the Gujarat coast, one of the Char Dham.",
+  "bestTime": "Oct–Mar",
+  "lat": 22.238,
+  "lng": 68.968,
+  "order": 13
+ },
+ {
+  "id": "puri",
+  "name": "Jagannath Puri",
+  "nameNative": "ଶ୍ରୀ ଜଗନ୍ନାଥ ପୁରୀ",
+  "place": "Puri",
+  "state": "Odisha",
+  "categories": [
+   "char_dham"
+  ],
+  "deityIds": [
+   "jagannath",
+   "krishna"
+  ],
+  "tradition": "hindu",
+  "description": "Home of Jagannath, Balabhadra and Subhadra; Rath Yatra and Mahaprasad of the Ananda Bazaar.",
+  "bestTime": "Oct–Mar, Rath Yatra",
+  "lat": 19.805,
+  "lng": 85.818,
+  "order": 14
+ },
+ {
+  "id": "yamunotri",
+  "name": "Yamunotri",
+  "nameNative": "यमुनोत्री",
+  "place": "Uttarkashi",
+  "state": "Uttarakhand",
+  "categories": [
+   "chota_char_dham"
+  ],
+  "deityIds": [
+   "ganga"
+  ],
+  "tradition": "hindu",
+  "description": "Source of the Yamuna, first stop of the Chota Char Dham.",
+  "bestTime": "May–Jun, Sep–Oct",
+  "lat": 31.025,
+  "lng": 78.461,
+  "order": 15
+ },
+ {
+  "id": "gangotri",
+  "name": "Gangotri",
+  "nameNative": "गंगोत्री",
+  "place": "Uttarkashi",
+  "state": "Uttarakhand",
+  "categories": [
+   "chota_char_dham"
+  ],
+  "deityIds": [
+   "ganga"
+  ],
+  "tradition": "hindu",
+  "description": "Where Ganga descended to earth for Bhagiratha.",
+  "bestTime": "May–Jun, Sep–Oct",
+  "lat": 30.994,
+  "lng": 78.94,
+  "order": 16
+ },
+ {
+  "id": "vaishno_devi",
+  "name": "Vaishno Devi",
+  "nameNative": "माता वैष्णो देवी",
+  "place": "Katra",
+  "state": "Jammu & Kashmir",
+  "categories": [
+   "shakti_peeth"
+  ],
+  "deityIds": [
+   "vaishno"
+  ],
+  "tradition": "hindu",
+  "description": "The holy cave of Mata Rani on Trikuta hill, a 12 km yatra from Katra.",
+  "bestTime": "Mar–Oct",
+  "lat": 33.03,
+  "lng": 74.948,
+  "order": 17
+ },
+ {
+  "id": "kamakhya",
+  "name": "Kamakhya",
+  "nameNative": "কামাখ্যা",
+  "place": "Guwahati",
+  "state": "Assam",
+  "categories": [
+   "shakti_peeth"
+  ],
+  "deityIds": [
+   "kamakhya"
+  ],
+  "tradition": "hindu",
+  "description": "Foremost Shakti Peeth on Nilachal hill; Ambubachi Mela in June.",
+  "bestTime": "Oct–Mar, June",
+  "lat": 26.166,
+  "lng": 91.706,
+  "order": 18
+ },
+ {
+  "id": "kalighat",
+  "name": "Kalighat",
+  "nameNative": "কালীঘাট",
+  "place": "Kolkata",
+  "state": "West Bengal",
+  "categories": [
+   "shakti_peeth"
+  ],
+  "deityIds": [
+   "kali"
+  ],
+  "tradition": "hindu",
+  "description": "Ancient Shakti Peeth of Maa Kali in Kolkata.",
+  "bestTime": "Oct–Feb",
+  "lat": 22.52,
+  "lng": 88.342,
+  "order": 19
+ },
+ {
+  "id": "dakshineswar",
+  "name": "Dakshineswar",
+  "nameNative": "দক্ষিণেশ্বর",
+  "place": "Kolkata",
+  "state": "West Bengal",
+  "categories": [],
+  "deityIds": [
+   "kali",
+   "ramakrishna"
+  ],
+  "tradition": "hindu",
+  "description": "Bhavatarini Kali temple on the Hooghly where Sri Ramakrishna lived.",
+  "bestTime": "Oct–Feb",
+  "lat": 22.655,
+  "lng": 88.357,
+  "order": 20
+ },
+ {
+  "id": "jwalamukhi",
+  "name": "Jwala Ji",
+  "nameNative": "ज्वाला जी",
+  "place": "Kangra",
+  "state": "Himachal Pradesh",
+  "categories": [
+   "shakti_peeth"
+  ],
+  "deityIds": [
+   "jwala_ji"
+  ],
+  "tradition": "hindu",
+  "description": "Eternal flames from the rock worshipped as the goddess.",
+  "bestTime": "Mar–Jun, Sep–Nov",
+  "lat": 31.876,
+  "lng": 76.322,
+  "order": 21
+ },
+ {
+  "id": "chintpurni",
+  "name": "Chintpurni",
+  "nameNative": "चिंतपूर्णी",
+  "place": "Una",
+  "state": "Himachal Pradesh",
+  "categories": [
+   "shakti_peeth"
+  ],
+  "deityIds": [
+   "chintpurni"
+  ],
+  "tradition": "hindu",
+  "description": "Chhinnamastika Shakti Peeth beloved of Punjabi families.",
+  "bestTime": "Mar–Jun, Navratri",
+  "lat": 31.825,
+  "lng": 75.995,
+  "order": 22
+ },
+ {
+  "id": "naina_devi",
+  "name": "Naina Devi",
+  "nameNative": "नैना देवी",
+  "place": "Bilaspur",
+  "state": "Himachal Pradesh",
+  "categories": [
+   "shakti_peeth"
+  ],
+  "deityIds": [
+   "durga"
+  ],
+  "tradition": "hindu",
+  "description": "Hilltop Shakti Peeth above the Gobind Sagar lake.",
+  "bestTime": "Mar–Jun, Navratri",
+  "lat": 31.306,
+  "lng": 76.537,
+  "order": 23
+ },
+ {
+  "id": "ambaji",
+  "name": "Ambaji",
+  "nameNative": "અંબાજી",
+  "place": "Banaskantha",
+  "state": "Gujarat",
+  "categories": [
+   "shakti_peeth"
+  ],
+  "deityIds": [
+   "ambaji"
+  ],
+  "tradition": "hindu",
+  "description": "Shakti Peeth worshipped through the Visa Yantra; Bhadarvi Poonam fair.",
+  "bestTime": "Navratri, Bhadarvi Poonam",
+  "lat": 24.336,
+  "lng": 72.85,
+  "order": 24
+ },
+ {
+  "id": "tuljapur",
+  "name": "Tulja Bhavani",
+  "nameNative": "तुळजाभवानी",
+  "place": "Tuljapur",
+  "state": "Maharashtra",
+  "categories": [
+   "shakti_peeth"
+  ],
+  "deityIds": [
+   "tulja_bhavani"
+  ],
+  "tradition": "hindu",
+  "description": "Kuladevi of Maharashtra who blessed Shivaji Maharaj.",
+  "bestTime": "Oct–Feb, Navratri",
+  "lat": 18.011,
+  "lng": 76.07,
+  "order": 25
+ },
+ {
+  "id": "kolhapur",
+  "name": "Mahalakshmi Kolhapur",
+  "nameNative": "करवीर निवासिनी अंबाबाई",
+  "place": "Kolhapur",
+  "state": "Maharashtra",
+  "categories": [
+   "shakti_peeth"
+  ],
+  "deityIds": [
+   "lakshmi"
+  ],
+  "tradition": "hindu",
+  "description": "Ambabai, one of the Shakti Peeths; the Kiranotsav sun rays touch the deity.",
+  "bestTime": "Oct–Feb",
+  "lat": 16.699,
+  "lng": 74.224,
+  "order": 26
+ },
+ {
+  "id": "chamundi",
+  "name": "Chamundi Hill",
+  "nameNative": "ಚಾಮುಂಡಿ ಬೆಟ್ಟ",
+  "place": "Mysuru",
+  "state": "Karnataka",
+  "categories": [
+   "shakti_peeth"
+  ],
+  "deityIds": [
+   "chamundeshwari"
+  ],
+  "tradition": "hindu",
+  "description": "Chamundeshwari above Mysuru, centre of the royal Dasara.",
+  "bestTime": "Oct–Feb, Dasara",
+  "lat": 12.272,
+  "lng": 76.671,
+  "order": 27
+ },
+ {
+  "id": "madurai",
+  "name": "Meenakshi Amman",
+  "nameNative": "மீனாட்சி அம்மன்",
+  "place": "Madurai",
+  "state": "Tamil Nadu",
+  "categories": [
+   "shakti_peeth"
+  ],
+  "deityIds": [
+   "meenakshi",
+   "shiva"
+  ],
+  "tradition": "hindu",
+  "description": "Towering gopurams of Meenakshi and Sundareswarar; Chithirai Thiruvizha in April.",
+  "bestTime": "Oct–Apr",
+  "lat": 9.919,
+  "lng": 78.119,
+  "order": 28
+ },
+ {
+  "id": "tirumala",
+  "name": "Tirumala",
+  "nameNative": "తిరుమల",
+  "place": "Tirupati",
+  "state": "Andhra Pradesh",
+  "categories": [
+   "divya_desam"
+  ],
+  "deityIds": [
+   "venkateswara"
+  ],
+  "tradition": "hindu",
+  "description": "Sri Venkateswara on the seven hills, among the most visited shrines on earth.",
+  "bestTime": "Sep–Feb",
+  "lat": 13.683,
+  "lng": 79.347,
+  "order": 29
+ },
+ {
+  "id": "srirangam",
+  "name": "Srirangam",
+  "nameNative": "ஸ்ரீரங்கம்",
+  "place": "Tiruchirappalli",
+  "state": "Tamil Nadu",
+  "categories": [
+   "divya_desam"
+  ],
+  "deityIds": [
+   "ranganatha"
+  ],
+  "tradition": "hindu",
+  "description": "Foremost of the 108 Divya Desams, an island temple-town on the Kaveri.",
+  "bestTime": "Oct–Mar, Vaikunta Ekadasi",
+  "lat": 10.862,
+  "lng": 78.689,
+  "order": 30
+ },
+ {
+  "id": "guruvayur",
+  "name": "Guruvayur",
+  "nameNative": "ഗുരുവായൂർ",
+  "place": "Thrissur",
+  "state": "Kerala",
+  "categories": [],
+  "deityIds": [
+   "guruvayurappan"
+  ],
+  "tradition": "hindu",
+  "description": "Dwarka of the South, where child Krishna is worshipped.",
+  "bestTime": "Aug–Mar",
+  "lat": 10.594,
+  "lng": 76.041,
+  "order": 31
+ },
+ {
+  "id": "padmanabha",
+  "name": "Padmanabhaswamy",
+  "nameNative": "പത്മനാഭസ്വാമി",
+  "place": "Thiruvananthapuram",
+  "state": "Kerala",
+  "categories": [
+   "divya_desam"
+  ],
+  "deityIds": [
+   "vishnu"
+  ],
+  "tradition": "hindu",
+  "description": "Vishnu reclining on Anantha; strict traditional dress code.",
+  "bestTime": "Oct–Mar",
+  "lat": 8.483,
+  "lng": 76.944,
+  "order": 32
+ },
+ {
+  "id": "sabarimala",
+  "name": "Sabarimala",
+  "nameNative": "ശബരിമല",
+  "place": "Pathanamthitta",
+  "state": "Kerala",
+  "categories": [],
+  "deityIds": [
+   "ayyappa"
+  ],
+  "tradition": "hindu",
+  "description": "Hill shrine of Ayyappa; Mandala-Makaravilakku season from mid-November to January.",
+  "bestTime": "Nov–Jan",
+  "lat": 9.434,
+  "lng": 77.081,
+  "order": 33
+ },
+ {
+  "id": "palani",
+  "name": "Palani",
+  "nameNative": "பழனி",
+  "place": "Dindigul",
+  "state": "Tamil Nadu",
+  "categories": [
+   "arupadai_veedu"
+  ],
+  "deityIds": [
+   "kartikeya"
+  ],
+  "tradition": "hindu",
+  "description": "Hilltop abode of Dandayudhapani Murugan; Thaipusam pilgrimage.",
+  "bestTime": "Jan–Feb, Thaipusam",
+  "lat": 10.449,
+  "lng": 77.52,
+  "order": 34
+ },
+ {
+  "id": "vrindavan",
+  "name": "Vrindavan",
+  "nameNative": "वृंदावन",
+  "place": "Mathura",
+  "state": "Uttar Pradesh",
+  "categories": [
+   "braj"
+  ],
+  "deityIds": [
+   "krishna",
+   "radha"
+  ],
+  "tradition": "hindu",
+  "description": "Krishna's childhood land: Banke Bihari, ISKCON, Prem Mandir and the parikrama.",
+  "bestTime": "Oct–Mar, Holi, Janmashtami",
+  "lat": 27.581,
+  "lng": 77.7,
+  "order": 35
+ },
+ {
+  "id": "mathura",
+  "name": "Shri Krishna Janmabhoomi",
+  "nameNative": "श्रीकृष्ण जन्मभूमि",
+  "place": "Mathura",
+  "state": "Uttar Pradesh",
+  "categories": [
+   "braj"
+  ],
+  "deityIds": [
+   "krishna"
+  ],
+  "tradition": "hindu",
+  "description": "Birthplace of Krishna; Vishram Ghat aarti on the Yamuna.",
+  "bestTime": "Oct–Mar, Janmashtami",
+  "lat": 27.504,
+  "lng": 77.669,
+  "order": 36
+ },
+ {
+  "id": "ayodhya",
+  "name": "Ayodhya Ram Mandir",
+  "nameNative": "अयोध्या राम मंदिर",
+  "place": "Ayodhya",
+  "state": "Uttar Pradesh",
+  "categories": [],
+  "deityIds": [
+   "rama",
+   "hanuman"
+  ],
+  "tradition": "hindu",
+  "description": "Janmabhoomi of Shri Ram with Hanumangarhi and the Saryu ghats.",
+  "bestTime": "Oct–Mar, Ram Navami",
+  "lat": 26.796,
+  "lng": 82.194,
+  "order": 37
+ },
+ {
+  "id": "nathdwara",
+  "name": "Nathdwara",
+  "nameNative": "नाथद्वारा",
+  "place": "Rajsamand",
+  "state": "Rajasthan",
+  "categories": [],
+  "deityIds": [
+   "shrinathji"
+  ],
+  "tradition": "hindu",
+  "description": "Shrinathji's haveli with eight daily jhanki darshans.",
+  "bestTime": "Oct–Mar, Annakut",
+  "lat": 24.938,
+  "lng": 73.822,
+  "order": 38
+ },
+ {
+  "id": "pandharpur",
+  "name": "Pandharpur",
+  "nameNative": "पंढरपूर",
+  "place": "Solapur",
+  "state": "Maharashtra",
+  "categories": [],
+  "deityIds": [
+   "vitthal",
+   "tukaram",
+   "dnyaneshwar"
+  ],
+  "tradition": "hindu",
+  "description": "Vitthal-Rakhumai on the Chandrabhaga; the Ashadhi wari arrives here.",
+  "bestTime": "Ashadhi & Kartiki Ekadashi",
+  "lat": 17.667,
+  "lng": 75.323,
+  "order": 39
+ },
+ {
+  "id": "siddhivinayak",
+  "name": "Siddhivinayak",
+  "nameNative": "सिद्धिविनायक",
+  "place": "Mumbai",
+  "state": "Maharashtra",
+  "categories": [],
+  "deityIds": [
+   "ganesha"
+  ],
+  "tradition": "hindu",
+  "description": "Mumbai's beloved Ganpati with the right-turned trunk.",
+  "bestTime": "All year, Tuesdays",
+  "lat": 19.017,
+  "lng": 72.83,
+  "order": 40
+ },
+ {
+  "id": "morgaon",
+  "name": "Morgaon Mayureshwar",
+  "nameNative": "मोरगाव मयूरेश्वर",
+  "place": "Pune district",
+  "state": "Maharashtra",
+  "categories": [
+   "ashtavinayak"
+  ],
+  "deityIds": [
+   "ganesha"
+  ],
+  "tradition": "hindu",
+  "description": "Start and end of the Ashtavinayak yatra.",
+  "bestTime": "Aug–Feb",
+  "lat": 18.276,
+  "lng": 74.321,
+  "order": 41
+ },
+ {
+  "id": "shirdi",
+  "name": "Shirdi",
+  "nameNative": "शिर्डी",
+  "place": "Ahilyanagar",
+  "state": "Maharashtra",
+  "categories": [],
+  "deityIds": [
+   "sai_baba"
+  ],
+  "tradition": "hindu",
+  "description": "Samadhi Mandir of Sai Baba; Ram Navami and Guru Purnima festivals.",
+  "bestTime": "Oct–Mar, Thursdays",
+  "lat": 19.766,
+  "lng": 74.477,
+  "order": 42
+ },
+ {
+  "id": "akkalkot",
+  "name": "Akkalkot",
+  "nameNative": "अक्कलकोट",
+  "place": "Solapur",
+  "state": "Maharashtra",
+  "categories": [],
+  "deityIds": [
+   "swami_samarth"
+  ],
+  "tradition": "hindu",
+  "description": "Vatavriksha math of Shri Swami Samarth.",
+  "bestTime": "All year",
+  "lat": 17.525,
+  "lng": 76.206,
+  "order": 43
+ },
+ {
+  "id": "jejuri",
+  "name": "Jejuri",
+  "nameNative": "जेजुरी",
+  "place": "Pune district",
+  "state": "Maharashtra",
+  "categories": [],
+  "deityIds": [
+   "khandoba"
+  ],
+  "tradition": "hindu",
+  "description": "Khandoba's golden fort-temple; turmeric (bhandara) showers on Somvati Amavasya.",
+  "bestTime": "Oct–Feb, Champa Shashthi",
+  "lat": 18.276,
+  "lng": 74.159,
+  "order": 44
+ },
+ {
+  "id": "khatu",
+  "name": "Khatu Shyam Ji",
+  "nameNative": "खाटू श्याम जी",
+  "place": "Sikar",
+  "state": "Rajasthan",
+  "categories": [],
+  "deityIds": [
+   "khatu_shyam"
+  ],
+  "tradition": "hindu",
+  "description": "Temple of Shyam Baba; the Phalgun mela peaks on Ekadashi.",
+  "bestTime": "Phalgun mela, Ekadashi",
+  "lat": 27.364,
+  "lng": 75.402,
+  "order": 45
+ },
+ {
+  "id": "pushkar",
+  "name": "Pushkar",
+  "nameNative": "पुष्कर",
+  "place": "Ajmer",
+  "state": "Rajasthan",
+  "categories": [],
+  "deityIds": [
+   "brahma"
+  ],
+  "tradition": "hindu",
+  "description": "The rare Brahma temple beside the holy Pushkar lake.",
+  "bestTime": "Oct–Mar, Kartik Purnima",
+  "lat": 26.487,
+  "lng": 74.554,
+  "order": 46
+ },
+ {
+  "id": "mantralayam",
+  "name": "Mantralayam",
+  "nameNative": "ಮಂತ್ರಾಲಯ",
+  "place": "Kurnool",
+  "state": "Andhra Pradesh",
+  "categories": [],
+  "deityIds": [
+   "raghavendra"
+  ],
+  "tradition": "hindu",
+  "description": "Brindavana of Guru Raghavendra on the Tungabhadra.",
+  "bestTime": "Oct–Mar, Aradhana",
+  "lat": 15.941,
+  "lng": 77.427,
+  "order": 47
+ },
+ {
+  "id": "haridwar",
+  "name": "Haridwar Har Ki Pauri",
+  "nameNative": "हर की पौड़ी",
+  "place": "Haridwar",
+  "state": "Uttarakhand",
+  "categories": [
+   "kumbh"
+  ],
+  "deityIds": [
+   "ganga"
+  ],
+  "tradition": "hindu",
+  "description": "Ganga enters the plains; the evening Ganga Aarti is unforgettable.",
+  "bestTime": "Oct–Apr",
+  "lat": 29.956,
+  "lng": 78.171,
+  "order": 48
+ },
+ {
+  "id": "prayagraj",
+  "name": "Triveni Sangam",
+  "nameNative": "त्रिवेणी संगम",
+  "place": "Prayagraj",
+  "state": "Uttar Pradesh",
+  "categories": [
+   "kumbh"
+  ],
+  "deityIds": [
+   "ganga"
+  ],
+  "tradition": "hindu",
+  "description": "Confluence of Ganga, Yamuna and the unseen Saraswati; Magh Mela and Kumbh.",
+  "bestTime": "Jan–Feb, Magh Mela",
+  "lat": 25.424,
+  "lng": 81.885,
+  "order": 49
+ },
+ {
+  "id": "gaya",
+  "name": "Vishnupad, Gaya",
+  "nameNative": "विष्णुपद गया",
+  "place": "Gaya",
+  "state": "Bihar",
+  "categories": [],
+  "deityIds": [
+   "vishnu"
+  ],
+  "tradition": "hindu",
+  "description": "Temple over Vishnu's footprint, where Hindus offer pind daan for ancestors.",
+  "bestTime": "Pitru Paksha, Oct–Mar",
+  "lat": 24.776,
+  "lng": 85.008,
+  "order": 50
+ },
+ {
+  "id": "harmandir",
+  "name": "Sri Harmandir Sahib",
+  "nameNative": "ਸ੍ਰੀ ਹਰਿਮੰਦਰ ਸਾਹਿਬ",
+  "place": "Amritsar",
+  "state": "Punjab",
+  "categories": [
+   "takht"
+  ],
+  "deityIds": [
+   "waheguru",
+   "guru_nanak"
+  ],
+  "tradition": "sikh",
+  "description": "The Golden Temple with Sri Akal Takht Sahib; the langar serves everyone, day and night.",
+  "bestTime": "All year, Gurpurab, Vaisakhi",
+  "lat": 31.62,
+  "lng": 74.876,
+  "order": 51
+ },
+ {
+  "id": "anandpur",
+  "name": "Takht Sri Keshgarh Sahib",
+  "nameNative": "ਤਖ਼ਤ ਸ੍ਰੀ ਕੇਸਗੜ੍ਹ ਸਾਹਿਬ",
+  "place": "Anandpur Sahib",
+  "state": "Punjab",
+  "categories": [
+   "takht"
+  ],
+  "deityIds": [
+   "guru_gobind_singh"
+  ],
+  "tradition": "sikh",
+  "description": "Birthplace of the Khalsa (Vaisakhi 1699); Hola Mohalla is celebrated here.",
+  "bestTime": "Hola Mohalla, Vaisakhi",
+  "lat": 31.233,
+  "lng": 76.503,
+  "order": 52
+ },
+ {
+  "id": "damdama",
+  "name": "Takht Sri Damdama Sahib",
+  "nameNative": "ਤਖ਼ਤ ਸ੍ਰੀ ਦਮਦਮਾ ਸਾਹਿਬ",
+  "place": "Talwandi Sabo",
+  "state": "Punjab",
+  "categories": [
+   "takht"
+  ],
+  "deityIds": [
+   "guru_gobind_singh"
+  ],
+  "tradition": "sikh",
+  "description": "Where Guru Gobind Singh Ji completed the final recension of the Guru Granth Sahib.",
+  "bestTime": "Vaisakhi",
+  "lat": 29.986,
+  "lng": 75.083,
+  "order": 53
+ },
+ {
+  "id": "patna_sahib",
+  "name": "Takht Sri Patna Sahib",
+  "nameNative": "ਤਖ਼ਤ ਸ੍ਰੀ ਪਟਨਾ ਸਾਹਿਬ",
+  "place": "Patna",
+  "state": "Bihar",
+  "categories": [
+   "takht"
+  ],
+  "deityIds": [
+   "guru_gobind_singh"
+  ],
+  "tradition": "sikh",
+  "description": "Birthplace of Guru Gobind Singh Ji.",
+  "bestTime": "Prakash Purab (Dec–Jan)",
+  "lat": 25.595,
+  "lng": 85.23,
+  "order": 54
+ },
+ {
+  "id": "hazur_sahib",
+  "name": "Takht Sri Hazur Sahib",
+  "nameNative": "ਤਖ਼ਤ ਸ੍ਰੀ ਹਜ਼ੂਰ ਸਾਹਿਬ",
+  "place": "Nanded",
+  "state": "Maharashtra",
+  "categories": [
+   "takht"
+  ],
+  "deityIds": [
+   "guru_gobind_singh"
+  ],
+  "tradition": "sikh",
+  "description": "Where Guru Gobind Singh Ji declared the Guru Granth Sahib the eternal Guru.",
+  "bestTime": "Oct–Mar",
+  "lat": 19.152,
+  "lng": 77.313,
+  "order": 55
+ },
+ {
+  "id": "hemkund",
+  "name": "Hemkund Sahib",
+  "nameNative": "ਹੇਮਕੁੰਟ ਸਾਹਿਬ",
+  "place": "Chamoli",
+  "state": "Uttarakhand",
+  "categories": [],
+  "deityIds": [
+   "guru_gobind_singh"
+  ],
+  "tradition": "sikh",
+  "description": "High Himalayan gurdwara by a glacial lake, open June to October.",
+  "bestTime": "Jun–Sep",
+  "lat": 30.698,
+  "lng": 79.622,
+  "order": 56
+ },
+ {
+  "id": "bangla_sahib",
+  "name": "Gurdwara Bangla Sahib",
+  "nameNative": "ਗੁਰਦੁਆਰਾ ਬੰਗਲਾ ਸਾਹਿਬ",
+  "place": "New Delhi",
+  "state": "Delhi",
+  "categories": [],
+  "deityIds": [
+   "waheguru"
+  ],
+  "tradition": "sikh",
+  "description": "Associated with Guru Har Krishan Ji; its sarovar water is held sacred.",
+  "bestTime": "All year",
+  "lat": 28.626,
+  "lng": 77.209,
+  "order": 57
+ },
+ {
+  "id": "nankana",
+  "name": "Nankana Sahib",
+  "nameNative": "ਨਨਕਾਣਾ ਸਾਹਿਬ",
+  "place": "Nankana Sahib",
+  "state": "Punjab (Pakistan)",
+  "categories": [],
+  "deityIds": [
+   "guru_nanak"
+  ],
+  "tradition": "sikh",
+  "description": "Birthplace of Guru Nanak Dev Ji; visited by jathas on Gurpurab.",
+  "bestTime": "Gurpurab (Kartik Purnima)",
+  "lat": 31.45,
+  "lng": 73.707,
+  "order": 58
+ },
+ {
+  "id": "palitana",
+  "name": "Palitana Shatrunjaya",
+  "nameNative": "પાલીતાણા શત્રુંજય",
+  "place": "Bhavnagar",
+  "state": "Gujarat",
+  "categories": [
+   "jain_tirtha"
+  ],
+  "deityIds": [
+   "rishabhdev"
+  ],
+  "tradition": "jain",
+  "description": "Over 800 temples on Shatrunjaya hill, sacred to Adinath; climbing 3,500 steps.",
+  "bestTime": "Oct–Mar (closed in monsoon)",
+  "lat": 21.48,
+  "lng": 71.8,
+  "order": 59
+ },
+ {
+  "id": "shikharji",
+  "name": "Sammed Shikharji",
+  "nameNative": "सम्मेद शिखरजी",
+  "place": "Giridih",
+  "state": "Jharkhand",
+  "categories": [
+   "jain_tirtha"
+  ],
+  "deityIds": [
+   "parshvanath",
+   "mahavir"
+  ],
+  "tradition": "jain",
+  "description": "Where twenty of the twenty-four Tirthankaras attained moksha; 27 km parikrama.",
+  "bestTime": "Oct–Mar",
+  "lat": 23.962,
+  "lng": 86.137,
+  "order": 60
+ },
+ {
+  "id": "shravanabelagola",
+  "name": "Shravanabelagola",
+  "nameNative": "ಶ್ರವಣಬೆಳಗೊಳ",
+  "place": "Hassan",
+  "state": "Karnataka",
+  "categories": [
+   "jain_tirtha"
+  ],
+  "deityIds": [
+   "rishabhdev"
+  ],
+  "tradition": "jain",
+  "description": "57-foot monolith of Bahubali Gommateshwara; Mahamastakabhisheka every 12 years.",
+  "bestTime": "Oct–Mar",
+  "lat": 12.855,
+  "lng": 76.485,
+  "order": 61
+ },
+ {
+  "id": "dilwara",
+  "name": "Dilwara Temples",
+  "nameNative": "देलवाड़ा",
+  "place": "Mount Abu",
+  "state": "Rajasthan",
+  "categories": [
+   "jain_tirtha"
+  ],
+  "deityIds": [
+   "rishabhdev",
+   "parshvanath"
+  ],
+  "tradition": "jain",
+  "description": "Marble temples with unrivalled carving.",
+  "bestTime": "Oct–Mar",
+  "lat": 24.609,
+  "lng": 72.723,
+  "order": 62
+ },
+ {
+  "id": "pawapuri",
+  "name": "Pawapuri",
+  "nameNative": "पावापुरी",
+  "place": "Nalanda",
+  "state": "Bihar",
+  "categories": [
+   "jain_tirtha"
+  ],
+  "deityIds": [
+   "mahavir"
+  ],
+  "tradition": "jain",
+  "description": "Where Bhagwan Mahavir attained nirvana; the Jal Mandir stands in a lotus pond.",
+  "bestTime": "Diwali, Oct–Mar",
+  "lat": 25.09,
+  "lng": 85.53,
+  "order": 63
+ },
+ {
+  "id": "bodhgaya",
+  "name": "Bodh Gaya",
+  "nameNative": "बोधगया",
+  "place": "Gaya",
+  "state": "Bihar",
+  "categories": [
+   "buddhist"
+  ],
+  "deityIds": [
+   "buddha"
+  ],
+  "tradition": "buddhist",
+  "description": "Mahabodhi temple and the Bodhi tree where Siddhartha became the Buddha.",
+  "bestTime": "Oct–Mar, Buddha Purnima",
+  "lat": 24.696,
+  "lng": 84.991,
+  "order": 64
+ },
+ {
+  "id": "sarnath",
+  "name": "Sarnath",
+  "nameNative": "सारनाथ",
+  "place": "Varanasi",
+  "state": "Uttar Pradesh",
+  "categories": [
+   "buddhist"
+  ],
+  "deityIds": [
+   "buddha"
+  ],
+  "tradition": "buddhist",
+  "description": "Deer Park of the first sermon; Dhamek Stupa.",
+  "bestTime": "Oct–Mar",
+  "lat": 25.381,
+  "lng": 83.024,
+  "order": 65
+ },
+ {
+  "id": "kushinagar",
+  "name": "Kushinagar",
+  "nameNative": "कुशीनगर",
+  "place": "Kushinagar",
+  "state": "Uttar Pradesh",
+  "categories": [
+   "buddhist"
+  ],
+  "deityIds": [
+   "buddha"
+  ],
+  "tradition": "buddhist",
+  "description": "Where the Buddha attained mahaparinirvana.",
+  "bestTime": "Oct–Mar",
+  "lat": 26.741,
+  "lng": 83.888,
+  "order": 66
+ },
+ {
+  "id": "lumbini",
+  "name": "Lumbini",
+  "nameNative": "लुम्बिनी",
+  "place": "Rupandehi",
+  "state": "Nepal",
+  "categories": [
+   "buddhist"
+  ],
+  "deityIds": [
+   "buddha"
+  ],
+  "tradition": "buddhist",
+  "description": "Birthplace of Siddhartha Gautama.",
+  "bestTime": "Oct–Mar",
+  "lat": 27.469,
+  "lng": 83.275,
+  "order": 67
+ },
+ {
+  "id": "deekshabhoomi",
+  "name": "Deekshabhoomi",
+  "nameNative": "दीक्षाभूमि",
+  "place": "Nagpur",
+  "state": "Maharashtra",
+  "categories": [
+   "buddhist"
+  ],
+  "deityIds": [
+   "buddha"
+  ],
+  "tradition": "buddhist",
+  "description": "Where Dr B. R. Ambedkar embraced Buddhism in 1956; Dhammachakra Pravartan Din.",
+  "bestTime": "Ashoka Vijayadashami",
+  "lat": 21.128,
+  "lng": 79.067,
+  "order": 68
+ }
+]

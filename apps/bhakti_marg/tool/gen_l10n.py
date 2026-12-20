@@ -1,7 +1,7 @@
 """Generates lib/l10n/app_localizations.dart from tool/l10n_table.py.
 
 Run from the app folder:  python3 tool/gen_l10n.py
-Add a string: add one row to T in l10n_table.py (11 languages, English first).
+Add a string: add one row (use {n} for a number placeholder) to T in l10n_table.py (11 languages, English first).
 """
 import json, os, sys
 sys.path.insert(0, os.path.dirname(__file__))
@@ -42,8 +42,11 @@ w("")
 w("  String get languageCode => _values.containsKey(locale.languageCode) ? locale.languageCode : 'en';")
 w("  String _t(String key) => _values[languageCode]![key] ?? _values['en']![key]!;")
 w("")
-for k in T:
-    w(f"  String get {k} => _t('{k}');")
+for k, v in T.items():
+    if '{n}' in v[0]:
+        w(f"  String {k}(Object n) => _t('{k}').replaceAll('{{n}}', '$n');")
+    else:
+        w(f"  String get {k} => _t('{k}');")
 w("")
 w("  static const _values = <String, Map<String, String>>{")
 for i, l in enumerate(LANGS):

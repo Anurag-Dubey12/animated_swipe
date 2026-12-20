@@ -11,13 +11,16 @@ import 'ad_config.dart';
 class AdsService {
   bool _initialized = false;
   bool _canRequest = false;
+  /// Rewarded 24-hour break from ads.
   bool adFree = false;
+  /// Bhakti Plus members never see ads.
+  bool premium = false;
   InterstitialAd? _interstitial;
   RewardedAd? _rewarded;
   DateTime? _lastInterstitial;
   int _breaks = 0;
 
-  bool get active => AdConfig.adsEnabled && AdConfig.supportedPlatform && !adFree && _canRequest;
+  bool get active => AdConfig.adsEnabled && AdConfig.supportedPlatform && !adFree && !premium && _canRequest;
 
   Future<void> init() async {
     if (_initialized || !AdConfig.adsEnabled || !AdConfig.supportedPlatform) return;

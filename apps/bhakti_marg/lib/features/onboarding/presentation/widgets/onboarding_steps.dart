@@ -2,7 +2,6 @@ import 'package:flutter_animate/flutter_animate.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:material_ui/material_ui.dart';
 
-import '../../../../core/constants/app_constants.dart';
 import '../../../../core/theme/app_typography.dart';
 import '../../../../core/theme/divine_colors.dart';
 import '../../../../core/utils/load_status.dart';
@@ -10,6 +9,8 @@ import '../../../../core/widgets/animated_diya.dart';
 import '../../../../core/widgets/deity_avatar.dart';
 import '../../../../core/widgets/flower_shower.dart';
 import '../../../../core/widgets/glow_om.dart';
+import '../../../../core/widgets/language_picker.dart';
+import '../../../../l10n/app_localizations.dart';
 import '../../../../core/widgets/pressable.dart';
 import '../../../deity/presentation/cubit/deity_list_cubit.dart';
 import '../../../settings/presentation/cubit/settings_cubit.dart';
@@ -30,13 +31,27 @@ class _StepScaffold extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           const SizedBox(height: 12),
-          Text(title, style: AppTypography.display(size: 30, color: context.colors.onSurface)).animate().fadeIn(duration: 500.ms).slideY(begin: 0.2),
+          Text(title, style: AppTypography.script(title, size: 28, weight: FontWeight.w700, color: context.colors.onSurface, height: 1.3)).animate().fadeIn(duration: 500.ms).slideY(begin: 0.2),
           const SizedBox(height: 8),
           Text(subtitle, style: context.text.bodyLarge?.copyWith(color: context.colors.onSurfaceVariant)).animate().fadeIn(delay: 150.ms),
           const SizedBox(height: 20),
           Expanded(child: child),
         ],
       ),
+    );
+  }
+}
+
+class LanguageStep extends StatelessWidget {
+  const LanguageStep({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final l = context.l10n;
+    return _StepScaffold(
+      title: '🙏  ${l.chooseLanguage}',
+      subtitle: l.languageSubtitle,
+      child: const LanguageGrid(),
     );
   }
 }
@@ -55,13 +70,13 @@ class WelcomeStep extends StatelessWidget {
           const SizedBox(height: 28),
           Text('॥ श्री गणेशाय नमः ॥', style: AppTypography.devanagari(size: 20, color: context.colors.primary)).animate().fadeIn(delay: 300.ms),
           const SizedBox(height: 12),
-          Text('Welcome to ${AppConstants.appName}', textAlign: TextAlign.center, style: AppTypography.display(size: 32, color: context.colors.onSurface))
+          Text(context.l10n.welcomeTitle, textAlign: TextAlign.center, style: AppTypography.script(context.l10n.welcomeTitle, size: 30, weight: FontWeight.w700, color: context.colors.onSurface, height: 1.3))
               .animate()
               .fadeIn(delay: 450.ms)
               .slideY(begin: 0.2),
           const SizedBox(height: 12),
           Text(
-            'A quiet space for daily puja, naam jaap, aartis and the sacred calendar, for every deity you love.',
+            context.l10n.welcomeBody,
             textAlign: TextAlign.center,
             style: context.text.bodyLarge?.copyWith(color: context.colors.onSurfaceVariant, height: 1.5),
           ).animate().fadeIn(delay: 650.ms),
@@ -135,17 +150,40 @@ class IshtaStep extends StatelessWidget {
   Widget build(BuildContext context) {
     final selected = context.select((OnboardingCubit c) => c.state.ishtaId);
     return _StepScaffold(
-      title: 'Choose your Ishta Devta',
-      subtitle: 'The app takes on the colours of your chosen deity. You can change this anytime.',
+      title: context.l10n.chooseIshta,
+      subtitle: context.l10n.ishtaSubtitle,
       child: BlocBuilder<DeityListCubit, DeityListState>(
         builder: (context, state) {
           if (state.status != LoadStatus.success) return const Center(child: AnimatedDiya());
-          return GridView.builder(
+          final lang = context.l10n.languageCode;
+          final list = state.visible;
+          return Column(
+            children: [
+              SizedBox(
+                height: 44,
+                child: ListView(
+                  scrollDirection: Axis.horizontal,
+                  children: [
+                    for (final f in DeityFilter.values)
+                      Padding(
+                        padding: const EdgeInsets.only(right: 6),
+                        child: ChoiceChip(
+                          visualDensity: VisualDensity.compact,
+                          label: Text(_filterLabel(context.l10n, f)),
+                          selected: state.filter == f,
+                          onSelected: (_) => context.read<DeityListCubit>().setFilter(f),
+                        ),
+                      ),
+                  ],
+                ),
+              ),
+              const SizedBox(height: 8),
+              Expanded(child: GridView.builder(
             padding: const EdgeInsets.only(bottom: 12),
             gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount: 3, mainAxisSpacing: 12, crossAxisSpacing: 12, childAspectRatio: 0.82),
-            itemCount: state.deities.length,
+            itemCount: list.length,
             itemBuilder: (context, i) {
-              final d = state.deities[i];
+              final d = list[i];
               final isSel = d.id == selected;
               return Pressable(
                 onTap: () {
@@ -170,19 +208,31 @@ class IshtaStep extends StatelessWidget {
                         child: DeityAvatar(symbol: d.symbol, primary: Color(d.primaryColor), secondary: Color(d.secondaryColor), imageUrl: d.imageUrl, size: 58),
                       ),
                       const SizedBox(height: 8),
-                      Text(d.name, maxLines: 1, overflow: TextOverflow.ellipsis, style: context.text.labelLarge?.copyWith(fontWeight: FontWeight.w600)),
-                      Text(d.nameHi, maxLines: 1, overflow: TextOverflow.ellipsis, style: AppTypography.devanagari(size: 12, color: context.colors.onSurfaceVariant, height: 1.3)),
+                      Text(d.localName(lang), maxLines: 1, overflow: TextOverflow.ellipsis, style: AppTypography.script(d.localName(lang), size: 13, weight: FontWeight.w600, height: 1.3)),
+                      Text(d.secondaryName(lang), maxLines: 1, overflow: TextOverflow.ellipsis, style: AppTypography.script(d.secondaryName(lang), size: 11, color: context.colors.onSurfaceVariant, height: 1.3)),
                     ],
                   ),
                 ),
-              ).animate(delay: (40 * i).ms).fadeIn().scale(begin: const Offset(0.9, 0.9));
+              ).animate(delay: (25 * i.clamp(0, 15)).ms).fadeIn().scale(begin: const Offset(0.9, 0.9));
             },
+          )),
+            ],
           );
         },
       ),
     );
   }
 }
+
+String _filterLabel(AppLocalizations l, DeityFilter f) => switch (f) {
+      DeityFilter.all => l.all,
+      DeityFilter.devi => l.devi,
+      DeityFilter.saintsGurus => l.saintsGurus,
+      DeityFilter.hindu => l.traditionHindu,
+      DeityFilter.sikh => l.traditionSikh,
+      DeityFilter.jain => l.traditionJain,
+      DeityFilter.buddhist => l.traditionBuddhist,
+    };
 
 class PersonaliseStep extends StatefulWidget {
   const PersonaliseStep({super.key});

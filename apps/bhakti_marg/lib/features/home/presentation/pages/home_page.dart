@@ -4,6 +4,8 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 import 'package:intl/intl.dart';
 import 'package:material_ui/material_ui.dart';
+
+import '../../../../l10n/app_localizations.dart';
 import 'package:share_plus/share_plus.dart';
 
 import '../../../../app/router/routes.dart';
@@ -68,12 +70,12 @@ class _HomePageState extends State<HomePage> {
                     if (s.verse case final v?)
                       SliverToBoxAdapter(
                         child: Column(children: [
-                          const SectionHeader(title: 'Verse of the day'),
+                          SectionHeader(title: context.l10n.verseOfTheDay),
                           _VerseCard(source: v.source, sanskrit: v.sanskrit, translation: v.translation),
                         ]),
                       ),
                     if (s.nextFestivals.isNotEmpty) ...[
-                      SliverToBoxAdapter(child: SectionHeader(title: 'Upcoming festivals', action: 'See all', onAction: () => context.push(Routes.festivals))),
+                      SliverToBoxAdapter(child: SectionHeader(title: context.l10n.upcomingFestivals, action: context.l10n.seeAll, onAction: () => context.push(Routes.festivals))),
                       SliverToBoxAdapter(
                         child: SizedBox(
                           height: 150,
@@ -87,7 +89,7 @@ class _HomePageState extends State<HomePage> {
                         ),
                       ),
                     ],
-                    SliverToBoxAdapter(child: SectionHeader(title: 'Devi & Devta', action: 'All', onAction: () => context.go(Routes.deities))),
+                    SliverToBoxAdapter(child: SectionHeader(title: context.l10n.navDeities, action: context.l10n.seeAll, onAction: () => context.go(Routes.deities))),
                     SliverToBoxAdapter(child: _DeityStrip(deities: s.featured)),
                     const SliverToBoxAdapter(child: AdBanner(padding: EdgeInsets.fromLTRB(0, 20, 0, 8))),
                     const SliverToBoxAdapter(child: SizedBox(height: 24)),
@@ -116,7 +118,7 @@ class _Header extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text('${greetingFor(clock.now())}${name.isEmpty ? '' : ', $name'} 🙏',
+                Text('${switch (greetingFor(clock.now())) { GreetingSlot.morning => context.l10n.goodMorning, GreetingSlot.afternoon => context.l10n.goodAfternoon, GreetingSlot.evening => context.l10n.goodEvening, GreetingSlot.night => context.l10n.goodNight }}${name.isEmpty ? '' : ', $name'} 🙏',
                     style: context.text.titleMedium?.copyWith(color: context.colors.onSurfaceVariant)),
                 Text(AppConstants.appName, style: AppTypography.display(size: 30, color: context.colors.primary)),
               ],
@@ -161,10 +163,10 @@ class _DarshanCard extends StatelessWidget {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Text(isIshta ? 'YOUR ISHTA DEVTA' : "TODAY'S DARSHAN",
+                        Text((isIshta ? context.l10n.yourIshta : context.l10n.deityOfTheDay).toUpperCase(),
                             style: context.text.labelSmall?.copyWith(color: Colors.white70, letterSpacing: 1.4, fontWeight: FontWeight.w700)),
                         const SizedBox(height: 2),
-                        Text(deity.nameHi, style: AppTypography.script(deity.nameHi, size: 26, color: Colors.white, height: 1.3)),
+                        Text(deity.localName(context.l10n.languageCode), maxLines: 1, overflow: TextOverflow.ellipsis, style: AppTypography.script(deity.localName(context.l10n.languageCode), size: 26, color: Colors.white, height: 1.3)),
                         Text(deity.title, maxLines: 1, overflow: TextOverflow.ellipsis, style: context.text.bodySmall?.copyWith(color: Colors.white.withValues(alpha: 0.85))),
                       ],
                     ),
@@ -179,18 +181,18 @@ class _DarshanCard extends StatelessWidget {
                   Expanded(
                     child: FilledButton.icon(
                       style: FilledButton.styleFrom(backgroundColor: Colors.white, foregroundColor: primary, minimumSize: const Size(0, 46)),
-                      onPressed: () => context.push(Routes.puja(deity.id)),
-                      icon: const Text('🪔'),
-                      label: const Text('Start puja'),
+                      onPressed: () => deity.supportsMurtiPuja ? context.push(Routes.puja(deity.id)) : context.go('${Routes.jaap}?deity=${deity.id}'),
+                      icon: Text(deity.supportsMurtiPuja ? '🪔' : '🙏'),
+                      label: Text(deity.supportsMurtiPuja ? context.l10n.virtualPuja : context.l10n.simran, maxLines: 1, overflow: TextOverflow.ellipsis),
                     ),
                   ),
                   const SizedBox(width: 10),
                   Expanded(
                     child: OutlinedButton.icon(
                       style: OutlinedButton.styleFrom(foregroundColor: Colors.white, side: const BorderSide(color: Colors.white70), minimumSize: const Size(0, 46)),
-                      onPressed: () => context.go('${Routes.jaap}?deity=${deity.id}'),
-                      icon: const Icon(Icons.blur_circular_rounded, size: 18),
-                      label: const Text('Naam jaap'),
+                      onPressed: () => deity.supportsMurtiPuja ? context.go('${Routes.jaap}?deity=${deity.id}') : context.go(Routes.library),
+                      icon: Icon(deity.supportsMurtiPuja ? Icons.blur_circular_rounded : Icons.menu_book_rounded, size: 18),
+                      label: Text(deity.supportsMurtiPuja ? context.l10n.naamJaap : context.l10n.gurbani, maxLines: 1, overflow: TextOverflow.ellipsis),
                     ),
                   ),
                 ],
@@ -208,13 +210,16 @@ class _QuickActions extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final l = context.l10n;
     final items = [
-      ('📿', 'Jaap', () => context.go(Routes.jaap)),
-      ('🎶', 'Aarti', () => context.go(Routes.library)),
-      ('🌙', 'Panchang', () => context.push(Routes.panchang)),
-      ('🎉', 'Festivals', () => context.push(Routes.festivals)),
-      ('📖', 'Puja vidhi', () => context.push(Routes.pujaGuide)),
-      ('❤️', 'Favourites', () => context.push(Routes.favorites)),
+      ('📿', l.navJaap, () => context.go(Routes.jaap)),
+      ('🎯', l.sankalp, () => context.push(Routes.sankalp)),
+      ('✍️', l.likhitJaap, () => context.push(Routes.likhitJaap)),
+      ('🛕', l.tirtha, () => context.push(Routes.tirtha)),
+      ('🌙', l.panchang, () => context.push(Routes.panchang)),
+      ('🎉', l.festivals, () => context.push(Routes.festivals)),
+      ('🎶', l.aarti, () => context.go(Routes.library)),
+      ('📖', l.pujaVidhi, () => context.push(Routes.pujaGuide)),
     ];
     return Padding(
       padding: const EdgeInsets.fromLTRB(12, 16, 12, 0),
@@ -224,7 +229,7 @@ class _QuickActions extends StatelessWidget {
         children: [
           for (var i = 0; i < items.length; i++)
             SizedBox(
-              width: (MediaQuery.sizeOf(context).width - 24) / 3,
+              width: (MediaQuery.sizeOf(context).width - 24) / 4,
               child: Pressable(
                 onTap: items[i].$3,
                 child: Column(
@@ -242,7 +247,7 @@ class _QuickActions extends StatelessWidget {
                       child: Text(items[i].$1, style: const TextStyle(fontSize: 24)),
                     ),
                     const SizedBox(height: 6),
-                    Text(items[i].$2, style: context.text.labelMedium),
+                    Text(items[i].$2, maxLines: 1, overflow: TextOverflow.ellipsis, textAlign: TextAlign.center, style: AppTypography.script(items[i].$2, size: 12, weight: FontWeight.w500, height: 1.3)),
                   ],
                 ),
               ).animate(delay: (60 * i).ms).fadeIn().scale(begin: const Offset(0.85, 0.85), curve: Curves.easeOutBack),
@@ -277,7 +282,7 @@ class _PanchangStrip extends StatelessWidget {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text('${p.tithiName} · ${p.pakshaLabel}', style: context.text.titleMedium?.copyWith(fontWeight: FontWeight.w700)),
-                      Text('${p.lunarMonth} · ${p.vaar} · ${p.nakshatra} nakshatra', style: context.text.bodySmall?.copyWith(color: context.colors.onSurfaceVariant)),
+                      Text('${p.lunarMonth} · ${p.vaar} · ${context.l10n.nakshatra}: ${p.nakshatra}', style: context.text.bodySmall?.copyWith(color: context.colors.onSurfaceVariant)),
                     ],
                   ),
                 ),
@@ -288,9 +293,9 @@ class _PanchangStrip extends StatelessWidget {
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
-                _mini(context, '🌅', 'Sunrise', t.format(p.sunrise)),
-                _mini(context, '🌇', 'Sunset', t.format(p.sunset)),
-                _mini(context, inRahu ? '⚠️' : '⏳', 'Rahu Kaal', '${t.format(p.rahuKaal.start)}–${t.format(p.rahuKaal.end)}'),
+                _mini(context, '🌅', context.l10n.sunrise, t.format(p.sunrise)),
+                _mini(context, '🌇', context.l10n.sunset, t.format(p.sunset)),
+                _mini(context, inRahu ? '⚠️' : '⏳', context.l10n.rahuKaal, '${t.format(p.rahuKaal.start)}–${t.format(p.rahuKaal.end)}'),
               ],
             ),
           ],

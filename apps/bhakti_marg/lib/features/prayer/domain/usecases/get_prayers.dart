@@ -18,6 +18,5 @@ class GetPrayers implements UseCase<List<Prayer>, PrayerFilter> {
   final PrayerRepository _repository;
 
   @override
-  ResultFuture<List<Prayer>> call(PrayerFilter params) =>
-      _repository.getPrayers(type: params.type, deityId: params.deityId);
+  ResultFuture<List<Prayer>> call(PrayerFilter params) => _repository.getPrayers(type: params.type, deityId: params.deityId);
 }

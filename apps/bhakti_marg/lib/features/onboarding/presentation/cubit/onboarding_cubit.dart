@@ -8,9 +8,10 @@ class OnboardingState extends Equatable {
   final String? ishtaId;
   final bool reminders;
 
-  static const pageCount = 5;
+  static const pageCount = 6;
+  static const ishtaPage = 3;
   bool get isLast => page == pageCount - 1;
-  bool get canContinue => page != 2 || ishtaId != null;
+  bool get canContinue => page != ishtaPage || ishtaId != null;
 
   OnboardingState copyWith({int? page, String? name, String? ishtaId, bool? reminders}) =>
       OnboardingState(page: page ?? this.page, name: name ?? this.name, ishtaId: ishtaId ?? this.ishtaId, reminders: reminders ?? this.reminders);

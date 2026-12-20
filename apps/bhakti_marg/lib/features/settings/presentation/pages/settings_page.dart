@@ -10,6 +10,8 @@ import '../../../../core/theme/divine_colors.dart';
 import '../../../../core/theme/divine_palette.dart';
 import '../../../../core/widgets/common.dart';
 import '../../../../core/widgets/divine_background.dart';
+import '../../../../core/widgets/language_picker.dart';
+import '../../../../l10n/app_localizations.dart';
 import '../../../auth/presentation/cubit/auth_cubit.dart';
 import '../../../panchang/domain/entities/panchang.dart';
 import '../../domain/entities/app_settings.dart';
@@ -23,18 +25,29 @@ class SettingsPage extends StatelessWidget {
     final cubit = context.read<SettingsCubit>();
     final s = context.watch<SettingsCubit>().state.settings;
     return Scaffold(
-      appBar: AppBar(title: const Text('Settings')),
+      appBar: AppBar(title: Text(context.l10n.settings)),
       body: DivineBackground(
         showMandala: false,
         child: ListView(
           padding: const EdgeInsets.fromLTRB(16, 0, 16, 40),
           children: [
-            const SectionHeader(title: 'Divine theme'),
+            SectionHeader(title: context.l10n.language),
             DivineCard(
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text('The app follows the colours of your Ishta Devta', style: context.text.bodySmall),
+                  Text(context.l10n.languageSubtitle, style: context.text.bodySmall),
+                  const SizedBox(height: 12),
+                  const LanguageGrid(shrinkWrap: true),
+                ],
+              ),
+            ),
+            SectionHeader(title: context.l10n.theme),
+            DivineCard(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(context.l10n.themeFollows, style: context.text.bodySmall),
                   const SizedBox(height: 12),
                   Wrap(
                     spacing: 10,
@@ -42,7 +55,7 @@ class SettingsPage extends StatelessWidget {
                     children: [
                       for (final p in DivinePalette.all.values)
                         Tooltip(
-                          message: '${p.name}${p.id == 'default' ? '' : ' · ${p.id[0].toUpperCase()}${p.id.substring(1)}'}',
+                          message: p.name,
                           child: InkWell(
                             customBorder: const CircleBorder(),
                             onTap: () => cubit.setIshtaDeity(p.id),
@@ -62,10 +75,10 @@ class SettingsPage extends StatelessWidget {
                   ),
                   const SizedBox(height: 14),
                   SegmentedButton<AppThemeMode>(
-                    segments: const [
-                      ButtonSegment(value: AppThemeMode.system, icon: Icon(Icons.brightness_auto_rounded), label: Text('Auto')),
-                      ButtonSegment(value: AppThemeMode.light, icon: Icon(Icons.light_mode_rounded), label: Text('Light')),
-                      ButtonSegment(value: AppThemeMode.dark, icon: Icon(Icons.dark_mode_rounded), label: Text('Dark')),
+                    segments: [
+                      ButtonSegment(value: AppThemeMode.system, icon: const Icon(Icons.brightness_auto_rounded), label: Text(context.l10n.auto)),
+                      ButtonSegment(value: AppThemeMode.light, icon: const Icon(Icons.light_mode_rounded), label: Text(context.l10n.light)),
+                      ButtonSegment(value: AppThemeMode.dark, icon: const Icon(Icons.dark_mode_rounded), label: Text(context.l10n.dark)),
                     ],
                     selected: {s.themeMode},
                     onSelectionChanged: (v) => cubit.setThemeMode(v.first),
@@ -73,7 +86,7 @@ class SettingsPage extends StatelessWidget {
                 ],
               ),
             ),
-            const SectionHeader(title: 'Reminders'),
+            SectionHeader(title: context.l10n.reminders),
             DivineCard(
               padding: EdgeInsets.zero,
               child: Column(
@@ -171,11 +184,11 @@ class SettingsPage extends StatelessWidget {
                     title: const Text('Replay onboarding'),
                     onTap: () => context.go(Routes.onboarding),
                   ),
-                  const AboutListTile(
-                    icon: Icon(Icons.info_outline_rounded),
+                  AboutListTile(
+                    icon: const Icon(Icons.info_outline_rounded),
                     applicationName: AppConstants.appName,
                     applicationVersion: '1.0.0',
-                    applicationLegalese: 'Traditional texts are in the public domain. Ambient audio is original. Panchang is computed on device and approximate.',
+                    applicationLegalese: context.l10n.aboutDisclaimer,
                   ),
                 ],
               ),

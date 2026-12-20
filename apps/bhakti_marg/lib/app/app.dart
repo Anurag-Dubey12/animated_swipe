@@ -7,6 +7,7 @@ import '../features/audio_player/presentation/cubit/audio_player_cubit.dart';
 import '../features/auth/presentation/cubit/auth_cubit.dart';
 import '../features/favorites/presentation/cubit/favorites_cubit.dart';
 import '../features/jaap/presentation/cubit/jaap_cubit.dart';
+import '../features/premium/presentation/cubit/premium_cubit.dart';
 import '../features/settings/presentation/cubit/settings_cubit.dart';
 import 'di/injection.dart';
 import 'router/app_router.dart';
@@ -31,6 +32,7 @@ class _BhaktiAppState extends State<BhaktiApp> {
         BlocProvider.value(value: sl<FavoritesCubit>()),
         BlocProvider.value(value: sl<AudioPlayerCubit>()),
         BlocProvider.value(value: sl<JaapCubit>()),
+        BlocProvider.value(value: sl<PremiumCubit>()),
       ],
       child: BlocBuilder<SettingsCubit, SettingsState>(
         buildWhen: (a, b) => a.palette != b.palette || a.themeMode != b.themeMode || a.locale != b.locale,

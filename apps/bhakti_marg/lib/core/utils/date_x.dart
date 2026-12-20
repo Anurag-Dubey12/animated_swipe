@@ -11,13 +11,16 @@ extension DateX on DateTime {
       other.dateOnly.difference(dateOnly).inDays;
 }
 
-String greetingFor(DateTime now) {
+/// Time-of-day greeting slot; the UI maps it to a localised string.
+enum GreetingSlot { morning, afternoon, evening, night }
+
+GreetingSlot greetingFor(DateTime now) {
   final h = now.hour;
-  if (h < 4) return 'Shubh Ratri';
-  if (h < 12) return 'Suprabhat';
-  if (h < 17) return 'Shubh Dopahar';
-  if (h < 21) return 'Shubh Sandhya';
-  return 'Shubh Ratri';
+  if (h < 4) return GreetingSlot.night;
+  if (h < 12) return GreetingSlot.morning;
+  if (h < 17) return GreetingSlot.afternoon;
+  if (h < 21) return GreetingSlot.evening;
+  return GreetingSlot.night;
 }
 
 String formatDuration(Duration d) {
@@ -32,3 +35,7 @@ String compactCount(int n) {
   if (n >= 1000) return '${(n / 1000).toStringAsFixed(1)}K';
   return '$n';
 }
+
+/// Stable local-date key, e.g. `2027-03-06`.
+String dayKey(DateTime d) =>
+    '${d.year.toString().padLeft(4, '0')}-${d.month.toString().padLeft(2, '0')}-${d.day.toString().padLeft(2, '0')}';

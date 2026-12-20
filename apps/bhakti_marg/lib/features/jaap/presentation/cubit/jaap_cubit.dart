@@ -13,6 +13,8 @@ import '../../../../core/utils/load_status.dart';
 import '../../domain/entities/jaap_mantra.dart';
 import '../../domain/entities/jaap_session.dart';
 import '../../domain/usecases/jaap_usecases.dart';
+import '../../../sankalp/domain/entities/sankalp.dart';
+import '../../../sankalp/domain/usecases/sankalp_usecases.dart';
 
 part 'jaap_state.dart';
 
@@ -26,6 +28,7 @@ class JaapCubit extends Cubit<JaapState> {
     required HapticsService haptics,
     required AdsService ads,
     required HomeWidgetService homeWidget,
+    required RecordSankalpProgress recordSankalp,
   })  : _getMantras = getMantras,
         _save = saveSession,
         _getStats = getStats,
@@ -33,6 +36,7 @@ class JaapCubit extends Cubit<JaapState> {
         _haptics = haptics,
         _ads = ads,
         _homeWidget = homeWidget,
+        _recordSankalp = recordSankalp,
         super(const JaapState());
 
   final GetJaapMantras _getMantras;
@@ -42,6 +46,7 @@ class JaapCubit extends Cubit<JaapState> {
   final HapticsService _haptics;
   final AdsService _ads;
   final HomeWidgetService _homeWidget;
+  final RecordSankalpProgress _recordSankalp;
 
   Future<void> init({String? preferredMantraId, String? deityId, int? defaultTarget}) async {
     if (state.status == LoadStatus.success) {
@@ -117,6 +122,8 @@ class JaapCubit extends Cubit<JaapState> {
       duration: clock.now().difference(started),
     );
     await _save(session);
+    // Counts toward any running jaap sankalp (for this mantra or any mantra).
+    await _recordSankalp(SankalpProgress(kind: SankalpKind.jaap, refId: m.id, amount: state.count, day: started));
     final today = state.todayBefore + state.count;
     emit(state.copyWith(count: 0, clearStart: true, targetReached: false, todayBefore: today, lastSaved: session));
     final stats = (await _getStats(const NoParams())).toNullable();

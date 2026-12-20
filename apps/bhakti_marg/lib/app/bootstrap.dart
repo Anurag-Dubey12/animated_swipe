@@ -10,6 +10,8 @@ import '../core/services/home_widget_service.dart';
 import '../core/services/notification_service.dart';
 import '../core/services/sound_effects_service.dart';
 import '../features/auth/presentation/cubit/auth_cubit.dart';
+import '../features/premium/data/datasources/store_billing_data_source.dart';
+import '../features/premium/presentation/cubit/premium_cubit.dart';
 import '../features/favorites/presentation/cubit/favorites_cubit.dart';
 import '../features/settings/presentation/cubit/settings_cubit.dart';
 import '../firebase_options.dart';
@@ -24,6 +26,9 @@ Future<void> bootstrap() async {
   await configureDependencies(firebaseReady: firebaseReady, backgroundAudio: backgroundAudio);
 
   await sl<SettingsCubit>().load();
+  // Restore Bhakti Plus before ads start so paying devotees never see one.
+  if (!kIsWeb) sl<StoreBillingDataSource>().start();
+  sl<PremiumCubit>();
   unawaited(sl<AuthCubit>().start().then((_) => sl<FavoritesCubit>().load()));
   unawaited(sl<SoundEffectsService>().preload());
   unawaited(sl<NotificationService>().init());

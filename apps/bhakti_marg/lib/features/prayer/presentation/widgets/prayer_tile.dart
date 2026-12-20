@@ -18,14 +18,14 @@ class PrayerTile extends StatelessWidget {
   final Prayer prayer;
 
   static String emojiFor(PrayerType t) => switch (t) {
-        PrayerType.aarti => '🪔',
-        PrayerType.chalisa => '📜',
-        PrayerType.mantra => '🕉️',
-        PrayerType.stotra => '🌺',
-        PrayerType.bhajan => '🎶',
-        PrayerType.gurbani => '☬',
-        PrayerType.meditation => '🧘',
-      };
+    PrayerType.aarti => '🪔',
+    PrayerType.chalisa => '📜',
+    PrayerType.mantra => '🕉️',
+    PrayerType.stotra => '🌺',
+    PrayerType.bhajan => '🎶',
+    PrayerType.gurbani => '☬',
+    PrayerType.meditation => '🧘',
+  };
 
   @override
   Widget build(BuildContext context) {
@@ -35,7 +35,11 @@ class PrayerTile extends StatelessWidget {
       onTap: () => context.push(Routes.prayer(prayer.id)),
       child: Container(
         padding: const EdgeInsets.all(14),
-        decoration: BoxDecoration(color: context.divine.card, borderRadius: BorderRadius.circular(20), border: Border.all(color: context.divine.cardBorder)),
+        decoration: BoxDecoration(
+          color: context.divine.card,
+          borderRadius: BorderRadius.circular(20),
+          border: Border.all(color: context.divine.cardBorder),
+        ),
         child: Row(
           children: [
             Container(
@@ -43,15 +47,27 @@ class PrayerTile extends StatelessWidget {
               height: 48,
               alignment: Alignment.center,
               decoration: BoxDecoration(color: context.colors.primary.withValues(alpha: 0.1), borderRadius: BorderRadius.circular(14)),
-              child: playingThis ? EqualizerBars(active: true, color: context.colors.primary) : Text(emojiFor(prayer.type), style: const TextStyle(fontSize: 22)),
+              child: playingThis
+                  ? EqualizerBars(active: true, color: context.colors.primary)
+                  : Text(emojiFor(prayer.type), style: const TextStyle(fontSize: 22)),
             ),
             const SizedBox(width: 14),
             Expanded(
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(prayer.title, maxLines: 1, overflow: TextOverflow.ellipsis, style: context.text.titleSmall?.copyWith(fontWeight: FontWeight.w700)),
-                  Text(prayer.titleHi, maxLines: 1, overflow: TextOverflow.ellipsis, style: AppTypography.script(prayer.titleHi, size: 14, color: context.colors.onSurfaceVariant, height: 1.4)),
+                  Text(
+                    prayer.title,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: context.text.titleSmall?.copyWith(fontWeight: FontWeight.w700),
+                  ),
+                  Text(
+                    prayer.titleHi,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: AppTypography.script(prayer.titleHi, size: 14, color: context.colors.onSurfaceVariant, height: 1.4),
+                  ),
                 ],
               ),
             ),

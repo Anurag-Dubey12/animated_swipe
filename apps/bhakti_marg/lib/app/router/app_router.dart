@@ -17,6 +17,8 @@ import '../../features/home/presentation/pages/home_shell.dart';
 import '../../features/jaap/presentation/cubit/jaap_history_cubit.dart';
 import '../../features/jaap/presentation/pages/jaap_history_page.dart';
 import '../../features/jaap/presentation/pages/jaap_page.dart';
+import '../../features/likhit_jaap/presentation/cubit/likhit_jaap_cubit.dart';
+import '../../features/likhit_jaap/presentation/pages/likhit_jaap_page.dart';
 import '../../features/onboarding/presentation/cubit/onboarding_cubit.dart';
 import '../../features/onboarding/presentation/pages/onboarding_page.dart';
 import '../../features/onboarding/presentation/pages/splash_page.dart';
@@ -31,7 +33,13 @@ import '../../features/profile/presentation/pages/profile_page.dart';
 import '../../features/puja/presentation/cubit/puja_cubit.dart';
 import '../../features/puja/presentation/pages/puja_guide_page.dart';
 import '../../features/puja/presentation/pages/puja_page.dart';
+import '../../features/premium/presentation/cubit/premium_cubit.dart';
+import '../../features/premium/presentation/pages/premium_page.dart';
+import '../../features/sankalp/presentation/cubit/sankalp_cubit.dart';
+import '../../features/sankalp/presentation/pages/sankalp_page.dart';
 import '../../features/settings/presentation/pages/settings_page.dart';
+import '../../features/tirtha/presentation/cubit/tirtha_cubit.dart';
+import '../../features/tirtha/presentation/pages/tirtha_page.dart';
 import '../di/injection.dart';
 import 'routes.dart';
 
@@ -122,6 +130,29 @@ abstract final class AppRouter {
           GoRoute(parentNavigatorKey: rootKey, path: Routes.login, pageBuilder: (c, s) => _slide(s, const LoginPage())),
           GoRoute(parentNavigatorKey: rootKey, path: Routes.favorites, pageBuilder: (c, s) => _slide(s, const FavoritesPage())),
           GoRoute(parentNavigatorKey: rootKey, path: Routes.pujaGuide, pageBuilder: (c, s) => _slide(s, const PujaGuidePage())),
+          GoRoute(
+            parentNavigatorKey: rootKey,
+            path: Routes.sankalp,
+            pageBuilder: (c, s) => _slide(s, BlocProvider(create: (_) => sl<SankalpCubit>()..load(), child: const SankalpPage())),
+          ),
+          GoRoute(
+            parentNavigatorKey: rootKey,
+            path: Routes.likhitJaap,
+            pageBuilder: (c, s) => _slide(
+              s,
+              BlocProvider(create: (_) => sl<LikhitJaapCubit>()..load(naamId: s.uri.queryParameters['naam']), child: const LikhitJaapPage()),
+            ),
+          ),
+          GoRoute(
+            parentNavigatorKey: rootKey,
+            path: Routes.tirtha,
+            pageBuilder: (c, s) => _slide(s, BlocProvider(create: (_) => sl<TirthaCubit>()..load(), child: const TirthaPage())),
+          ),
+          GoRoute(
+            parentNavigatorKey: rootKey,
+            path: Routes.premium,
+            pageBuilder: (c, s) => _rise(s, BlocProvider.value(value: sl<PremiumCubit>()..loadOffers(), child: const PremiumPage())),
+          ),
           GoRoute(parentNavigatorKey: rootKey, path: Routes.nowPlaying, pageBuilder: (c, s) => _rise(s, const NowPlayingPage())),
         ],
       );

@@ -14,6 +14,10 @@ abstract final class Routes {
   static const nowPlaying = '/now-playing';
   static const favorites = '/favorites';
   static const pujaGuide = '/puja-guide';
+  static const sankalp = '/sankalp';
+  static const likhitJaap = '/likhit-jaap';
+  static const tirtha = '/tirtha';
+  static const premium = '/premium';
 
   static String deity(String id) => '/deity/$id';
   static String puja(String id) => '/puja/$id';
