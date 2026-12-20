@@ -1,0 +1,374 @@
+[
+ {
+  "id": "hanuman-chalisa",
+  "title": "Hanuman Chalisa",
+  "titleHi": "श्री हनुमान चालीसा",
+  "type": "chalisa",
+  "deityIds": [
+   "hanuman",
+   "rama"
+  ],
+  "lyrics": "॥ दोहा ॥\nश्रीगुरु चरन सरोज रज, निज मनु मुकुरु सुधारि।\nबरनउँ रघुबर बिमल जसु, जो दायकु फल चारि॥\nबुद्धिहीन तनु जानिके, सुमिरौं पवन-कुमार।\nबल बुधि बिद्या देहु मोहिं, हरहु कलेस बिकार॥\n\n॥ चौपाई ॥\nजय हनुमान ज्ञान गुन सागर। जय कपीस तिहुँ लोक उजागर॥\nराम दूत अतुलित बल धामा। अंजनि-पुत्र पवनसुत नामा॥\nमहाबीर बिक्रम बजरंगी। कुमति निवार सुमति के संगी॥\nकंचन बरन बिराज सुबेसा। कानन कुंडल कुंचित केसा॥\nहाथ बज्र औ ध्वजा बिराजै। काँधे मूँज जनेऊ साजै॥\nसंकर सुवन केसरीनंदन। तेज प्रताप महा जग बन्दन॥\nबिद्यावान गुनी अति चातुर। राम काज करिबे को आतुर॥\nप्रभु चरित्र सुनिबे को रसिया। राम लखन सीता मन बसिया॥\nसूक्ष्म रूप धरि सियहिं दिखावा। बिकट रूप धरि लंक जरावा॥\nभीम रूप धरि असुर सँहारे। रामचंद्र के काज सँवारे॥\nलाय सजीवन लखन जियाये। श्रीरघुबीर हरषि उर लाये॥\nरघुपति कीन्ही बहुत बड़ाई। तुम मम प्रिय भरतहि सम भाई॥\nसहस बदन तुम्हरो जस गावैं। अस कहि श्रीपति कंठ लगावैं॥\nसनकादिक ब्रह्मादि मुनीसा। नारद सारद सहित अहीसा॥\nजम कुबेर दिगपाल जहाँ ते। कबि कोबिद कहि सके कहाँ ते॥\nतुम उपकार सुग्रीवहिं कीन्हा। राम मिलाय राज पद दीन्हा॥\nतुम्हरो मंत्र बिभीषन माना। लंकेस्वर भए सब जग जाना॥\nजुग सहस्र जोजन पर भानू। लील्यो ताहि मधुर फल जानू॥\nप्रभु मुद्रिका मेलि मुख माहीं। जलधि लाँघि गये अचरज नाहीं॥\nदुर्गम काज जगत के जेते। सुगम अनुग्रह तुम्हरे तेते॥\nराम दुआरे तुम रखवारे। होत न आज्ञा बिनु पैसारे॥\nसब सुख लहै तुम्हारी सरना। तुम रच्छक काहू को डर ना॥\nआपन तेज सम्हारो आपै। तीनों लोक हाँक तें काँपै॥\nभूत पिसाच निकट नहिं आवै। महाबीर जब नाम सुनावै॥\nनासै रोग हरै सब पीरा। जपत निरंतर हनुमत बीरा॥\nसंकट तें हनुमान छुड़ावै। मन क्रम बचन ध्यान जो लावै॥\nसब पर राम तपस्वी राजा। तिन के काज सकल तुम साजा॥\nऔर मनोरथ जो कोई लावै। सोइ अमित जीवन फल पावै॥\nचारों जुग परताप तुम्हारा। है परसिद्ध जगत उजियारा॥\nसाधु संत के तुम रखवारे। असुर निकंदन राम दुलारे॥\nअष्ट सिद्धि नौ निधि के दाता। अस बर दीन जानकी माता॥\nराम रसायन तुम्हरे पासा। सदा रहो रघुपति के दासा॥\nतुम्हरे भजन राम को पावै। जनम जनम के दुख बिसरावै॥\nअन्तकाल रघुबर पुर जाई। जहाँ जन्म हरि-भक्त कहाई॥\nऔर देवता चित्त न धरई। हनुमत सेइ सर्ब सुख करई॥\nसंकट कटै मिटै सब पीरा। जो सुमिरै हनुमत बलबीरा॥\nजै जै जै हनुमान गोसाईं। कृपा करहु गुरुदेव की नाईं॥\nजो सत बार पाठ कर कोई। छूटहि बंदि महा सुख होई॥\nजो यह पढ़ै हनुमान चालीसा। होय सिद्धि साखी गौरीसा॥\nतुलसीदास सदा हरि चेरा। कीजै नाथ हृदय महँ डेरा॥\n\n॥ दोहा ॥\nपवन तनय संकट हरन, मंगल मूरति रूप।\nराम लखन सीता सहित, हृदय बसहु सुर भूप॥",
+  "transliteration": "",
+  "meaning": "Composed by Goswami Tulsidas in Awadhi, the forty verses praise Hanuman's strength, wisdom and devotion to Shri Rama, and ask him to remove fear, illness and obstacles.",
+  "audioUrl": "",
+  "order": 0
+ },
+ {
+  "id": "om-jai-jagdish-hare",
+  "title": "Om Jai Jagdish Hare",
+  "titleHi": "ॐ जय जगदीश हरे",
+  "type": "aarti",
+  "deityIds": [
+   "vishnu",
+   "krishna",
+   "rama"
+  ],
+  "lyrics": "ॐ जय जगदीश हरे, स्वामी जय जगदीश हरे।\nभक्त जनों के संकट, दास जनों के संकट, क्षण में दूर करे॥\n॥ ॐ जय जगदीश हरे ॥\n\nजो ध्यावे फल पावे, दुःख बिनसे मन का। स्वामी दुःख बिनसे मन का।\nसुख सम्पति घर आवे, कष्ट मिटे तन का॥\n\nमात पिता तुम मेरे, शरण गहूँ मैं किसकी। स्वामी शरण गहूँ मैं किसकी।\nतुम बिन और न दूजा, आस करूँ मैं जिसकी॥\n\nतुम पूरण परमात्मा, तुम अन्तर्यामी। स्वामी तुम अन्तर्यामी।\nपारब्रह्म परमेश्वर, तुम सब के स्वामी॥\n\nतुम करुणा के सागर, तुम पालनकर्ता। स्वामी तुम पालनकर्ता।\nमैं सेवक तुम स्वामी, कृपा करो भर्ता॥\n\nतुम हो एक अगोचर, सबके प्राणपति। स्वामी सबके प्राणपति।\nकिस विधि मिलूँ दयामय, तुमको मैं कुमति॥\n\nदीनबन्धु दुखहर्ता, तुम रक्षक मेरे। स्वामी तुम रक्षक मेरे।\nअपने हाथ उठाओ, द्वार पड़ा तेरे॥\n\nविषय विकार मिटाओ, पाप हरो देवा। स्वामी पाप हरो देवा।\nश्रद्धा भक्ति बढ़ाओ, सन्तन की सेवा॥\n॥ ॐ जय जगदीश हरे ॥",
+  "transliteration": "",
+  "meaning": "The most widely sung aarti, written by Pandit Shardha Ram Phillauri in the 19th century. It praises the Lord as mother, father and refuge, and asks for devotion and freedom from sorrow.",
+  "audioUrl": "",
+  "order": 1
+ },
+ {
+  "id": "jai-ganesh-deva",
+  "title": "Jai Ganesh Jai Ganesh Deva",
+  "titleHi": "जय गणेश जय गणेश देवा",
+  "type": "aarti",
+  "deityIds": [
+   "ganesha"
+  ],
+  "lyrics": "जय गणेश जय गणेश, जय गणेश देवा।\nमाता जाकी पार्वती, पिता महादेवा॥\n\nएक दन्त दयावन्त, चार भुजा धारी।\nमाथे सिन्दूर सोहे, मूसे की सवारी॥\n\nपान चढ़े फल चढ़े, और चढ़े मेवा।\nलड्डुअन का भोग लगे, सन्त करें सेवा॥\n\nअन्धन को आँख देत, कोढ़िन को काया।\nबाँझन को पुत्र देत, निर्धन को माया॥\n\nदीनन की लाज रखो, शम्भु सुतकारी।\nकामना को पूर्ण करो, जाऊँ बलिहारी॥\n\n'सूर' श्याम शरण आए, सफल कीजे सेवा।\nमाता जाकी पार्वती, पिता महादेवा॥",
+  "transliteration": "",
+  "meaning": "The beloved aarti of Shri Ganesha, sung at the start of every puja and especially during Ganesh Chaturthi.",
+  "audioUrl": "",
+  "order": 2
+ },
+ {
+  "id": "om-jai-shiv-omkara",
+  "title": "Om Jai Shiv Omkara",
+  "titleHi": "ॐ जय शिव ओंकारा",
+  "type": "aarti",
+  "deityIds": [
+   "shiva"
+  ],
+  "lyrics": "ॐ जय शिव ओंकारा, स्वामी जय शिव ओंकारा।\nब्रह्मा विष्णु सदाशिव, अर्द्धांगी धारा॥\n\nएकानन चतुरानन पञ्चानन राजे।\nहंसासन गरूड़ासन वृषवाहन साजे॥\n\nदो भुज चार चतुर्भुज दसभुज अति सोहे।\nत्रिगुण रूप निरखते त्रिभुवन जन मोहे॥\n\nअक्षमाला वनमाला मुण्डमाला धारी।\nचन्दन मृगमद सोहै भाले शशिधारी॥\n\nश्वेताम्बर पीताम्बर बाघम्बर अंगे।\nसनकादिक गरुणादिक भूतादिक संगे॥\n\nकर के मध्य कमण्डलु चक्र त्रिशूलधारी।\nसुखकारी दुखहारी जगपालन कारी॥\n\nब्रह्मा विष्णु सदाशिव जानत अविवेका।\nप्रणवाक्षर में शोभित ये तीनों एका॥\n\nत्रिगुणस्वामी जी की आरती जो कोइ नर गावे।\nकहत शिवानन्द स्वामी सुख संपति पावे॥",
+  "transliteration": "",
+  "meaning": "Aarti of Lord Shiva as Omkara, the sacred sound Om, in whom Brahma, Vishnu and Shiva are one.",
+  "audioUrl": "",
+  "order": 3
+ },
+ {
+  "id": "om-jai-lakshmi-mata",
+  "title": "Om Jai Lakshmi Mata",
+  "titleHi": "ॐ जय लक्ष्मी माता",
+  "type": "aarti",
+  "deityIds": [
+   "lakshmi"
+  ],
+  "lyrics": "ॐ जय लक्ष्मी माता, मैया जय लक्ष्मी माता।\nतुमको निशदिन सेवत, हरि विष्णु विधाता॥\n\nउमा रमा ब्रह्माणी, तुम ही जग-माता।\nसूर्य-चन्द्रमा ध्यावत, नारद ऋषि गाता॥\n\nदुर्गा रूप निरंजनी, सुख सम्पत्ति दाता।\nजो कोई तुमको ध्यावत, ऋद्धि-सिद्धि धन पाता॥\n\nतुम पाताल-निवासिनि, तुम ही शुभदाता।\nकर्म-प्रभाव-प्रकाशिनी, भवनिधि की त्राता॥\n\nजिस घर में तुम रहतीं, सब सद्गुण आता।\nसब सम्भव हो जाता, मन नहीं घबराता॥\n\nतुम बिन यज्ञ न होते, वस्त्र न कोई पाता।\nखान-पान का वैभव, सब तुमसे आता॥\n\nशुभ-गुण मन्दिर सुन्दर, क्षीरोदधि-जाता।\nरत्न चतुर्दश तुम बिन, कोई नहीं पाता॥\n\nमहालक्ष्मीजी की आरती, जो कोई जन गाता।\nउर आनन्द समाता, पाप उतर जाता॥",
+  "transliteration": "",
+  "meaning": "Aarti of Mahalakshmi, sung on Fridays and on Diwali night for prosperity and well-being.",
+  "audioUrl": "",
+  "order": 4
+ },
+ {
+  "id": "jai-ambe-gauri",
+  "title": "Jai Ambe Gauri",
+  "titleHi": "जय अम्बे गौरी",
+  "type": "aarti",
+  "deityIds": [
+   "durga",
+   "parvati"
+  ],
+  "lyrics": "जय अम्बे गौरी, मैया जय श्यामा गौरी।\nतुमको निशदिन ध्यावत, हरि ब्रह्मा शिवरी॥\n\nमांग सिंदूर विराजत, टीको मृगमद को।\nउज्ज्वल से दोउ नैना, चंद्रवदन नीको॥\n\nकनक समान कलेवर, रक्ताम्बर राजै।\nरक्तपुष्प गल माला, कंठन पर साजै॥\n\nकेहरि वाहन राजत, खड्ग खप्पर धारी।\nसुर-नर-मुनिजन सेवत, तिनके दुखहारी॥\n\nकानन कुण्डल शोभित, नासाग्रे मोती।\nकोटिक चंद्र दिवाकर, सम राजत ज्योती॥",
+  "transliteration": "",
+  "meaning": "Aarti of Maa Durga (Ambe), sung especially during the nine nights of Navratri.",
+  "audioUrl": "",
+  "order": 5
+ },
+ {
+  "id": "aarti-kunj-bihari",
+  "title": "Aarti Kunj Bihari Ki",
+  "titleHi": "आरती कुंजबिहारी की",
+  "type": "aarti",
+  "deityIds": [
+   "krishna"
+  ],
+  "lyrics": "आरती कुंजबिहारी की, श्री गिरिधर कृष्णमुरारी की॥\n\nगले में बैजंती माला, बजावै मुरली मधुर बाला।\nश्रवण में कुण्डल झलकाला, नंद के आनंद नंदलाला।\nगगन सम अंग कांति काली, राधिका चमक रही आली।\nलतन में ठाढ़े बनमाली॥\n\nआरती कुंजबिहारी की, श्री गिरिधर कृष्णमुरारी की॥",
+  "transliteration": "",
+  "meaning": "Aarti of Krishna as Kunj Bihari, the one who wanders the groves of Vrindavan. Opening stanza and refrain.",
+  "audioUrl": "",
+  "order": 6
+ },
+ {
+  "id": "gayatri-mantra",
+  "title": "Gayatri Mantra",
+  "titleHi": "गायत्री मंत्र",
+  "type": "mantra",
+  "deityIds": [
+   "surya"
+  ],
+  "lyrics": "ॐ भूर्भुवः स्वः।\nतत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि।\nधियो यो नः प्रचोदयात्॥",
+  "transliteration": "Om bhur bhuvah svah, tat savitur varenyam, bhargo devasya dhimahi, dhiyo yo nah prachodayat.",
+  "meaning": "We meditate on the glorious radiance of the divine Savitr; may it illuminate our intellect. (Rig Veda 3.62.10)",
+  "audioUrl": "",
+  "order": 7
+ },
+ {
+  "id": "mahamrityunjaya",
+  "title": "Mahamrityunjaya Mantra",
+  "titleHi": "महामृत्युंजय मंत्र",
+  "type": "mantra",
+  "deityIds": [
+   "shiva"
+  ],
+  "lyrics": "ॐ त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम्।\nउर्वारुकमिव बन्धनान्मृत्योर्मुक्षीय माऽमृतात्॥",
+  "transliteration": "Om tryambakam yajamahe sugandhim pushtivardhanam, urvarukamiva bandhanan mrityor mukshiya maamritat.",
+  "meaning": "We worship the three-eyed Lord who is fragrant and nourishes all. As the ripe cucumber is freed from the vine, may he free us from death, not from immortality. (Rig Veda 7.59.12)",
+  "audioUrl": "",
+  "order": 8
+ },
+ {
+  "id": "vakratunda",
+  "title": "Vakratunda Mahakaya",
+  "titleHi": "वक्रतुण्ड महाकाय",
+  "type": "mantra",
+  "deityIds": [
+   "ganesha"
+  ],
+  "lyrics": "वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ।\nनिर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥",
+  "transliteration": "Vakratunda mahakaya suryakoti samaprabha, nirvighnam kuru me deva sarva-karyeshu sarvada.",
+  "meaning": "O Lord of the curved trunk and mighty form, radiant as a million suns, make all my works free of obstacles, always.",
+  "audioUrl": "",
+  "order": 9
+ },
+ {
+  "id": "karpur-gauram",
+  "title": "Karpur Gauram",
+  "titleHi": "कर्पूरगौरं",
+  "type": "stotra",
+  "deityIds": [
+   "shiva"
+  ],
+  "lyrics": "कर्पूरगौरं करुणावतारं संसारसारं भुजगेन्द्रहारम्।\nसदा वसन्तं हृदयारविन्दे भवं भवानीसहितं नमामि॥",
+  "transliteration": "Karpura-gauram karunavataram, samsara-saram bhujagendra-haram, sada vasantam hridayaravinde, bhavam bhavani-sahitam namami.",
+  "meaning": "I bow to Shiva, white as camphor, compassion incarnate, the essence of existence, garlanded by the serpent king, ever dwelling in the lotus of the heart, together with Bhavani.",
+  "audioUrl": "",
+  "order": 10
+ },
+ {
+  "id": "manojavam",
+  "title": "Manojavam Marutatulyavegam",
+  "titleHi": "मनोजवं मारुततुल्यवेगं",
+  "type": "stotra",
+  "deityIds": [
+   "hanuman"
+  ],
+  "lyrics": "मनोजवं मारुततुल्यवेगं जितेन्द्रियं बुद्धिमतां वरिष्ठम्।\nवातात्मजं वानरयूथमुख्यं श्रीरामदूतं शरणं प्रपद्ये॥",
+  "transliteration": "Manojavam maruta-tulya-vegam jitendriyam buddhimatam varishtham, vatatmajam vanara-yutha-mukhyam shri-rama-dutam sharanam prapadye.",
+  "meaning": "I take refuge in the messenger of Shri Rama, swift as the mind and the wind, master of the senses, foremost of the wise, son of Vayu and leader of the vanaras.",
+  "audioUrl": "",
+  "order": 11
+ },
+ {
+  "id": "sarva-mangala",
+  "title": "Sarva Mangala Mangalye",
+  "titleHi": "सर्वमङ्गलमाङ्गल्ये",
+  "type": "mantra",
+  "deityIds": [
+   "durga",
+   "parvati"
+  ],
+  "lyrics": "सर्वमङ्गलमाङ्गल्ये शिवे सर्वार्थसाधिके।\nशरण्ये त्र्यम्बके गौरि नारायणि नमोऽस्तु ते॥",
+  "transliteration": "Sarva-mangala-mangalye shive sarvartha-sadhike, sharanye tryambake gauri narayani namo'stu te.",
+  "meaning": "Salutations to you, O Narayani, the auspiciousness of all that is auspicious, giver of every aim, the refuge, the three-eyed Gauri. (Devi Mahatmya)",
+  "audioUrl": "",
+  "order": 12
+ },
+ {
+  "id": "ya-kundendu",
+  "title": "Ya Kundendu (Saraswati Vandana)",
+  "titleHi": "या कुन्देन्दु",
+  "type": "stotra",
+  "deityIds": [
+   "saraswati"
+  ],
+  "lyrics": "या कुन्देन्दुतुषारहारधवला या शुभ्रवस्त्रावृता।\nया वीणावरदण्डमण्डितकरा या श्वेतपद्मासना॥\nया ब्रह्माच्युतशङ्करप्रभृतिभिर्देवैः सदा वन्दिता।\nसा मां पातु सरस्वती भगवती निःशेषजाड्यापहा॥",
+  "transliteration": "",
+  "meaning": "May goddess Saraswati, white as the jasmine, the moon and snow, clad in white, holding the veena, seated on a white lotus, ever worshipped by Brahma, Vishnu and Shiva, protect me and remove all dullness.",
+  "audioUrl": "",
+  "order": 13
+ },
+ {
+  "id": "hare-krishna-mahamantra",
+  "title": "Hare Krishna Mahamantra",
+  "titleHi": "हरे कृष्ण महामंत्र",
+  "type": "mantra",
+  "deityIds": [
+   "krishna",
+   "rama"
+  ],
+  "lyrics": "हरे कृष्ण हरे कृष्ण कृष्ण कृष्ण हरे हरे।\nहरे राम हरे राम राम राम हरे हरे॥",
+  "transliteration": "Hare Krishna Hare Krishna Krishna Krishna Hare Hare, Hare Rama Hare Rama Rama Rama Hare Hare.",
+  "meaning": "The great mantra of sixteen names from the Kali-Santarana Upanishad, chanted for devotion and inner peace.",
+  "audioUrl": "",
+  "order": 14
+ },
+ {
+  "id": "shanti-mantra",
+  "title": "Om Saha Navavatu (Shanti Mantra)",
+  "titleHi": "ॐ सह नाववतु",
+  "type": "mantra",
+  "deityIds": [
+   "saraswati"
+  ],
+  "lyrics": "ॐ सह नाववतु। सह नौ भुनक्तु।\nसह वीर्यं करवावहै।\nतेजस्वि नावधीतमस्तु मा विद्विषावहै॥\nॐ शान्तिः शान्तिः शान्तिः॥",
+  "transliteration": "Om saha navavatu, saha nau bhunaktu, saha viryam karavavahai, tejasvi navadhitamastu ma vidvishavahai, om shantih shantih shantih.",
+  "meaning": "May we be protected together, nourished together, may we work with vigour together; may our study be illuminating and may we not quarrel. Om peace, peace, peace. (Katha / Taittiriya Upanishad)",
+  "audioUrl": "",
+  "order": 15
+ },
+ {
+  "id": "shantakaram",
+  "title": "Shantakaram Bhujagashayanam",
+  "titleHi": "शान्ताकारं भुजगशयनं",
+  "type": "stotra",
+  "deityIds": [
+   "vishnu"
+  ],
+  "lyrics": "शान्ताकारं भुजगशयनं पद्मनाभं सुरेशं\nविश्वाधारं गगनसदृशं मेघवर्णं शुभाङ्गम्।\nलक्ष्मीकान्तं कमलनयनं योगिभिर्ध्यानगम्यं\nवन्दे विष्णुं भवभयहरं सर्वलोकैकनाथम्॥",
+  "transliteration": "",
+  "meaning": "I bow to Vishnu, the peaceful one resting on the serpent, lotus-naveled lord of the gods, support of the universe, vast as the sky, dark as the cloud, beloved of Lakshmi, lotus-eyed, reached by yogis in meditation, remover of the fear of worldly existence, the one lord of all worlds.",
+  "audioUrl": "",
+  "order": 16
+ },
+ {
+  "id": "vasudeva-sutam",
+  "title": "Vasudeva Sutam Devam",
+  "titleHi": "वसुदेवसुतं देवं",
+  "type": "stotra",
+  "deityIds": [
+   "krishna"
+  ],
+  "lyrics": "वसुदेवसुतं देवं कंसचाणूरमर्दनम्।\nदेवकीपरमानन्दं कृष्णं वन्दे जगद्गुरुम्॥",
+  "transliteration": "Vasudeva-sutam devam kamsa-chanura-mardanam, devaki-paramanandam krishnam vande jagadgurum.",
+  "meaning": "I bow to Krishna, the divine son of Vasudeva, destroyer of Kamsa and Chanura, the supreme joy of Devaki, the teacher of the world.",
+  "audioUrl": "",
+  "order": 17
+ },
+ {
+  "id": "guru-brahma",
+  "title": "Gurur Brahma",
+  "titleHi": "गुरुर्ब्रह्मा",
+  "type": "stotra",
+  "deityIds": [
+   "vishnu",
+   "shiva"
+  ],
+  "lyrics": "गुरुर्ब्रह्मा गुरुर्विष्णुः गुरुर्देवो महेश्वरः।\nगुरुः साक्षात् परब्रह्म तस्मै श्री गुरवे नमः॥",
+  "transliteration": "Gurur brahma gurur vishnuh gurur devo maheshvarah, guruh sakshat parabrahma tasmai shri gurave namah.",
+  "meaning": "The guru is Brahma, Vishnu and Maheshvara; the guru is the supreme Brahman itself. Salutations to that revered guru.",
+  "audioUrl": "",
+  "order": 18
+ },
+ {
+  "id": "shani-stotra",
+  "title": "Neelanjana Samabhasam",
+  "titleHi": "नीलाञ्जनसमाभासं",
+  "type": "stotra",
+  "deityIds": [
+   "shani"
+  ],
+  "lyrics": "नीलाञ्जनसमाभासं रविपुत्रं यमाग्रजम्।\nछायामार्तण्डसम्भूतं तं नमामि शनैश्चरम्॥",
+  "transliteration": "Nilanjana-samabhasam ravi-putram yamagrajam, chhaya-martanda-sambhutam tam namami shanaishcharam.",
+  "meaning": "I bow to Shanaishchara, dark as blue collyrium, son of the Sun and elder brother of Yama, born of Chhaya and Surya.",
+  "audioUrl": "",
+  "order": 19
+ },
+ {
+  "id": "aditya-japakusuma",
+  "title": "Japakusuma Sankasham",
+  "titleHi": "जपाकुसुमसङ्काशं",
+  "type": "stotra",
+  "deityIds": [
+   "surya"
+  ],
+  "lyrics": "जपाकुसुमसङ्काशं काश्यपेयं महाद्युतिम्।\nतमोऽरिं सर्वपापघ्नं प्रणतोऽस्मि दिवाकरम्॥",
+  "transliteration": "Japakusuma-sankasham kashyapeyam mahadyutim, tamo'rim sarva-papaghnam pranato'smi divakaram.",
+  "meaning": "I bow to the Sun, red as the hibiscus flower, son of Kashyapa, of great radiance, the enemy of darkness and destroyer of all sins.",
+  "audioUrl": "",
+  "order": 20
+ },
+ {
+  "id": "ram-dhun",
+  "title": "Shri Ram Jai Ram",
+  "titleHi": "श्री राम जय राम",
+  "type": "mantra",
+  "deityIds": [
+   "rama",
+   "hanuman"
+  ],
+  "lyrics": "श्री राम जय राम जय जय राम।\nश्री राम जय राम जय जय राम॥",
+  "transliteration": "Shri Ram Jai Ram Jai Jai Ram.",
+  "meaning": "The thirteen-syllable Rama taraka mantra, chanted for peace and protection.",
+  "audioUrl": "",
+  "order": 21
+ },
+ {
+  "id": "jagannath-ashtakam",
+  "title": "Jagannathashtakam (Verse 1)",
+  "titleHi": "जगन्नाथाष्टकम्",
+  "type": "stotra",
+  "deityIds": [
+   "jagannath"
+  ],
+  "lyrics": "कदाचित् कालिन्दीतटविपिनसङ्गीततरलो\nमुदाभीरीनारीवदनकमलास्वादमधुपः।\nरमाशम्भुब्रह्मामरपतिगणेशार्चितपदो\nजगन्नाथः स्वामी नयनपथगामी भवतु मे॥",
+  "transliteration": "",
+  "meaning": "May Jagannath Swami, who sometimes sings joyfully in the forests on the banks of the Kalindi, whose feet are worshipped by Lakshmi, Shiva, Brahma, Indra and Ganesha, become visible to my eyes. (Adi Shankaracharya)",
+  "audioUrl": "",
+  "order": 22
+ },
+ {
+  "id": "om-meditation",
+  "title": "Om Meditation Drone",
+  "titleHi": "ॐ ध्यान",
+  "type": "meditation",
+  "deityIds": [
+   "shiva"
+  ],
+  "lyrics": "ॐ\n\nSit comfortably, close your eyes and let the steady drone carry each breath. Chant Om softly on every exhale.",
+  "transliteration": "",
+  "meaning": "A continuous drone tuned to 136.1 Hz, the traditional 'Om' frequency, for meditation and japa.",
+  "audioUrl": "asset:assets/audio/om_drone.wav",
+  "order": 23
+ },
+ {
+  "id": "temple-ambience",
+  "title": "Temple Ambience",
+  "titleHi": "मंदिर ध्वनि",
+  "type": "meditation",
+  "deityIds": [
+   "ganesha"
+  ],
+  "lyrics": "Temple bells rising over a calm drone. Use it as a background for puja, reading or jaap.",
+  "transliteration": "",
+  "meaning": "Original temple-bell ambience for focus and prayer.",
+  "audioUrl": "asset:assets/audio/temple_ambience.wav",
+  "order": 24
+ },
+ {
+  "id": "shankh-naad",
+  "title": "Shankh Naad",
+  "titleHi": "शंख नाद",
+  "type": "meditation",
+  "deityIds": [
+   "vishnu"
+  ],
+  "lyrics": "The sound of the conch purifies the space and marks the beginning of worship.",
+  "transliteration": "",
+  "meaning": "A single conch call, traditionally blown at the start and end of aarti.",
+  "audioUrl": "asset:assets/audio/shankh.wav",
+  "order": 25
+ }
+]

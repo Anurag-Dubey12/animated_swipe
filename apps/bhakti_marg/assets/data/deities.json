@@ -1,0 +1,477 @@
+[
+ {
+  "id": "ganesha",
+  "name": "Ganesha",
+  "nameHi": "श्री गणेश",
+  "title": "Vighnaharta · Remover of obstacles",
+  "symbol": "श्री",
+  "primaryColor": "#E4572E",
+  "secondaryColor": "#F2A541",
+  "description": "Elephant-headed son of Shiva and Parvati, worshipped first before every auspicious beginning. He is the lord of wisdom, intellect and new beginnings, who removes obstacles from the path of his devotees.",
+  "mantra": "Om Gan Ganapataye Namah",
+  "mantraHi": "ॐ गं गणपतये नमः",
+  "otherNames": [
+   "Ganapati",
+   "Vinayaka",
+   "Gajanana",
+   "Lambodara",
+   "Ekadanta"
+  ],
+  "weekdays": [
+   3
+  ],
+  "offerings": [
+   "Modak",
+   "Durva grass",
+   "Red flowers",
+   "Laddoo",
+   "Sindoor"
+  ],
+  "order": 0,
+  "imageUrl": ""
+ },
+ {
+  "id": "shiva",
+  "name": "Shiva",
+  "nameHi": "भगवान शिव",
+  "title": "Mahadev · The auspicious one",
+  "symbol": "ॐ",
+  "primaryColor": "#3D5A80",
+  "secondaryColor": "#98C1D9",
+  "description": "The destroyer and transformer of the Trimurti, the great yogi seated on Mount Kailash. Shiva is worshipped as the Linga, adorned with the crescent moon and the holy Ganga in his matted locks.",
+  "mantra": "Om Namah Shivaya",
+  "mantraHi": "ॐ नमः शिवाय",
+  "otherNames": [
+   "Mahadev",
+   "Bholenath",
+   "Shankar",
+   "Neelkanth",
+   "Rudra"
+  ],
+  "weekdays": [
+   1
+  ],
+  "offerings": [
+   "Bel patra",
+   "Water / Jal abhishek",
+   "Milk",
+   "Dhatura",
+   "White flowers"
+  ],
+  "order": 1,
+  "imageUrl": ""
+ },
+ {
+  "id": "vishnu",
+  "name": "Vishnu",
+  "nameHi": "भगवान विष्णु",
+  "title": "Narayana · The preserver",
+  "symbol": "ॐ",
+  "primaryColor": "#1D4E89",
+  "secondaryColor": "#F4B942",
+  "description": "The preserver of the universe, resting on the cosmic serpent Shesha. Vishnu descends as avatars such as Rama and Krishna whenever dharma declines.",
+  "mantra": "Om Namo Bhagavate Vasudevaya",
+  "mantraHi": "ॐ नमो भगवते वासुदेवाय",
+  "otherNames": [
+   "Narayana",
+   "Hari",
+   "Jagannatha",
+   "Padmanabha"
+  ],
+  "weekdays": [
+   4
+  ],
+  "offerings": [
+   "Tulsi leaves",
+   "Yellow flowers",
+   "Panchamrit",
+   "Banana",
+   "Yellow sweets"
+  ],
+  "order": 2,
+  "imageUrl": ""
+ },
+ {
+  "id": "krishna",
+  "name": "Krishna",
+  "nameHi": "श्री कृष्ण",
+  "title": "Govinda · The divine flautist",
+  "symbol": "कृ",
+  "primaryColor": "#12708A",
+  "secondaryColor": "#F2C14E",
+  "description": "The eighth avatar of Vishnu, beloved child of Vrindavan and teacher of the Bhagavad Gita. Krishna embodies divine love, joy and the path of devotion.",
+  "mantra": "Hare Krishna Hare Krishna, Krishna Krishna Hare Hare",
+  "mantraHi": "हरे कृष्ण हरे कृष्ण कृष्ण कृष्ण हरे हरे",
+  "otherNames": [
+   "Govinda",
+   "Gopala",
+   "Madhava",
+   "Murari",
+   "Keshava"
+  ],
+  "weekdays": [
+   3
+  ],
+  "offerings": [
+   "Makhan mishri",
+   "Tulsi",
+   "Peacock feather",
+   "Flute",
+   "Panchamrit"
+  ],
+  "order": 3,
+  "imageUrl": ""
+ },
+ {
+  "id": "rama",
+  "name": "Rama",
+  "nameHi": "श्री राम",
+  "title": "Maryada Purushottam",
+  "symbol": "राम",
+  "primaryColor": "#2F6F62",
+  "secondaryColor": "#F08A24",
+  "description": "The seventh avatar of Vishnu and king of Ayodhya, the ideal of righteousness, truth and duty. His story is told in the Ramayana and Ramcharitmanas.",
+  "mantra": "Shri Ram Jai Ram Jai Jai Ram",
+  "mantraHi": "श्री राम जय राम जय जय राम",
+  "otherNames": [
+   "Raghava",
+   "Raghunandan",
+   "Dasharathi",
+   "Siyavar"
+  ],
+  "weekdays": [
+   4
+  ],
+  "offerings": [
+   "Tulsi",
+   "Kheer",
+   "Fruits",
+   "Yellow flowers"
+  ],
+  "order": 4,
+  "imageUrl": ""
+ },
+ {
+  "id": "hanuman",
+  "name": "Hanuman",
+  "nameHi": "श्री हनुमान",
+  "title": "Sankat Mochan · Remover of distress",
+  "symbol": "ॐ",
+  "primaryColor": "#D9480F",
+  "secondaryColor": "#FFB703",
+  "description": "The mighty devotee of Shri Rama, son of Vayu and Anjana. Hanuman is the embodiment of strength, courage, humility and selfless devotion.",
+  "mantra": "Om Hanumate Namah",
+  "mantraHi": "ॐ हनुमते नमः",
+  "otherNames": [
+   "Bajrangbali",
+   "Pavanputra",
+   "Anjaneya",
+   "Maruti",
+   "Kesari Nandan"
+  ],
+  "weekdays": [
+   2,
+   6
+  ],
+  "offerings": [
+   "Sindoor",
+   "Chameli oil",
+   "Boondi laddoo",
+   "Red flowers",
+   "Gud-chana"
+  ],
+  "order": 5,
+  "imageUrl": ""
+ },
+ {
+  "id": "durga",
+  "name": "Durga",
+  "nameHi": "माँ दुर्गा",
+  "title": "Mahishasuramardini · The invincible",
+  "symbol": "दुं",
+  "primaryColor": "#B5172F",
+  "secondaryColor": "#F4A300",
+  "description": "The warrior goddess riding a lion, who destroyed the demon Mahishasura. Durga is the fierce yet compassionate mother who protects her devotees.",
+  "mantra": "Om Dum Durgayai Namah",
+  "mantraHi": "ॐ दुं दुर्गायै नमः",
+  "otherNames": [
+   "Ambe",
+   "Sherawali",
+   "Bhavani",
+   "Jagadamba"
+  ],
+  "weekdays": [
+   5,
+   2
+  ],
+  "offerings": [
+   "Red chunari",
+   "Red hibiscus",
+   "Coconut",
+   "Halwa-puri",
+   "Sindoor"
+  ],
+  "order": 6,
+  "imageUrl": ""
+ },
+ {
+  "id": "lakshmi",
+  "name": "Lakshmi",
+  "nameHi": "माँ लक्ष्मी",
+  "title": "Goddess of prosperity",
+  "symbol": "श्रीं",
+  "primaryColor": "#C2185B",
+  "secondaryColor": "#E0B03A",
+  "description": "Consort of Vishnu, seated on a lotus, bestower of wealth, fortune and abundance in both material and spiritual life.",
+  "mantra": "Om Shreem Mahalakshmyai Namah",
+  "mantraHi": "ॐ श्रीं महालक्ष्म्यै नमः",
+  "otherNames": [
+   "Shri",
+   "Kamala",
+   "Padma",
+   "Mahalakshmi"
+  ],
+  "weekdays": [
+   5
+  ],
+  "offerings": [
+   "Lotus",
+   "Kheer",
+   "Coins",
+   "Kumkum",
+   "White sweets"
+  ],
+  "order": 7,
+  "imageUrl": ""
+ },
+ {
+  "id": "saraswati",
+  "name": "Saraswati",
+  "nameHi": "माँ सरस्वती",
+  "title": "Goddess of knowledge",
+  "symbol": "ऐं",
+  "primaryColor": "#B08A0F",
+  "secondaryColor": "#4A6FA5",
+  "description": "The goddess of learning, music, arts and speech, dressed in white and playing the veena, with a swan as her vahana.",
+  "mantra": "Om Aim Saraswatyai Namah",
+  "mantraHi": "ॐ ऐं सरस्वत्यै नमः",
+  "otherNames": [
+   "Sharada",
+   "Vagdevi",
+   "Veenapani",
+   "Bharati"
+  ],
+  "weekdays": [
+   4
+  ],
+  "offerings": [
+   "White / yellow flowers",
+   "Books & pens",
+   "Yellow sweets",
+   "Kesar kheer"
+  ],
+  "order": 8,
+  "imageUrl": ""
+ },
+ {
+  "id": "kali",
+  "name": "Kali",
+  "nameHi": "माँ काली",
+  "title": "Mahakali · Beyond time",
+  "symbol": "क्रीं",
+  "primaryColor": "#8E1B2C",
+  "secondaryColor": "#E63946",
+  "description": "The fierce form of the Divine Mother who destroys ignorance and evil. Kali is time itself and the liberator of her devotees.",
+  "mantra": "Om Kreem Kalikayai Namah",
+  "mantraHi": "ॐ क्रीं कालिकायै नमः",
+  "otherNames": [
+   "Mahakali",
+   "Kalika",
+   "Shyama"
+  ],
+  "weekdays": [
+   6,
+   2
+  ],
+  "offerings": [
+   "Red hibiscus",
+   "Sweets",
+   "Lemon garland",
+   "Incense"
+  ],
+  "order": 9,
+  "imageUrl": ""
+ },
+ {
+  "id": "parvati",
+  "name": "Parvati",
+  "nameHi": "माँ पार्वती",
+  "title": "Gauri · Mother of the universe",
+  "symbol": "उमा",
+  "primaryColor": "#B23A6F",
+  "secondaryColor": "#E9B949",
+  "description": "Daughter of the Himalaya, consort of Shiva and mother of Ganesha and Kartikeya. Parvati is the gentle form of Shakti, devotion and marital harmony.",
+  "mantra": "Om Uma Maheshwarabhyam Namah",
+  "mantraHi": "ॐ उमामहेश्वराभ्यां नमः",
+  "otherNames": [
+   "Gauri",
+   "Uma",
+   "Shailaputri",
+   "Bhavani"
+  ],
+  "weekdays": [
+   1,
+   5
+  ],
+  "offerings": [
+   "Shringar items",
+   "Red chunari",
+   "Flowers",
+   "Fruits"
+  ],
+  "order": 10,
+  "imageUrl": ""
+ },
+ {
+  "id": "surya",
+  "name": "Surya",
+  "nameHi": "सूर्य देव",
+  "title": "Aditya · The visible god",
+  "symbol": "सूर्य",
+  "primaryColor": "#E07A00",
+  "secondaryColor": "#F7B801",
+  "description": "The Sun god, source of light, health and life, riding a chariot drawn by seven horses. Offering arghya (water) at sunrise is his daily worship.",
+  "mantra": "Om Ghrini Suryaya Namah",
+  "mantraHi": "ॐ घृणि सूर्याय नमः",
+  "otherNames": [
+   "Aditya",
+   "Bhaskar",
+   "Ravi",
+   "Dinakar"
+  ],
+  "weekdays": [
+   7
+  ],
+  "offerings": [
+   "Arghya (water) with red flowers",
+   "Jaggery",
+   "Wheat",
+   "Red sandalwood"
+  ],
+  "order": 11,
+  "imageUrl": ""
+ },
+ {
+  "id": "shani",
+  "name": "Shani Dev",
+  "nameHi": "शनि देव",
+  "title": "Lord of karma and justice",
+  "symbol": "शं",
+  "primaryColor": "#2B2D42",
+  "secondaryColor": "#8D99AE",
+  "description": "Son of Surya and Chhaya, the planetary deity who dispenses the fruits of karma. Devotees seek his grace through patience, honesty and charity.",
+  "mantra": "Om Sham Shanaishcharaya Namah",
+  "mantraHi": "ॐ शं शनैश्चराय नमः",
+  "otherNames": [
+   "Shanaishchara",
+   "Chhayaputra",
+   "Saura"
+  ],
+  "weekdays": [
+   6
+  ],
+  "offerings": [
+   "Mustard oil",
+   "Black sesame",
+   "Blue flowers",
+   "Black urad"
+  ],
+  "order": 12,
+  "imageUrl": ""
+ },
+ {
+  "id": "kartikeya",
+  "name": "Kartikeya",
+  "nameHi": "भगवान कार्तिकेय",
+  "title": "Murugan · Commander of the gods",
+  "symbol": "ॐ",
+  "primaryColor": "#C1440E",
+  "secondaryColor": "#2A9D8F",
+  "description": "Son of Shiva and Parvati, the youthful warrior god riding a peacock and wielding the Vel. He is widely worshipped as Murugan in South India.",
+  "mantra": "Om Saravanabhavaya Namah",
+  "mantraHi": "ॐ शरवणभवाय नमः",
+  "otherNames": [
+   "Murugan",
+   "Skanda",
+   "Subramanya",
+   "Shanmukha"
+  ],
+  "weekdays": [
+   2
+  ],
+  "offerings": [
+   "Panchamrit",
+   "Red flowers",
+   "Fruits",
+   "Vel"
+  ],
+  "order": 13,
+  "imageUrl": ""
+ },
+ {
+  "id": "venkateswara",
+  "name": "Venkateswara",
+  "nameHi": "श्री वेंकटेश्वर",
+  "title": "Balaji · Lord of the seven hills",
+  "symbol": "श्री",
+  "primaryColor": "#7A1F1D",
+  "secondaryColor": "#D4AF37",
+  "description": "A form of Vishnu worshipped at Tirumala, who appeared to save humanity in the Kali Yuga. Devotees offer their ego, symbolised by hair, at his feet.",
+  "mantra": "Om Namo Venkateshaya",
+  "mantraHi": "ॐ नमो वेङ्कटेशाय",
+  "otherNames": [
+   "Balaji",
+   "Srinivasa",
+   "Govinda"
+  ],
+  "weekdays": [
+   6
+  ],
+  "offerings": [
+   "Tulsi",
+   "Laddoo",
+   "Lotus",
+   "Camphor"
+  ],
+  "order": 14,
+  "imageUrl": ""
+ },
+ {
+  "id": "jagannath",
+  "name": "Jagannath",
+  "nameHi": "श्री जगन्नाथ",
+  "title": "Lord of the universe",
+  "symbol": "जगन्नाथ",
+  "primaryColor": "#C0392B",
+  "secondaryColor": "#F1C40F",
+  "description": "A form of Krishna worshipped at Puri with Balabhadra and Subhadra. His annual Rath Yatra draws devotees from across the world.",
+  "mantra": "Jai Jagannath",
+  "mantraHi": "जय जगन्नाथ",
+  "otherNames": [
+   "Jagannatha",
+   "Neelamadhava",
+   "Darubrahma"
+  ],
+  "weekdays": [
+   3
+  ],
+  "offerings": [
+   "Mahaprasad",
+   "Tulsi",
+   "Flowers",
+   "Khaja"
+  ],
+  "order": 15,
+  "imageUrl": ""
+ }
+]

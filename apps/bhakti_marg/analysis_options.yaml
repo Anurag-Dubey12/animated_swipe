@@ -1,0 +1,16 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - build/**
+    - lib/l10n/generated/**
+    - android/**
+    - ios/**
+
+linter:
+  rules:
+    # Cubits keep injected use cases private; constructor params stay readable named args.
+    prefer_initializing_formals: false
+    avoid_types_as_parameter_names: false
+    prefer_const_constructors: true
+    prefer_single_quotes: true

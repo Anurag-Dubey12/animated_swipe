@@ -1,0 +1,138 @@
+[
+ {
+  "id": "radhe-radhe",
+  "text": "Radhe Radhe",
+  "textHi": "राधे राधे",
+  "deityId": "krishna",
+  "defaultTarget": 108,
+  "order": 0
+ },
+ {
+  "id": "ram",
+  "text": "Ram",
+  "textHi": "राम",
+  "deityId": "rama",
+  "defaultTarget": 108,
+  "order": 1
+ },
+ {
+  "id": "om-namah-shivaya",
+  "text": "Om Namah Shivaya",
+  "textHi": "ॐ नमः शिवाय",
+  "deityId": "shiva",
+  "defaultTarget": 108,
+  "order": 2
+ },
+ {
+  "id": "hare-krishna",
+  "text": "Hare Krishna Mahamantra",
+  "textHi": "हरे कृष्ण हरे कृष्ण कृष्ण कृष्ण हरे हरे। हरे राम हरे राम राम राम हरे हरे॥",
+  "deityId": "krishna",
+  "defaultTarget": 108,
+  "order": 3
+ },
+ {
+  "id": "jai-shri-ram",
+  "text": "Jai Shri Ram",
+  "textHi": "जय श्री राम",
+  "deityId": "rama",
+  "defaultTarget": 108,
+  "order": 4
+ },
+ {
+  "id": "om-gan-ganapataye",
+  "text": "Om Gan Ganapataye Namah",
+  "textHi": "ॐ गं गणपतये नमः",
+  "deityId": "ganesha",
+  "defaultTarget": 108,
+  "order": 5
+ },
+ {
+  "id": "om-namo-bhagavate",
+  "text": "Om Namo Bhagavate Vasudevaya",
+  "textHi": "ॐ नमो भगवते वासुदेवाय",
+  "deityId": "vishnu",
+  "defaultTarget": 108,
+  "order": 6
+ },
+ {
+  "id": "om-hanumate",
+  "text": "Om Hanumate Namah",
+  "textHi": "ॐ हनुमते नमः",
+  "deityId": "hanuman",
+  "defaultTarget": 108,
+  "order": 7
+ },
+ {
+  "id": "om-dum-durgayai",
+  "text": "Om Dum Durgayai Namah",
+  "textHi": "ॐ दुं दुर्गायै नमः",
+  "deityId": "durga",
+  "defaultTarget": 108,
+  "order": 8
+ },
+ {
+  "id": "om-shreem-lakshmi",
+  "text": "Om Shreem Mahalakshmyai Namah",
+  "textHi": "ॐ श्रीं महालक्ष्म्यै नमः",
+  "deityId": "lakshmi",
+  "defaultTarget": 108,
+  "order": 9
+ },
+ {
+  "id": "om-aim-saraswati",
+  "text": "Om Aim Saraswatyai Namah",
+  "textHi": "ॐ ऐं सरस्वत्यै नमः",
+  "deityId": "saraswati",
+  "defaultTarget": 108,
+  "order": 10
+ },
+ {
+  "id": "om-sham-shani",
+  "text": "Om Sham Shanaishcharaya Namah",
+  "textHi": "ॐ शं शनैश्चराय नमः",
+  "deityId": "shani",
+  "defaultTarget": 108,
+  "order": 11
+ },
+ {
+  "id": "om-suryaya",
+  "text": "Om Ghrini Suryaya Namah",
+  "textHi": "ॐ घृणि सूर्याय नमः",
+  "deityId": "surya",
+  "defaultTarget": 108,
+  "order": 12
+ },
+ {
+  "id": "gayatri",
+  "text": "Gayatri Mantra",
+  "textHi": "ॐ भूर्भुवः स्वः तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि धियो यो नः प्रचोदयात्",
+  "deityId": "surya",
+  "defaultTarget": 108,
+  "order": 13
+ },
+ {
+  "id": "mahamrityunjaya",
+  "text": "Mahamrityunjaya",
+  "textHi": "ॐ त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम्। उर्वारुकमिव बन्धनान्मृत्योर्मुक्षीय माऽमृतात्॥",
+  "deityId": "shiva",
+  "defaultTarget": 108,
+  "order": 14
+ },
+ {
+  "id": "om",
+  "text": "Om (Pranava)",
+  "textHi": "ॐ",
+  "deityId": "shiva",
+  "defaultTarget": 108,
+  "order": 15
+ },
+ {
+  "id": "sita-ram",
+  "text": "Sita Ram",
+  "textHi": "सीता राम",
+  "deityId": "rama",
+  "defaultTarget": 108,
+  "order": 16
+ }
+]

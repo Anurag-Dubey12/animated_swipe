@@ -1,0 +1,430 @@
+[
+ {
+  "id": "gita-jayanti-2026",
+  "name": "Gita Jayanti",
+  "nameHi": "गीता जयंती",
+  "date": "2026-12-20",
+  "deityIds": [
+   "krishna"
+  ],
+  "isTentative": true,
+  "description": "Marks the day Shri Krishna spoke the Bhagavad Gita to Arjuna at Kurukshetra (Margashirsha Shukla Ekadashi).",
+  "rituals": [
+   "Read or recite the Bhagavad Gita",
+   "Ekadashi vrat",
+   "Offer tulsi to Krishna"
+  ]
+ },
+ {
+  "id": "makar-sankranti-2027",
+  "name": "Makar Sankranti",
+  "nameHi": "मकर संक्रांति",
+  "date": "2027-01-15",
+  "deityIds": [
+   "surya"
+  ],
+  "isTentative": true,
+  "description": "The Sun enters Capricorn and begins its northward journey (Uttarayan). Celebrated as Pongal, Lohri, Bihu and Uttarayan across India.",
+  "rituals": [
+   "Holy dip at sunrise",
+   "Offer arghya to Surya",
+   "Til-gud sweets and kite flying",
+   "Charity (daan)"
+  ]
+ },
+ {
+  "id": "vasant-panchami-2027",
+  "name": "Vasant Panchami",
+  "nameHi": "वसंत पंचमी",
+  "date": "2027-02-11",
+  "deityIds": [
+   "saraswati"
+  ],
+  "isTentative": true,
+  "description": "Welcomes spring and honours Maa Saraswati, goddess of learning and the arts.",
+  "rituals": [
+   "Wear yellow",
+   "Saraswati puja with books and instruments",
+   "Offer yellow sweets"
+  ]
+ },
+ {
+  "id": "maha-shivaratri-2027",
+  "name": "Maha Shivaratri",
+  "nameHi": "महाशिवरात्रि",
+  "date": "2027-03-06",
+  "deityIds": [
+   "shiva",
+   "parvati"
+  ],
+  "isTentative": false,
+  "description": "The great night of Shiva, observed with fasting, night-long vigil and abhishek of the Shivalinga.",
+  "rituals": [
+   "Fast and night vigil (jagran)",
+   "Abhishek with water, milk and bel patra",
+   "Chant Om Namah Shivaya",
+   "Four prahar puja"
+  ]
+ },
+ {
+  "id": "holika-dahan-2027",
+  "name": "Holika Dahan",
+  "nameHi": "होलिका दहन",
+  "date": "2027-03-21",
+  "deityIds": [
+   "vishnu"
+  ],
+  "isTentative": false,
+  "description": "The bonfire on the eve of Holi, celebrating Prahlad's devotion and the victory of good over evil.",
+  "rituals": [
+   "Holika bonfire puja",
+   "Parikrama of the fire",
+   "Offer new grains"
+  ]
+ },
+ {
+  "id": "holi-2027",
+  "name": "Holi",
+  "nameHi": "होली",
+  "date": "2027-03-22",
+  "deityIds": [
+   "krishna"
+  ],
+  "isTentative": false,
+  "description": "The festival of colours celebrating the divine love of Radha and Krishna and the arrival of spring.",
+  "rituals": [
+   "Play with colours",
+   "Share gujiya and thandai",
+   "Visit family and friends"
+  ]
+ },
+ {
+  "id": "chaitra-navratri-2027",
+  "name": "Chaitra Navratri begins",
+  "nameHi": "चैत्र नवरात्रि",
+  "date": "2027-04-07",
+  "deityIds": [
+   "durga"
+  ],
+  "isTentative": true,
+  "description": "Nine nights of the Divine Mother at the start of the Hindu new year.",
+  "rituals": [
+   "Ghatasthapana / kalash sthapana",
+   "Nine forms of Durga, one each day",
+   "Fasting and Durga Saptashati path"
+  ]
+ },
+ {
+  "id": "ram-navami-2027",
+  "name": "Ram Navami",
+  "nameHi": "राम नवमी",
+  "date": "2027-04-15",
+  "deityIds": [
+   "rama"
+  ],
+  "isTentative": true,
+  "description": "Birth anniversary of Shri Rama, observed on Chaitra Shukla Navami.",
+  "rituals": [
+   "Midday Rama janma puja",
+   "Ramcharitmanas path",
+   "Panakam and kosambari prasad"
+  ]
+ },
+ {
+  "id": "hanuman-jayanti-2027",
+  "name": "Hanuman Jayanti",
+  "nameHi": "हनुमान जयंती",
+  "date": "2027-04-20",
+  "deityIds": [
+   "hanuman"
+  ],
+  "isTentative": true,
+  "description": "Birth anniversary of Shri Hanuman, observed on Chaitra Purnima in North India.",
+  "rituals": [
+   "Hanuman Chalisa path",
+   "Offer sindoor and chameli oil",
+   "Sundarkand path"
+  ]
+ },
+ {
+  "id": "akshaya-tritiya-2027",
+  "name": "Akshaya Tritiya",
+  "nameHi": "अक्षय तृतीया",
+  "date": "2027-05-09",
+  "deityIds": [
+   "lakshmi",
+   "vishnu"
+  ],
+  "isTentative": true,
+  "description": "An eternally auspicious day: good deeds and charity done today are said to never diminish.",
+  "rituals": [
+   "Lakshmi-Narayan puja",
+   "Charity",
+   "Begin new ventures"
+  ]
+ },
+ {
+  "id": "buddha-purnima-2027",
+  "name": "Buddha Purnima",
+  "nameHi": "बुद्ध पूर्णिमा",
+  "date": "2027-05-20",
+  "deityIds": [
+   "vishnu"
+  ],
+  "isTentative": true,
+  "description": "Vaishakha Purnima, honouring the birth, enlightenment and nirvana of the Buddha.",
+  "rituals": [
+   "Meditation",
+   "Charity",
+   "Lamp offering"
+  ]
+ },
+ {
+  "id": "rath-yatra-2027",
+  "name": "Jagannath Rath Yatra",
+  "nameHi": "जगन्नाथ रथ यात्रा",
+  "date": "2027-07-05",
+  "deityIds": [
+   "jagannath"
+  ],
+  "isTentative": true,
+  "description": "Lord Jagannath, Balabhadra and Subhadra ride their giant chariots through Puri.",
+  "rituals": [
+   "Pull the chariot (or watch the yatra)",
+   "Offer mahaprasad",
+   "Chant Jai Jagannath"
+  ]
+ },
+ {
+  "id": "guru-purnima-2027",
+  "name": "Guru Purnima",
+  "nameHi": "गुरु पूर्णिमा",
+  "date": "2027-07-18",
+  "deityIds": [
+   "vishnu"
+  ],
+  "isTentative": true,
+  "description": "Ashadha Purnima, dedicated to Maharishi Ved Vyasa and to all gurus.",
+  "rituals": [
+   "Honour your guru",
+   "Vyasa puja",
+   "Study of scriptures"
+  ]
+ },
+ {
+  "id": "raksha-bandhan-2027",
+  "name": "Raksha Bandhan",
+  "nameHi": "रक्षा बंधन",
+  "date": "2027-08-17",
+  "deityIds": [
+   "krishna"
+  ],
+  "isTentative": true,
+  "description": "Shravana Purnima: sisters tie rakhi on their brothers' wrists, celebrating the bond of protection.",
+  "rituals": [
+   "Tie rakhi during the auspicious muhurat",
+   "Tilak and aarti",
+   "Exchange gifts"
+  ]
+ },
+ {
+  "id": "janmashtami-2027",
+  "name": "Krishna Janmashtami",
+  "nameHi": "कृष्ण जन्माष्टमी",
+  "date": "2027-08-25",
+  "deityIds": [
+   "krishna"
+  ],
+  "isTentative": false,
+  "description": "The birth of Shri Krishna at midnight on Bhadrapada Krishna Ashtami.",
+  "rituals": [
+   "Fast until midnight",
+   "Jhula and bal-gopal abhishek",
+   "Midnight aarti",
+   "Makhan-mishri bhog"
+  ]
+ },
+ {
+  "id": "ganesh-chaturthi-2027",
+  "name": "Ganesh Chaturthi",
+  "nameHi": "गणेश चतुर्थी",
+  "date": "2027-09-04",
+  "deityIds": [
+   "ganesha"
+  ],
+  "isTentative": true,
+  "description": "The arrival of Ganpati Bappa, celebrated for ten days until Anant Chaturdashi.",
+  "rituals": [
+   "Ganesh sthapana",
+   "Offer modak and durva",
+   "Daily aarti",
+   "Visarjan on Anant Chaturdashi"
+  ]
+ },
+ {
+  "id": "sharad-navratri-2027",
+  "name": "Sharad Navratri begins",
+  "nameHi": "शारदीय नवरात्रि",
+  "date": "2027-09-30",
+  "deityIds": [
+   "durga"
+  ],
+  "isTentative": true,
+  "description": "The nine nights of Maa Durga in autumn, culminating in Vijayadashami.",
+  "rituals": [
+   "Kalash sthapana",
+   "Garba and dandiya",
+   "Kanya pujan on Ashtami/Navami"
+  ]
+ },
+ {
+  "id": "dussehra-2027",
+  "name": "Dussehra (Vijayadashami)",
+  "nameHi": "दशहरा",
+  "date": "2027-10-10",
+  "deityIds": [
+   "rama",
+   "durga"
+  ],
+  "isTentative": true,
+  "description": "Victory of Shri Rama over Ravana and of Maa Durga over Mahishasura.",
+  "rituals": [
+   "Ravan dahan",
+   "Shastra puja",
+   "Exchange shami leaves"
+  ]
+ },
+ {
+  "id": "karwa-chauth-2027",
+  "name": "Karwa Chauth",
+  "nameHi": "करवा चौथ",
+  "date": "2027-10-19",
+  "deityIds": [
+   "parvati",
+   "shiva"
+  ],
+  "isTentative": true,
+  "description": "A day-long fast kept by married women for their husbands' well-being, broken after moonrise.",
+  "rituals": [
+   "Sargi before sunrise",
+   "Karwa puja in the evening",
+   "Moon arghya"
+  ]
+ },
+ {
+  "id": "dhanteras-2027",
+  "name": "Dhanteras",
+  "nameHi": "धनतेरस",
+  "date": "2027-10-27",
+  "deityIds": [
+   "lakshmi"
+  ],
+  "isTentative": true,
+  "description": "First day of Diwali festivities, honouring Dhanvantari and Lakshmi.",
+  "rituals": [
+   "Buy metal utensils or gold",
+   "Yama deepam",
+   "Lakshmi-Kuber puja"
+  ]
+ },
+ {
+  "id": "diwali-2027",
+  "name": "Diwali (Lakshmi Puja)",
+  "nameHi": "दीपावली",
+  "date": "2027-10-29",
+  "deityIds": [
+   "lakshmi",
+   "ganesha",
+   "rama"
+  ],
+  "isTentative": false,
+  "description": "The festival of lights celebrating Shri Rama's return to Ayodhya and welcoming Maa Lakshmi.",
+  "rituals": [
+   "Lakshmi-Ganesh puja at pradosh kaal",
+   "Light diyas",
+   "Rangoli",
+   "Share sweets"
+  ]
+ },
+ {
+  "id": "govardhan-puja-2027",
+  "name": "Govardhan Puja",
+  "nameHi": "गोवर्धन पूजा",
+  "date": "2027-10-30",
+  "deityIds": [
+   "krishna"
+  ],
+  "isTentative": true,
+  "description": "Commemorates Krishna lifting Govardhan hill to protect Vraj; Annakut offering.",
+  "rituals": [
+   "Annakut bhog",
+   "Govardhan parikrama",
+   "Cow worship"
+  ]
+ },
+ {
+  "id": "bhai-dooj-2027",
+  "name": "Bhai Dooj",
+  "nameHi": "भाई दूज",
+  "date": "2027-10-31",
+  "deityIds": [
+   "krishna"
+  ],
+  "isTentative": true,
+  "description": "Sisters pray for their brothers' long life and apply tilak.",
+  "rituals": [
+   "Tilak and aarti",
+   "Exchange gifts",
+   "Family meal"
+  ]
+ },
+ {
+  "id": "chhath-2027",
+  "name": "Chhath Puja",
+  "nameHi": "छठ पूजा",
+  "date": "2027-11-04",
+  "deityIds": [
+   "surya"
+  ],
+  "isTentative": true,
+  "description": "Worship of Surya and Chhathi Maiya with arghya to the setting and rising sun.",
+  "rituals": [
+   "Nahay-khay",
+   "Kharna",
+   "Sandhya and usha arghya"
+  ]
+ },
+ {
+  "id": "dev-uthani-2027",
+  "name": "Dev Uthani Ekadashi",
+  "nameHi": "देवउठनी एकादशी",
+  "date": "2027-11-10",
+  "deityIds": [
+   "vishnu"
+  ],
+  "isTentative": true,
+  "description": "Lord Vishnu awakens from his four-month yoga nidra; Tulsi vivah begins.",
+  "rituals": [
+   "Ekadashi vrat",
+   "Tulsi vivah",
+   "Vishnu Sahasranama"
+  ]
+ },
+ {
+  "id": "kartik-purnima-2027",
+  "name": "Kartik Purnima / Dev Deepawali",
+  "nameHi": "कार्तिक पूर्णिमा",
+  "date": "2027-11-14",
+  "deityIds": [
+   "shiva",
+   "vishnu"
+  ],
+  "isTentative": true,
+  "description": "The festival of lights of the gods, celebrated grandly on the ghats of Varanasi.",
+  "rituals": [
+   "Holy dip",
+   "Deep daan",
+   "Satyanarayan katha"
+  ]
+ }
+]

@@ -22,3 +22,6 @@ migrate_working_dir/
 
 # The README uses public GitHub URLs for the configuration guide and media.
 /docs/
+
+# Example apps live in their own Flutter projects.
+/apps/

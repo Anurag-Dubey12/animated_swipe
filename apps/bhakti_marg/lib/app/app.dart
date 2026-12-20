@@ -1,0 +1,50 @@
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:material_ui/material_ui.dart';
+
+import '../core/constants/app_constants.dart';
+import '../core/theme/app_theme.dart';
+import '../features/audio_player/presentation/cubit/audio_player_cubit.dart';
+import '../features/auth/presentation/cubit/auth_cubit.dart';
+import '../features/favorites/presentation/cubit/favorites_cubit.dart';
+import '../features/jaap/presentation/cubit/jaap_cubit.dart';
+import '../features/settings/presentation/cubit/settings_cubit.dart';
+import 'di/injection.dart';
+import 'router/app_router.dart';
+
+class BhaktiApp extends StatefulWidget {
+  const BhaktiApp({super.key});
+
+  @override
+  State<BhaktiApp> createState() => _BhaktiAppState();
+}
+
+class _BhaktiAppState extends State<BhaktiApp> {
+  late final _router = AppRouter.create();
+
+  @override
+  Widget build(BuildContext context) {
+    return MultiBlocProvider(
+      providers: [
+        BlocProvider.value(value: sl<SettingsCubit>()),
+        BlocProvider.value(value: sl<AuthCubit>()),
+        BlocProvider.value(value: sl<FavoritesCubit>()),
+        BlocProvider.value(value: sl<AudioPlayerCubit>()),
+        BlocProvider.value(value: sl<JaapCubit>()),
+      ],
+      child: BlocBuilder<SettingsCubit, SettingsState>(
+        buildWhen: (a, b) => a.palette != b.palette || a.themeMode != b.themeMode,
+        builder: (context, state) => MaterialApp.router(
+          title: AppConstants.appName,
+          debugShowCheckedModeBanner: false,
+          theme: AppTheme.build(state.palette, Brightness.light),
+          darkTheme: AppTheme.build(state.palette, Brightness.dark),
+          themeMode: state.themeMode,
+          // Smooth cross-fade when the Ishta Devta (and so the palette) changes.
+          themeAnimationDuration: const Duration(milliseconds: 700),
+          themeAnimationCurve: Curves.easeInOutCubic,
+          routerConfig: _router,
+        ),
+      ),
+    );
+  }
+}
