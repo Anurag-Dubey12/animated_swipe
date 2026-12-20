@@ -1,10 +1,12 @@
 import 'package:clock/clock.dart';
+import 'package:intl/intl.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../../../core/theme/app_typography.dart';
 import '../../../../core/theme/divine_colors.dart';
 import '../../../../core/utils/date_x.dart';
 import '../../../../core/widgets/common.dart';
+import '../../../../l10n/app_localizations.dart';
 import '../../domain/entities/festival.dart';
 
 class FestivalCard extends StatelessWidget {
@@ -15,8 +17,12 @@ class FestivalCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final l = context.l10n;
+    final lang = l.languageCode;
     final days = clock.now().daysUntil(festival.date);
-    final when = switch (days) { 0 => 'Today', 1 => 'Tomorrow', _ => 'in $days days' };
+    final when = switch (days) { 0 => l.today, 1 => l.tomorrow, _ => l.inDays(days) };
+    final local = festival.localName(lang);
+    final emoji = switch (festival.tradition) { 'sikh' => '☬ ', 'jain' => '🙏 ', 'buddhist' => '☸️ ', _ => '' };
     return DivineCard(
       onTap: onTap,
       child: Row(
@@ -29,7 +35,7 @@ class FestivalCard extends StatelessWidget {
             child: Column(
               children: [
                 Text('${festival.date.day}', style: context.text.titleLarge?.copyWith(fontWeight: FontWeight.w800, color: context.colors.primary)),
-                Text(_month(festival.date.month), style: context.text.labelSmall?.copyWith(color: context.colors.primary)),
+                Text(DateFormat.MMM(lang).format(festival.date).toUpperCase(), maxLines: 1, style: context.text.labelSmall?.copyWith(color: context.colors.primary)),
               ],
             ),
           ),
@@ -38,8 +44,9 @@ class FestivalCard extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(festival.name, maxLines: 1, overflow: TextOverflow.ellipsis, style: context.text.titleSmall?.copyWith(fontWeight: FontWeight.w700)),
-                Text(festival.nameHi, style: AppTypography.devanagari(size: 14, color: context.colors.onSurfaceVariant, height: 1.4)),
+                Text('$emoji${festival.name}', maxLines: 1, overflow: TextOverflow.ellipsis, style: context.text.titleSmall?.copyWith(fontWeight: FontWeight.w700)),
+                if (local != festival.name)
+                  Text(local, maxLines: 1, overflow: TextOverflow.ellipsis, style: AppTypography.script(local, size: 14, color: context.colors.onSurfaceVariant, height: 1.4)),
                 const SizedBox(height: 4),
                 if (!compact)
                   Text(festival.description, maxLines: 3, overflow: TextOverflow.ellipsis, style: context.text.bodySmall),
@@ -48,7 +55,7 @@ class FestivalCard extends StatelessWidget {
                   spacing: 6,
                   children: [
                     _pill(context, when, context.colors.primary),
-                    if (festival.isTentative) _pill(context, 'tentative', context.colors.outline),
+                    if (festival.isTentative) _pill(context, l.tentative, context.colors.outline),
                   ],
                 ),
               ],
@@ -64,6 +71,4 @@ class FestivalCard extends StatelessWidget {
         decoration: BoxDecoration(color: c.withValues(alpha: 0.12), borderRadius: BorderRadius.circular(8)),
         child: Text(text, style: context.text.labelSmall?.copyWith(color: c, fontWeight: FontWeight.w600)),
       );
-
-  static String _month(int m) => const ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'][m - 1];
 }

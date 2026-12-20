@@ -39,7 +39,7 @@ class _JaapPageState extends State<JaapPage> with SingleTickerProviderStateMixin
       final m = cubit.state.mantras.where((m) => m.deityId == widget.deityId).firstOrNull;
       if (m != null) cubit.selectMantra(m);
     }
-    if (settings.keepScreenOnDuringJaap) WakelockPlus.enable();
+    if (settings.keepScreenOnDuringJaap) WakelockPlus.enable().catchError((Object _) {});
   }
 
   @override
@@ -54,7 +54,7 @@ class _JaapPageState extends State<JaapPage> with SingleTickerProviderStateMixin
 
   @override
   void dispose() {
-    WakelockPlus.disable();
+    WakelockPlus.disable().catchError((Object _) {});
     _pulse.dispose();
     super.dispose();
   }

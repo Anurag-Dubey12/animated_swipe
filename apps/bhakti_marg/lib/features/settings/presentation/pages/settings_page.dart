@@ -14,6 +14,7 @@ import '../../../../core/widgets/language_picker.dart';
 import '../../../../l10n/app_localizations.dart';
 import '../../../auth/presentation/cubit/auth_cubit.dart';
 import '../../../panchang/domain/entities/panchang.dart';
+import '../../../premium/presentation/cubit/premium_cubit.dart';
 import '../../domain/entities/app_settings.dart';
 import '../cubit/settings_cubit.dart';
 
@@ -58,7 +59,13 @@ class SettingsPage extends StatelessWidget {
                           message: p.name,
                           child: InkWell(
                             customBorder: const CircleBorder(),
-                            onTap: () => cubit.setIshtaDeity(p.id),
+                            onTap: () {
+                              if (DivinePalette.premiumIds.contains(p.id) && !context.read<PremiumCubit>().state.isPremium) {
+                                context.push(Routes.premium);
+                                return;
+                              }
+                              cubit.setIshtaDeity(p.id);
+                            },
                             child: AnimatedContainer(
                               duration: const Duration(milliseconds: 250),
                               width: 42,
@@ -68,6 +75,9 @@ class SettingsPage extends StatelessWidget {
                                 gradient: LinearGradient(colors: [p.primary, p.secondary]),
                                 border: Border.all(color: (s.ishtaDeityId ?? 'default') == p.id ? context.colors.onSurface : Colors.transparent, width: 3),
                               ),
+                              child: DivinePalette.premiumIds.contains(p.id) && !context.select((PremiumCubit c) => c.state.isPremium)
+                                  ? const Icon(Icons.lock_rounded, size: 18, color: Colors.white)
+                                  : null,
                             ),
                           ),
                         ),

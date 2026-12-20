@@ -82,7 +82,7 @@ class _PremiumPageState extends State<PremiumPage> {
               TextButton(onPressed: s.busy ? null : context.read<PremiumCubit>().restore, child: Text(l.restorePurchases)),
               const SizedBox(height: 8),
               Text(
-                'Payment is handled by Google Play / App Store. The yearly plan renews automatically until cancelled from your store account.',
+                l.paymentNote,
                 textAlign: TextAlign.center,
                 style: context.text.labelSmall?.copyWith(color: context.colors.onSurfaceVariant),
               ),

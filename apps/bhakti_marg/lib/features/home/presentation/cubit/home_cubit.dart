@@ -75,7 +75,7 @@ class HomeCubit extends Cubit<HomeState> {
   final GetPujaStats _getPujaStats;
   final HomeWidgetService _homeWidget;
 
-  Future<void> load({required String? ishtaId, required PanchangLocation location}) async {
+  Future<void> load({required String? ishtaId, required PanchangLocation location, String languageCode = 'en'}) async {
     if (state.status == LoadStatus.initial) emit(const HomeState(status: LoadStatus.loading));
     final now = clock.now();
     final (verse, deities, deityOfDay, panchang, festivals, jaap, puja) = await (
@@ -88,14 +88,19 @@ class HomeCubit extends Cubit<HomeState> {
       _getPujaStats(const NoParams()),
     ).wait;
     final all = deities.getOrElse((_) => const <Deity>[]);
+    final ishta = all.where((d) => d.id == ishtaId).firstOrNull;
     final next = HomeState(
       status: LoadStatus.success,
       verse: verse.toNullable(),
       deityOfDay: deityOfDay.toNullable(),
-      ishta: all.where((d) => d.id == ishtaId).firstOrNull,
+      ishta: ishta,
       featured: all,
       panchang: panchang.toNullable(),
-      nextFestivals: festivals.getOrElse((_) => const <Festival>[]).take(5).toList(),
+      nextFestivals: festivals
+          .getOrElse((_) => const <Festival>[])
+          .where((f) => f.isRelevantFor(languageCode, extraRegions: ishta?.regions ?? const []))
+          .take(5)
+          .toList(),
       jaapStats: jaap.getOrElse((_) => const JaapStats()),
       pujaStats: puja.getOrElse((_) => const PujaStats()),
     );

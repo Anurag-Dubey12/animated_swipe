@@ -13,6 +13,8 @@ import '../../../../core/widgets/deity_avatar.dart';
 import '../../../../core/widgets/flower_shower.dart';
 import '../../../../core/widgets/pressable.dart';
 import '../../domain/entities/puja_offering.dart';
+import '../../../../l10n/app_localizations.dart';
+import '../l10n/puja_offering_l10n.dart';
 import '../cubit/puja_cubit.dart';
 import '../widgets/mandir_effects.dart';
 
@@ -172,7 +174,7 @@ class _OfferingBar extends StatelessWidget {
           ),
           const SizedBox(height: 10),
           SizedBox(
-            height: 92,
+            height: 36 + MediaQuery.textScalerOf(context).scale(56),
             child: ListView.separated(
               padding: const EdgeInsets.symmetric(horizontal: 16),
               scrollDirection: Axis.horizontal,
@@ -197,8 +199,12 @@ class _OfferingBar extends StatelessWidget {
                       children: [
                         Text(o.emoji, style: const TextStyle(fontSize: 26)),
                         const SizedBox(height: 4),
-                        Text(o.label, style: const TextStyle(color: Colors.white, fontSize: 12, fontWeight: FontWeight.w600)),
-                        Text(o.labelHi, style: AppTypography.devanagari(size: 10, color: Colors.white60, height: 1.2)),
+                        Text(
+                          o.localized(context.l10n),
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                          style: AppTypography.script(o.localized(context.l10n), size: 12, color: Colors.white, weight: FontWeight.w600, height: 1.3),
+                        ),
                       ],
                     ),
                   ),

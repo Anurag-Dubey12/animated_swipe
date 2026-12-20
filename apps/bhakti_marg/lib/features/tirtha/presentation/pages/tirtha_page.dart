@@ -51,7 +51,8 @@ class _TirthaPageState extends State<TirthaPage> {
                     ),
                     SliverToBoxAdapter(
                       child: SizedBox(
-                        height: 104,
+                        // Grows with the user's text size so tiles never clip.
+                        height: 40 + MediaQuery.textScalerOf(context).scale(66),
                         child: ListView(
                           scrollDirection: Axis.horizontal,
                           padding: const EdgeInsets.symmetric(horizontal: 16),

@@ -144,13 +144,16 @@ class _PanchangPageState extends State<PanchangPage> {
     );
   }
 
-  Widget _grid(BuildContext context, List<(String, String, String)> items) => GridView.count(
-        crossAxisCount: 2,
+  Widget _grid(BuildContext context, List<(String, String, String)> items) => GridView(
         shrinkWrap: true,
         physics: const NeverScrollableScrollPhysics(),
-        mainAxisSpacing: 10,
-        crossAxisSpacing: 10,
-        childAspectRatio: 2.1,
+        // Tile height follows the text size: label + up to two lines of value.
+        gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+          crossAxisCount: 2,
+          mainAxisSpacing: 10,
+          crossAxisSpacing: 10,
+          mainAxisExtent: 30 + MediaQuery.textScalerOf(context).scale(58),
+        ),
         children: [
           for (final (label, value, e) in items)
             DivineCard(

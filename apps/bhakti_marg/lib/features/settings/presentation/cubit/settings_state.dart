@@ -10,6 +10,10 @@ class SettingsState extends Equatable {
   /// Null follows the device language.
   Locale? get locale => settings.languageCode.isEmpty ? null : Locale(settings.languageCode);
 
+  /// The language actually in use (chosen, else the phone's).
+  String get languageCode =>
+      settings.languageCode.isNotEmpty ? settings.languageCode : PlatformDispatcher.instance.locale.languageCode;
+
   ThemeMode get themeMode => switch (settings.themeMode) {
         AppThemeMode.light => ThemeMode.light,
         AppThemeMode.dark => ThemeMode.dark,

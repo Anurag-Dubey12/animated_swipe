@@ -41,14 +41,15 @@ class _HomePageState extends State<HomePage> {
   }
 
   Future<void> _load() {
-    final s = context.read<SettingsCubit>().state.settings;
-    return context.read<HomeCubit>().load(ishtaId: s.ishtaDeityId, location: PanchangLocation.byName(s.locationName));
+    final st = context.read<SettingsCubit>().state;
+    final s = st.settings;
+    return context.read<HomeCubit>().load(ishtaId: s.ishtaDeityId, location: PanchangLocation.byName(s.locationName), languageCode: st.languageCode);
   }
 
   @override
   Widget build(BuildContext context) {
     return BlocListener<SettingsCubit, SettingsState>(
-      listenWhen: (a, b) => a.settings.ishtaDeityId != b.settings.ishtaDeityId || a.settings.locationName != b.settings.locationName,
+      listenWhen: (a, b) => a.settings.ishtaDeityId != b.settings.ishtaDeityId || a.settings.locationName != b.settings.locationName || a.languageCode != b.languageCode,
       listener: (_, _) => _load(),
       child: Scaffold(
         body: DivineBackground(
@@ -291,11 +292,11 @@ class _PanchangStrip extends StatelessWidget {
             ),
             const Divider(height: 24),
             Row(
-              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                _mini(context, '🌅', context.l10n.sunrise, t.format(p.sunrise)),
-                _mini(context, '🌇', context.l10n.sunset, t.format(p.sunset)),
-                _mini(context, inRahu ? '⚠️' : '⏳', context.l10n.rahuKaal, '${t.format(p.rahuKaal.start)}–${t.format(p.rahuKaal.end)}'),
+                Expanded(child: _mini(context, '🌅', context.l10n.sunrise, t.format(p.sunrise))),
+                Expanded(child: _mini(context, '🌇', context.l10n.sunset, t.format(p.sunset))),
+                Expanded(flex: 2, child: _mini(context, inRahu ? '⚠️' : '⏳', context.l10n.rahuKaal, '${t.format(p.rahuKaal.start)}–${t.format(p.rahuKaal.end)}')),
               ],
             ),
           ],
@@ -306,9 +307,9 @@ class _PanchangStrip extends StatelessWidget {
 
   Widget _mini(BuildContext context, String e, String label, String value) => Column(
         children: [
-          Text('$e $label', style: context.text.labelSmall?.copyWith(color: context.colors.onSurfaceVariant)),
+          Text('$e $label', textAlign: TextAlign.center, maxLines: 2, overflow: TextOverflow.ellipsis, style: context.text.labelSmall?.copyWith(color: context.colors.onSurfaceVariant)),
           const SizedBox(height: 2),
-          Text(value, style: context.text.labelLarge?.copyWith(fontWeight: FontWeight.w600)),
+          FittedBox(fit: BoxFit.scaleDown, child: Text(value, maxLines: 1, style: context.text.labelLarge?.copyWith(fontWeight: FontWeight.w600))),
         ],
       );
 }
@@ -324,11 +325,11 @@ class _SadhanaCard extends StatelessWidget {
       padding: const EdgeInsets.fromLTRB(20, 16, 20, 0),
       child: Row(
         children: [
-          Expanded(child: _stat(context, '🔥', '${j.currentStreak}', 'day streak')),
+          Expanded(child: _stat(context, '🔥', '${j.currentStreak}', context.l10n.dayStreak)),
           const SizedBox(width: 10),
-          Expanded(child: _stat(context, '📿', compactCount(j.todayCount), 'jaap today')),
+          Expanded(child: _stat(context, '📿', compactCount(j.todayCount), context.l10n.jaapToday)),
           const SizedBox(width: 10),
-          Expanded(child: _stat(context, '🪔', '${state.pujaStats.total}', 'pujas')),
+          Expanded(child: _stat(context, '🪔', '${state.pujaStats.total}', context.l10n.pujas)),
         ],
       ),
     ).animate().fadeIn(delay: 250.ms);
@@ -345,7 +346,7 @@ class _SadhanaCard extends StatelessWidget {
               duration: const Duration(milliseconds: 700),
               builder: (_, t, _) => Opacity(opacity: t, child: Text(v, style: context.text.titleLarge?.copyWith(fontWeight: FontWeight.w800, color: context.colors.primary))),
             ),
-            Text(l, style: context.text.labelSmall?.copyWith(color: context.colors.onSurfaceVariant)),
+            Text(l, textAlign: TextAlign.center, maxLines: 2, overflow: TextOverflow.ellipsis, style: context.text.labelSmall?.copyWith(color: context.colors.onSurfaceVariant)),
           ],
         ),
       );
@@ -375,7 +376,7 @@ class _VerseCard extends StatelessWidget {
                 Text('— $source', style: context.text.labelMedium?.copyWith(color: context.colors.onSurfaceVariant)),
                 const Spacer(),
                 IconButton(
-                  tooltip: 'Share',
+                  tooltip: context.l10n.share,
                   icon: const Icon(Icons.ios_share_rounded, size: 20),
                   onPressed: () => SharePlus.instance.share(ShareParams(text: '$sanskrit\n\n“$translation”\n— $source\n\nShared from ${AppConstants.appName} 🙏')),
                 ),

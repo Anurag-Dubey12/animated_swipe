@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/foundation.dart';
+import 'package:flutter/services.dart';
 import 'package:just_audio_background/just_audio_background.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -20,6 +21,13 @@ import 'di/injection.dart';
 
 Future<void> bootstrap() async {
   WidgetsFlutterBinding.ensureInitialized();
+  LicenseRegistry.addLicense(() async* {
+    final ofl = await rootBundle.loadString('assets/fonts/OFL.txt');
+    yield LicenseEntryWithLineBreaks(
+      const ['Poppins', 'Yatra One', 'Tiro Devanagari Hindi', 'Noto Sans (Indic scripts)'],
+      ofl,
+    );
+  });
 
   final firebaseReady = await _initFirebase();
   final backgroundAudio = await _initBackgroundAudio();

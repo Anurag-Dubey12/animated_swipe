@@ -19,7 +19,7 @@ class PrayerRepositoryImpl implements PrayerRepository {
   List<Prayer>? _memo;
 
   Future<List<Prayer>> _all() async =>
-      _memo ??= await offlineFirst.load<PrayerModel>(remote: remote.fetchPrayers, cached: local.getCached, saveCache: local.cache, seed: local.getSeed);
+      _memo ??= List<Prayer>.of(await offlineFirst.load<PrayerModel>(remote: remote.fetchPrayers, cached: local.getCached, saveCache: local.cache, seed: local.getSeed));
 
   @override
   ResultFuture<List<Prayer>> getPrayers({PrayerType? type, String? deityId}) => guard(() async {

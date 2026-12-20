@@ -11,6 +11,8 @@ import '../../../../core/utils/date_x.dart';
 import '../../../../core/utils/load_status.dart';
 import '../../../../core/widgets/common.dart';
 import '../../../../core/widgets/divine_background.dart';
+import '../../../../l10n/app_localizations.dart';
+import '../../../deity/domain/entities/deity.dart';
 import '../../../panchang/domain/entities/panchang.dart';
 import '../../../settings/presentation/cubit/settings_cubit.dart';
 import '../../domain/entities/festival.dart';
@@ -28,8 +30,9 @@ class _FestivalsPageState extends State<FestivalsPage> {
   @override
   void initState() {
     super.initState();
-    final loc = PanchangLocation.byName(context.read<SettingsCubit>().state.settings.locationName);
-    context.read<FestivalsCubit>().load(loc).then((_) {
+    final st = context.read<SettingsCubit>().state;
+    final loc = PanchangLocation.byName(st.settings.locationName);
+    context.read<FestivalsCubit>().load(loc, languageCode: st.languageCode).then((_) {
       if (mounted && context.read<SettingsCubit>().state.settings.vratReminders) {
         context.read<FestivalsCubit>().scheduleVratReminders();
       }
@@ -42,12 +45,12 @@ class _FestivalsPageState extends State<FestivalsPage> {
       length: 2,
       child: Scaffold(
         appBar: AppBar(
-          title: const Text('Festivals & Vrat'),
-          bottom: const TabBar(tabs: [Tab(text: 'Festivals'), Tab(text: 'Vrat calendar')]),
+          title: Text(context.l10n.festivals),
+          bottom: TabBar(tabs: [Tab(text: context.l10n.festivals), Tab(text: context.l10n.vratCalendar)]),
           actions: [
             BlocBuilder<SettingsCubit, SettingsState>(
               builder: (context, s) => IconButton(
-                tooltip: 'Vrat reminders',
+                tooltip: context.l10n.vratReminders,
                 icon: Icon(s.settings.vratReminders ? Icons.notifications_active_rounded : Icons.notifications_none_rounded),
                 onPressed: () async {
                   final on = !s.settings.vratReminders;
@@ -56,7 +59,7 @@ class _FestivalsPageState extends State<FestivalsPage> {
                   if (on) await context.read<FestivalsCubit>().scheduleVratReminders();
                   if (!context.mounted) return;
                   ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-                    content: Text(on ? 'You will be reminded the evening before each vrat and festival.' : 'Vrat reminders turned off.'),
+                    content: Text(on ? context.l10n.remindersOn : context.l10n.remindersOff),
                   ));
                 },
               ),
@@ -68,8 +71,8 @@ class _FestivalsPageState extends State<FestivalsPage> {
           child: BlocBuilder<FestivalsCubit, FestivalsState>(
             builder: (context, s) {
               if (s.status == LoadStatus.loading || s.status == LoadStatus.initial) return const LoadingView();
-              if (s.status == LoadStatus.failure) return MessageView(title: 'Could not load festivals', message: s.error);
-              return TabBarView(children: [_FestivalList(items: s.festivals), _VratList(items: s.vratDays)]);
+              if (s.status == LoadStatus.failure) return MessageView(title: context.l10n.couldNotLoad, message: s.error);
+              return TabBarView(children: [_FestivalList(items: s.festivals, onlyRelevant: s.onlyRelevant), _VratList(items: s.vratDays)]);
             },
           ),
         ),
@@ -79,25 +82,34 @@ class _FestivalsPageState extends State<FestivalsPage> {
 }
 
 class _FestivalList extends StatelessWidget {
-  const _FestivalList({required this.items});
+  const _FestivalList({required this.items, required this.onlyRelevant});
   final List<Festival> items;
+  final bool onlyRelevant;
 
   @override
   Widget build(BuildContext context) {
-    if (items.isEmpty) return const MessageView(title: 'No upcoming festivals', message: 'New dates will appear here once they are published.');
+    final l = context.l10n;
+    final filters = Padding(
+      padding: const EdgeInsets.only(bottom: 4),
+      child: Wrap(spacing: 8, children: [
+        ChoiceChip(label: Text(l.forYou), selected: onlyRelevant, onSelected: (_) => context.read<FestivalsCubit>().showAll(false)),
+        ChoiceChip(label: Text(l.allIndia), selected: !onlyRelevant, onSelected: (_) => context.read<FestivalsCubit>().showAll(true)),
+      ]),
+    );
+    if (items.isEmpty) return ListView(padding: const EdgeInsets.all(20), children: [filters, MessageView(title: l.noUpcomingFestivals)]);
     return ListView.separated(
       padding: const EdgeInsets.all(20),
-      itemCount: items.length + 1,
+      itemCount: items.length + 2,
       separatorBuilder: (_, _) => const SizedBox(height: 12),
       itemBuilder: (context, i) {
-        if (i == items.length) {
+        if (i == 0) return filters;
+        if (i == items.length + 1) {
           return Column(children: [
             const AdBanner(),
-            Text('Dates follow North Indian panchang and can differ by a day by region. Tentative dates are marked.',
-                textAlign: TextAlign.center, style: context.text.bodySmall?.copyWith(color: context.colors.onSurfaceVariant)),
+            Text(l.festivalNote, textAlign: TextAlign.center, style: context.text.bodySmall?.copyWith(color: context.colors.onSurfaceVariant)),
           ]);
         }
-        final f = items[i];
+        final f = items[i - 1];
         return FestivalCard(festival: f, onTap: () => _showDetails(context, f)).animate(delay: (40 * i.clamp(0, 10)).ms).fadeIn().slideY(begin: 0.1);
       },
     );
@@ -115,14 +127,23 @@ class _FestivalList extends StatelessWidget {
           padding: const EdgeInsets.fromLTRB(24, 0, 24, 32),
           children: [
             Text(f.name, style: AppTypography.display(size: 28, color: context.colors.primary)),
-            Text(f.nameHi, style: AppTypography.devanagari(size: 18)),
+            if (f.localName(context.l10n.languageCode) != f.name)
+              Text(f.localName(context.l10n.languageCode), style: AppTypography.script(f.localName(context.l10n.languageCode), size: 18)),
             const SizedBox(height: 4),
-            Text(f.date.pretty + (f.isTentative ? '  (tentative)' : ''), style: context.text.labelLarge),
+            Text(f.date.pretty + (f.isTentative ? '  (${context.l10n.tentative})' : ''), style: context.text.labelLarge),
+            if (!f.isPanIndian)
+              Padding(
+                padding: const EdgeInsets.only(top: 6),
+                child: Text(
+                  '📍 ${[for (final r in DeityRegion.all) if (f.regions.contains(r.id)) r.label(context.l10n.languageCode)].join(', ')}',
+                  style: context.text.bodySmall?.copyWith(color: context.colors.onSurfaceVariant),
+                ),
+              ),
             const SizedBox(height: 16),
             Text(f.description, style: context.text.bodyLarge?.copyWith(height: 1.5)),
             if (f.rituals.isNotEmpty) ...[
               const SizedBox(height: 20),
-              Text('How to observe', style: context.text.titleMedium?.copyWith(fontWeight: FontWeight.w700)),
+              Text(context.l10n.howToObserve, style: context.text.titleMedium?.copyWith(fontWeight: FontWeight.w700)),
               const SizedBox(height: 8),
               for (final r in f.rituals)
                 Padding(
@@ -141,7 +162,7 @@ class _FestivalList extends StatelessWidget {
                   context.push(Routes.puja(f.deityIds.first));
                 },
                 icon: const Text('🪔'),
-                label: const Text('Perform puja for this festival'),
+                label: Text(context.l10n.pujaForFestival),
               ),
             ],
           ],

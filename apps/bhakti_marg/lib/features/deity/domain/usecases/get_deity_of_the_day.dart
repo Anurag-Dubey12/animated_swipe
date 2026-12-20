@@ -27,7 +27,7 @@ class GetDeityOfTheDay implements UseCase<Deity, ({DateTime date, String? ishtaI
       final ishta = deities.where((d) => d.id == params.ishtaId).firstOrNull;
       if (ishta != null && ishta.isDayOf(params.date)) return ishta;
       final id = _weekdayDefaults[params.date.weekday];
-      return deities.firstWhere((d) => d.id == id, orElse: () => deities.first);
+      return deities.where((d) => d.id == id).firstOrNull ?? deities.first;
     });
   }
 }

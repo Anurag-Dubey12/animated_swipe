@@ -19,12 +19,12 @@ class DeityRepositoryImpl implements DeityRepository {
 
   @override
   ResultFuture<List<Deity>> getDeities() => guard(() async {
-        return _memo ??= await offlineFirst.load<DeityModel>(
+        return _memo ??= List<Deity>.of(await offlineFirst.load<DeityModel>(
           remote: remote.fetchDeities,
           cached: local.getCached,
           saveCache: local.cache,
           seed: local.getSeed,
-        );
+        ));
       });
 
   @override

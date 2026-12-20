@@ -1,6 +1,5 @@
 import 'package:flutter/foundation.dart';
 
-import '../error/exceptions.dart';
 import '../network/backend_status.dart';
 import '../network/network_info.dart';
 
@@ -24,18 +23,23 @@ class OfflineFirst {
         final items = await remote();
         if (items.isNotEmpty) {
           await saveCache(items);
-          return items;
+          return List<T>.of(items);
         }
-      } on ServerException catch (e) {
-        debugPrint('Remote fetch failed, falling back: ${e.message}');
+      } catch (e) {
+        // Any remote problem (network, permissions, a malformed document)
+        // must never block devotion: fall back to cache, then bundled seed.
+        debugPrint('Remote fetch failed, falling back: $e');
       }
     }
     try {
       final items = await cached();
-      if (items.isNotEmpty) return items;
-    } on CacheException catch (e) {
-      debugPrint('Cache read failed: ${e.message}');
+      if (items.isNotEmpty) return List<T>.of(items);
+    } catch (e) {
+      debugPrint('Cache read failed: $e');
     }
-    return seed();
+    // List<T>.of gives the list the requested element type even when a data
+    // source returned a list of models, so callers can safely add or use
+    // firstWhere(orElse:) with entity values.
+    return List<T>.of(await seed());
   }
 }

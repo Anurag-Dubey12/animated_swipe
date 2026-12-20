@@ -13,7 +13,57 @@
    "Read or recite the Bhagavad Gita",
    "Ekadashi vrat",
    "Offer tulsi to Krishna"
-  ]
+  ],
+  "tradition": "hindu",
+  "regions": [],
+  "names": {}
+ },
+ {
+  "id": "lohri-2027",
+  "name": "Lohri",
+  "nameHi": "लोहड़ी",
+  "date": "2027-01-14",
+  "deityIds": [],
+  "isTentative": true,
+  "description": "Punjab's winter bonfire festival on the eve of Maghi, thanking Agni and the Sun for the rabi harvest.",
+  "rituals": [
+   "Light the Lohri bonfire at dusk",
+   "Offer til, gur, rewri and popcorn to the fire",
+   "Sing 'Sunder mundriye' with family"
+  ],
+  "tradition": "hindu",
+  "regions": [
+   "punjab",
+   "haryana"
+  ],
+  "names": {
+   "pa": "ਲੋਹੜੀ",
+   "hi": "लोहड़ी"
+  }
+ },
+ {
+  "id": "uttarayan-2027",
+  "name": "Uttarayan",
+  "nameHi": "उत्तरायण",
+  "date": "2027-01-14",
+  "deityIds": [
+   "surya"
+  ],
+  "isTentative": true,
+  "description": "Gujarat's kite festival marking the Sun's northward journey; a day of daan and til-gur sweets.",
+  "rituals": [
+   "Surya arghya at sunrise",
+   "Daan of til, grain and clothes",
+   "Fly kites with family"
+  ],
+  "tradition": "hindu",
+  "regions": [
+   "gujarat",
+   "rajasthan"
+  ],
+  "names": {
+   "gu": "ઉત્તરાયણ"
+  }
  },
  {
   "id": "makar-sankranti-2027",
@@ -30,7 +80,106 @@
    "Offer arghya to Surya",
    "Til-gud sweets and kite flying",
    "Charity (daan)"
-  ]
+  ],
+  "tradition": "hindu",
+  "regions": [],
+  "names": {}
+ },
+ {
+  "id": "pongal-2027",
+  "name": "Thai Pongal",
+  "nameHi": "पोंगल",
+  "date": "2027-01-15",
+  "deityIds": [
+   "surya"
+  ],
+  "isTentative": true,
+  "description": "Tamil harvest thanksgiving on the first day of Thai: new rice is boiled in milk until it overflows, an omen of abundance.",
+  "rituals": [
+   "Boil sakkarai pongal in a new pot facing the Sun",
+   "Draw kolam at the doorstep",
+   "Offer sugarcane and turmeric to Surya"
+  ],
+  "tradition": "hindu",
+  "regions": [
+   "tamil_nadu"
+  ],
+  "names": {
+   "ta": "தைப் பொங்கல்",
+   "te": "పొంగల్",
+   "kn": "ಪೊಂಗಲ್",
+   "ml": "പൊങ്കൽ"
+  }
+ },
+ {
+  "id": "magh-bihu-2027",
+  "name": "Magh Bihu",
+  "nameHi": "माघ बिहू",
+  "date": "2027-01-15",
+  "deityIds": [],
+  "isTentative": true,
+  "description": "Assam's harvest feast (Bhogali Bihu): the Meji bonfire is lit at dawn after a night of community feasting.",
+  "rituals": [
+   "Light the Meji at dawn",
+   "Offer pitha and laru to Agni",
+   "Share the community feast"
+  ],
+  "tradition": "hindu",
+  "regions": [
+   "assam"
+  ],
+  "names": {
+   "bn": "মাঘ বিহু"
+  }
+ },
+ {
+  "id": "guru-gobind-singh-jayanti-2027",
+  "name": "Prakash Purab of Guru Gobind Singh Ji",
+  "nameHi": "गुरु गोबिंद सिंह जयंती",
+  "date": "2027-01-15",
+  "deityIds": [
+   "guru_gobind_singh",
+   "waheguru"
+  ],
+  "isTentative": true,
+  "description": "Birth anniversary of the tenth Guru, founder of the Khalsa (Poh Sudi 7). Gurdwaras hold Akhand Path, kirtan and langar.",
+  "rituals": [
+   "Join the Nagar Kirtan",
+   "Listen to or read Jaap Sahib",
+   "Serve in langar"
+  ],
+  "tradition": "sikh",
+  "regions": [
+   "punjab"
+  ],
+  "names": {
+   "pa": "ਪ੍ਰਕਾਸ਼ ਪੁਰਬ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ"
+  }
+ },
+ {
+  "id": "thaipusam-2027",
+  "name": "Thaipusam",
+  "nameHi": "थैपूसम",
+  "date": "2027-01-23",
+  "deityIds": [
+   "kartikeya"
+  ],
+  "isTentative": true,
+  "description": "Murugan's festival on Pushya nakshatra in Thai, when he received the Vel from Parvati. Devotees carry kavadi to his shrines.",
+  "rituals": [
+   "Carry kavadi or a milk pot",
+   "Chant 'Vel Vel Muruga'",
+   "Visit a Murugan temple"
+  ],
+  "tradition": "hindu",
+  "regions": [
+   "tamil_nadu",
+   "kerala"
+  ],
+  "names": {
+   "ta": "தைப்பூசம்",
+   "ml": "തൈപ്പൂയം"
+  }
  },
  {
   "id": "vasant-panchami-2027",
@@ -46,7 +195,10 @@
    "Wear yellow",
    "Saraswati puja with books and instruments",
    "Offer yellow sweets"
-  ]
+  ],
+  "tradition": "hindu",
+  "regions": [],
+  "names": {}
  },
  {
   "id": "maha-shivaratri-2027",
@@ -64,7 +216,10 @@
    "Abhishek with water, milk and bel patra",
    "Chant Om Namah Shivaya",
    "Four prahar puja"
-  ]
+  ],
+  "tradition": "hindu",
+  "regions": [],
+  "names": {}
  },
  {
   "id": "holika-dahan-2027",
@@ -80,7 +235,10 @@
    "Holika bonfire puja",
    "Parikrama of the fire",
    "Offer new grains"
-  ]
+  ],
+  "tradition": "hindu",
+  "regions": [],
+  "names": {}
  },
  {
   "id": "holi-2027",
@@ -96,7 +254,34 @@
    "Play with colours",
    "Share gujiya and thandai",
    "Visit family and friends"
-  ]
+  ],
+  "tradition": "hindu",
+  "regions": [],
+  "names": {}
+ },
+ {
+  "id": "hola-mohalla-2027",
+  "name": "Hola Mohalla",
+  "nameHi": "होला मोहल्ला",
+  "date": "2027-03-23",
+  "deityIds": [
+   "guru_gobind_singh",
+   "waheguru"
+  ],
+  "isTentative": true,
+  "description": "The Sikh festival begun by Guru Gobind Singh at Anandpur Sahib the day after Holi, with martial displays, kirtan and langar.",
+  "rituals": [
+   "Visit Takht Sri Kesgarh Sahib or a gurdwara",
+   "Listen to Gurbani kirtan",
+   "Serve langar"
+  ],
+  "tradition": "sikh",
+  "regions": [
+   "punjab"
+  ],
+  "names": {
+   "pa": "ਹੋਲਾ ਮਹੱਲਾ"
+  }
  },
  {
   "id": "chaitra-navratri-2027",
@@ -112,7 +297,175 @@
    "Ghatasthapana / kalash sthapana",
    "Nine forms of Durga, one each day",
    "Fasting and Durga Saptashati path"
-  ]
+  ],
+  "tradition": "hindu",
+  "regions": [],
+  "names": {}
+ },
+ {
+  "id": "gudi-padwa-2027",
+  "name": "Gudi Padwa / Ugadi",
+  "nameHi": "गुढी पाडवा / उगादि",
+  "date": "2027-04-07",
+  "deityIds": [
+   "brahma",
+   "vishnu"
+  ],
+  "isTentative": true,
+  "description": "Hindu new year on Chaitra Shukla Pratipada. Maharashtra raises the Gudi; Karnataka, Andhra and Telangana share bevu-bella (neem and jaggery).",
+  "rituals": [
+   "Raise the Gudi at the doorstep (Maharashtra)",
+   "Eat neem-jaggery pachadi for life's sweet and bitter",
+   "Hear the Panchanga Shravanam"
+  ],
+  "tradition": "hindu",
+  "regions": [
+   "maharashtra",
+   "karnataka",
+   "andhra"
+  ],
+  "names": {
+   "mr": "गुढीपाडवा",
+   "kn": "ಯುಗಾದಿ",
+   "te": "ఉగాది"
+  }
+ },
+ {
+  "id": "cheti-chand-2027",
+  "name": "Cheti Chand",
+  "nameHi": "चेटी चंड",
+  "date": "2027-04-08",
+  "deityIds": [
+   "jhulelal"
+  ],
+  "isTentative": true,
+  "description": "Sindhi new year and the appearance day of Jhulelal, guardian of the Sindhu, on Chaitra Shukla Dwitiya.",
+  "rituals": [
+   "Offer the Bahrano to water",
+   "Sing Jhulelal's 'Ayo lal, jhulelal'",
+   "Share tahiri and sai bhaji"
+  ],
+  "tradition": "hindu",
+  "regions": [
+   "sindhi",
+   "gujarat",
+   "rajasthan"
+  ],
+  "names": {}
+ },
+ {
+  "id": "gangaur-2027",
+  "name": "Gangaur",
+  "nameHi": "गणगौर",
+  "date": "2027-04-09",
+  "deityIds": [
+   "parvati",
+   "shiva"
+  ],
+  "isTentative": true,
+  "description": "Rajasthan's festival of Gauri, worshipped for eighteen days after Holi by women for marital happiness, ending on Chaitra Shukla Tritiya.",
+  "rituals": [
+   "Worship clay idols of Gauri and Isar",
+   "Carry Gauri in procession to a lake",
+   "Sing Gangaur geet"
+  ],
+  "tradition": "hindu",
+  "regions": [
+   "rajasthan",
+   "gujarat"
+  ],
+  "names": {}
+ },
+ {
+  "id": "baisakhi-2027",
+  "name": "Baisakhi",
+  "nameHi": "बैसाखी",
+  "date": "2027-04-14",
+  "deityIds": [
+   "waheguru",
+   "guru_gobind_singh"
+  ],
+  "isTentative": true,
+  "description": "Harvest festival and the founding day of the Khalsa (1699) at Anandpur Sahib, on Mesha Sankranti.",
+  "rituals": [
+   "Visit the gurdwara for Amrit vela kirtan",
+   "Join the Nagar Kirtan",
+   "Share langar"
+  ],
+  "tradition": "sikh",
+  "regions": [
+   "punjab",
+   "haryana"
+  ],
+  "names": {
+   "pa": "ਵਿਸਾਖੀ"
+  }
+ },
+ {
+  "id": "vishu-2027",
+  "name": "Vishu",
+  "nameHi": "विशु",
+  "date": "2027-04-14",
+  "deityIds": [
+   "krishna",
+   "guruvayurappan"
+  ],
+  "isTentative": true,
+  "description": "Kerala's new year on Mesha Sankranti. The family wakes to the Vishukkani, an auspicious sight of Krishna, gold, grain and konna flowers.",
+  "rituals": [
+   "Arrange the Vishukkani the night before",
+   "Give Vishu kaineettam to children",
+   "Visit Guruvayur or a Krishna temple"
+  ],
+  "tradition": "hindu",
+  "regions": [
+   "kerala"
+  ],
+  "names": {
+   "ml": "വിഷു"
+  }
+ },
+ {
+  "id": "puthandu-2027",
+  "name": "Puthandu",
+  "nameHi": "पुथांडु",
+  "date": "2027-04-14",
+  "deityIds": [],
+  "isTentative": true,
+  "description": "Tamil new year, the first day of Chithirai: homes are decorated with kolam and mango leaves and the year's panchangam is read.",
+  "rituals": [
+   "Draw a kolam and hang mango leaves",
+   "Cook maanga pachadi",
+   "Visit the temple and read the panchangam"
+  ],
+  "tradition": "hindu",
+  "regions": [
+   "tamil_nadu"
+  ],
+  "names": {
+   "ta": "புத்தாண்டு"
+  }
+ },
+ {
+  "id": "bohag-bihu-2027",
+  "name": "Bohag Bihu",
+  "nameHi": "बोहाग बिहू",
+  "date": "2027-04-14",
+  "deityIds": [],
+  "isTentative": true,
+  "description": "Assamese new year (Rongali Bihu), welcoming spring with bihu dance, husori songs and blessings from elders.",
+  "rituals": [
+   "Bathe the cattle on Goru Bihu",
+   "Gift a gamosa to elders",
+   "Join husori singing"
+  ],
+  "tradition": "hindu",
+  "regions": [
+   "assam"
+  ],
+  "names": {
+   "bn": "বহাগ বিহু"
+  }
  },
  {
   "id": "ram-navami-2027",
@@ -128,7 +481,53 @@
    "Midday Rama janma puja",
    "Ramcharitmanas path",
    "Panakam and kosambari prasad"
-  ]
+  ],
+  "tradition": "hindu",
+  "regions": [],
+  "names": {}
+ },
+ {
+  "id": "pohela-boishakh-2027",
+  "name": "Pohela Boishakh",
+  "nameHi": "पोहेला बोइशाख",
+  "date": "2027-04-15",
+  "deityIds": [
+   "lakshmi",
+   "ganesha"
+  ],
+  "isTentative": true,
+  "description": "Bengali new year. Traders open a new haal khata after puja to Lakshmi and Ganesha.",
+  "rituals": [
+   "Puja to Lakshmi and Ganesha",
+   "Open the new haal khata",
+   "Visit Kalighat or Dakshineswar"
+  ],
+  "tradition": "hindu",
+  "regions": [
+   "bengal"
+  ],
+  "names": {
+   "bn": "পয়লা বৈশাখ"
+  }
+ },
+ {
+  "id": "mahavir-jayanti-2027",
+  "name": "Mahavir Jayanti",
+  "nameHi": "महावीर जयंती",
+  "date": "2027-04-19",
+  "deityIds": [
+   "mahavir"
+  ],
+  "isTentative": true,
+  "description": "Birth of Bhagwan Mahavir, the 24th Tirthankara, on Chaitra Shukla Trayodashi. Jain temples hold abhishek and processions.",
+  "rituals": [
+   "Abhishek of the Mahavir pratima",
+   "Chant the Navkar Mantra",
+   "Give abhaydaan and food to the needy"
+  ],
+  "tradition": "jain",
+  "regions": [],
+  "names": {}
  },
  {
   "id": "hanuman-jayanti-2027",
@@ -144,7 +543,10 @@
    "Hanuman Chalisa path",
    "Offer sindoor and chameli oil",
    "Sundarkand path"
-  ]
+  ],
+  "tradition": "hindu",
+  "regions": [],
+  "names": {}
  },
  {
   "id": "akshaya-tritiya-2027",
@@ -161,7 +563,10 @@
    "Lakshmi-Narayan puja",
    "Charity",
    "Begin new ventures"
-  ]
+  ],
+  "tradition": "hindu",
+  "regions": [],
+  "names": {}
  },
  {
   "id": "buddha-purnima-2027",
@@ -177,7 +582,10 @@
    "Meditation",
    "Charity",
    "Lamp offering"
-  ]
+  ],
+  "tradition": "buddhist",
+  "regions": [],
+  "names": {}
  },
  {
   "id": "rath-yatra-2027",
@@ -193,7 +601,37 @@
    "Pull the chariot (or watch the yatra)",
    "Offer mahaprasad",
    "Chant Jai Jagannath"
-  ]
+  ],
+  "tradition": "hindu",
+  "regions": [
+   "odisha"
+  ],
+  "names": {}
+ },
+ {
+  "id": "ashadhi-ekadashi-2027",
+  "name": "Ashadhi Ekadashi",
+  "nameHi": "आषाढ़ी एकादशी",
+  "date": "2027-07-14",
+  "deityIds": [
+   "vitthal",
+   "vishnu"
+  ],
+  "isTentative": true,
+  "description": "Devshayani Ekadashi, when the Pandharpur Wari of lakhs of varkaris reaches Vitthal; Vishnu begins his four-month yoga nidra.",
+  "rituals": [
+   "Ekadashi vrat",
+   "Sing abhangs of Tukaram and Dnyaneshwar",
+   "Chant 'Vitthal Vitthal Jai Hari Vitthal'"
+  ],
+  "tradition": "hindu",
+  "regions": [
+   "maharashtra",
+   "karnataka"
+  ],
+  "names": {
+   "mr": "आषाढी एकादशी"
+  }
  },
  {
   "id": "guru-purnima-2027",
@@ -209,7 +647,10 @@
    "Honour your guru",
    "Vyasa puja",
    "Study of scriptures"
-  ]
+  ],
+  "tradition": "hindu",
+  "regions": [],
+  "names": {}
  },
  {
   "id": "raksha-bandhan-2027",
@@ -225,7 +666,10 @@
    "Tie rakhi during the auspicious muhurat",
    "Tilak and aarti",
    "Exchange gifts"
-  ]
+  ],
+  "tradition": "hindu",
+  "regions": [],
+  "names": {}
  },
  {
   "id": "janmashtami-2027",
@@ -242,7 +686,29 @@
    "Jhula and bal-gopal abhishek",
    "Midnight aarti",
    "Makhan-mishri bhog"
-  ]
+  ],
+  "tradition": "hindu",
+  "regions": [],
+  "names": {}
+ },
+ {
+  "id": "paryushan-2027",
+  "name": "Paryushan begins",
+  "nameHi": "पर्युषण पर्व",
+  "date": "2027-08-29",
+  "deityIds": [
+   "mahavir"
+  ],
+  "isTentative": true,
+  "description": "The eight days of Jain self-reflection, fasting and forgiveness (Shvetambar), ending with Samvatsari and 'Micchami Dukkadam'.",
+  "rituals": [
+   "Pratikraman each evening",
+   "Fast or eat simply",
+   "Ask forgiveness: Micchami Dukkadam"
+  ],
+  "tradition": "jain",
+  "regions": [],
+  "names": {}
  },
  {
   "id": "ganesh-chaturthi-2027",
@@ -259,7 +725,52 @@
    "Offer modak and durva",
    "Daily aarti",
    "Visarjan on Anant Chaturdashi"
-  ]
+  ],
+  "tradition": "hindu",
+  "regions": [],
+  "names": {}
+ },
+ {
+  "id": "das-lakshana-2027",
+  "name": "Das Lakshana Parva",
+  "nameHi": "दसलक्षण पर्व",
+  "date": "2027-09-05",
+  "deityIds": [
+   "mahavir"
+  ],
+  "isTentative": true,
+  "description": "The Digambar ten days of the ten virtues, from Bhadrapada Shukla Panchami to Anant Chaturdashi.",
+  "rituals": [
+   "Reflect on one virtue each day",
+   "Swadhyay of the Tattvartha Sutra",
+   "Kshamavani on the final day"
+  ],
+  "tradition": "jain",
+  "regions": [],
+  "names": {}
+ },
+ {
+  "id": "onam-2027",
+  "name": "Thiruvonam (Onam)",
+  "nameHi": "ओणम",
+  "date": "2027-09-12",
+  "deityIds": [
+   "vishnu"
+  ],
+  "isTentative": true,
+  "description": "Kerala's harvest festival welcoming King Mahabali and honouring Vamana, on Thiruvonam nakshatra in Chingam.",
+  "rituals": [
+   "Lay the pookalam",
+   "Share the Onam sadya",
+   "Visit Thrikkakara Vamana temple"
+  ],
+  "tradition": "hindu",
+  "regions": [
+   "kerala"
+  ],
+  "names": {
+   "ml": "തിരുവോണം"
+  }
  },
  {
   "id": "sharad-navratri-2027",
@@ -275,7 +786,37 @@
    "Kalash sthapana",
    "Garba and dandiya",
    "Kanya pujan on Ashtami/Navami"
-  ]
+  ],
+  "tradition": "hindu",
+  "regions": [],
+  "names": {}
+ },
+ {
+  "id": "durga-puja-2027",
+  "name": "Durga Puja (Maha Saptami)",
+  "nameHi": "दुर्गा पूजा",
+  "date": "2027-10-06",
+  "deityIds": [
+   "durga"
+  ],
+  "isTentative": true,
+  "description": "Bengal's great festival of the Mother, from Saptami to Vijaya Dashami, with pandal darshan, pushpanjali and sandhi puja.",
+  "rituals": [
+   "Offer pushpanjali on Ashtami morning",
+   "Attend the Sandhi puja",
+   "Sindoor khela on Dashami"
+  ],
+  "tradition": "hindu",
+  "regions": [
+   "bengal",
+   "assam",
+   "odisha",
+   "bihar"
+  ],
+  "names": {
+   "bn": "দুর্গাপূজা",
+   "or": "ଦୁର୍ଗା ପୂଜା"
+  }
  },
  {
   "id": "dussehra-2027",
@@ -292,7 +833,10 @@
    "Ravan dahan",
    "Shastra puja",
    "Exchange shami leaves"
-  ]
+  ],
+  "tradition": "hindu",
+  "regions": [],
+  "names": {}
  },
  {
   "id": "karwa-chauth-2027",
@@ -309,7 +853,15 @@
    "Sargi before sunrise",
    "Karwa puja in the evening",
    "Moon arghya"
-  ]
+  ],
+  "tradition": "hindu",
+  "regions": [
+   "punjab",
+   "haryana",
+   "rajasthan",
+   "up"
+  ],
+  "names": {}
  },
  {
   "id": "dhanteras-2027",
@@ -325,7 +877,10 @@
    "Buy metal utensils or gold",
    "Yama deepam",
    "Lakshmi-Kuber puja"
-  ]
+  ],
+  "tradition": "hindu",
+  "regions": [],
+  "names": {}
  },
  {
   "id": "diwali-2027",
@@ -344,7 +899,58 @@
    "Light diyas",
    "Rangoli",
    "Share sweets"
-  ]
+  ],
+  "tradition": "hindu",
+  "regions": [],
+  "names": {}
+ },
+ {
+  "id": "bandi-chhor-divas-2027",
+  "name": "Bandi Chhor Divas",
+  "nameHi": "बंदी छोड़ दिवस",
+  "date": "2027-10-29",
+  "deityIds": [
+   "waheguru"
+  ],
+  "isTentative": false,
+  "description": "Sikhs light the Harmandir Sahib to mark Guru Hargobind Sahib's release from Gwalior fort with 52 princes, on Diwali.",
+  "rituals": [
+   "Light deeve at home and gurdwara",
+   "Listen to Gurbani kirtan",
+   "Share langar and sweets"
+  ],
+  "tradition": "sikh",
+  "regions": [
+   "punjab"
+  ],
+  "names": {
+   "pa": "ਬੰਦੀ ਛੋੜ ਦਿਵਸ"
+  }
+ },
+ {
+  "id": "kali-puja-2027",
+  "name": "Kali Puja",
+  "nameHi": "काली पूजा",
+  "date": "2027-10-29",
+  "deityIds": [
+   "kali"
+  ],
+  "isTentative": true,
+  "description": "On Diwali's new-moon night Bengal, Assam and Odisha worship Ma Kali through the night.",
+  "rituals": [
+   "Night-long Kali puja",
+   "Offer red hibiscus and 108 diyas",
+   "Chant the Kali mantra"
+  ],
+  "tradition": "hindu",
+  "regions": [
+   "bengal",
+   "assam",
+   "odisha"
+  ],
+  "names": {
+   "bn": "কালীপূজা"
+  }
  },
  {
   "id": "govardhan-puja-2027",
@@ -360,7 +966,10 @@
    "Annakut bhog",
    "Govardhan parikrama",
    "Cow worship"
-  ]
+  ],
+  "tradition": "hindu",
+  "regions": [],
+  "names": {}
  },
  {
   "id": "bhai-dooj-2027",
@@ -376,7 +985,10 @@
    "Tilak and aarti",
    "Exchange gifts",
    "Family meal"
-  ]
+  ],
+  "tradition": "hindu",
+  "regions": [],
+  "names": {}
  },
  {
   "id": "chhath-2027",
@@ -392,7 +1004,13 @@
    "Nahay-khay",
    "Kharna",
    "Sandhya and usha arghya"
-  ]
+  ],
+  "tradition": "hindu",
+  "regions": [
+   "bihar",
+   "up"
+  ],
+  "names": {}
  },
  {
   "id": "dev-uthani-2027",
@@ -408,7 +1026,10 @@
    "Ekadashi vrat",
    "Tulsi vivah",
    "Vishnu Sahasranama"
-  ]
+  ],
+  "tradition": "hindu",
+  "regions": [],
+  "names": {}
  },
  {
   "id": "kartik-purnima-2027",
@@ -425,6 +1046,77 @@
    "Holy dip",
    "Deep daan",
    "Satyanarayan katha"
-  ]
+  ],
+  "tradition": "hindu",
+  "regions": [],
+  "names": {}
+ },
+ {
+  "id": "gurpurab-2027",
+  "name": "Guru Nanak Gurpurab",
+  "nameHi": "गुरु नानक जयंती",
+  "date": "2027-11-14",
+  "deityIds": [
+   "guru_nanak",
+   "waheguru"
+  ],
+  "isTentative": true,
+  "description": "Prakash Purab of Guru Nanak Dev Ji on Kartik Purnima, with Prabhat Pheris, Akhand Path and langar.",
+  "rituals": [
+   "Join the Prabhat Pheri",
+   "Recite or listen to Japji Sahib",
+   "Serve in langar"
+  ],
+  "tradition": "sikh",
+  "regions": [
+   "punjab"
+  ],
+  "names": {
+   "pa": "ਗੁਰਪੁਰਬ"
+  }
+ },
+ {
+  "id": "gita-jayanti-2027",
+  "name": "Gita Jayanti",
+  "nameHi": "गीता जयंती",
+  "date": "2027-12-09",
+  "deityIds": [
+   "krishna"
+  ],
+  "isTentative": true,
+  "description": "Marks the day Shri Krishna spoke the Bhagavad Gita to Arjuna (Margashirsha Shukla Ekadashi).",
+  "rituals": [
+   "Read or recite the Bhagavad Gita",
+   "Ekadashi vrat",
+   "Offer tulsi to Krishna"
+  ],
+  "tradition": "hindu",
+  "regions": [],
+  "names": {}
+ },
+ {
+  "id": "karthigai-deepam-2027",
+  "name": "Karthigai Deepam",
+  "nameHi": "कार्तिगई दीपम",
+  "date": "2027-12-12",
+  "deityIds": [
+   "shiva",
+   "kartikeya"
+  ],
+  "isTentative": true,
+  "description": "Lamps are lit in every Tamil home on Krittika nakshatra in Karthigai, and the Maha Deepam blazes on Arunachala.",
+  "rituals": [
+   "Light rows of agal vilakku at dusk",
+   "Offer pori urundai",
+   "Circle Arunachala in mind or in person"
+  ],
+  "tradition": "hindu",
+  "regions": [
+   "tamil_nadu",
+   "kerala"
+  ],
+  "names": {
+   "ta": "கார்த்திகை தீபம்"
+  }
  }
 ]

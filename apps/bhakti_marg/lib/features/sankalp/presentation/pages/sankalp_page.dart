@@ -169,25 +169,22 @@ class _SankalpCard extends StatelessWidget {
               ),
               if (active) ...[
                 const Divider(height: 24),
+                // Progress on top, actions below: stays tidy in long languages
+                // and with large accessibility text.
+                Text(l.todayGoal, style: context.text.labelSmall?.copyWith(color: context.colors.onSurfaceVariant)),
+                const SizedBox(height: 4),
+                ClipRRect(
+                  borderRadius: BorderRadius.circular(8),
+                  child: LinearProgressIndicator(value: goal == 0 ? 1 : (doneToday / goal).clamp(0, 1), minHeight: 8),
+                ),
+                const SizedBox(height: 2),
                 Row(
                   children: [
-                    Expanded(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Text(l.todayGoal, style: context.text.labelSmall?.copyWith(color: context.colors.onSurfaceVariant)),
-                          const SizedBox(height: 4),
-                          ClipRRect(
-                            borderRadius: BorderRadius.circular(8),
-                            child: LinearProgressIndicator(value: goal == 0 ? 1 : (doneToday / goal).clamp(0, 1), minHeight: 8),
-                          ),
-                          const SizedBox(height: 2),
-                          Text('${compactCount(doneToday)} / ${compactCount(goal)}', style: context.text.labelSmall),
-                        ],
-                      ),
+                    Expanded(child: Text('${compactCount(doneToday)} / ${compactCount(goal)}', style: context.text.labelSmall)),
+                    Flexible(
+                      flex: 3,
+                      child: Wrap(alignment: WrapAlignment.end, crossAxisAlignment: WrapCrossAlignment.center, spacing: 4, children: _actions(context, l)),
                     ),
-                    const SizedBox(width: 12),
-                    ..._actions(context, l),
                   ],
                 ),
               ],
@@ -205,7 +202,12 @@ class _SankalpCard extends StatelessWidget {
               child: Text(l.chantNow),
             ),
           ],
-        SankalpKind.likhit => [FilledButton.tonal(onPressed: () => context.push(Routes.likhitJaap), child: Text(l.writeNow))],
+        SankalpKind.likhit => [
+            FilledButton.tonal(
+              onPressed: () => context.push(sankalp.refId.isEmpty ? Routes.likhitJaap : '${Routes.likhitJaap}?naam=${sankalp.refId}'),
+              child: Text(l.writeNow),
+            ),
+          ],
         _ => [
             IconButton(
               tooltip: '-1',

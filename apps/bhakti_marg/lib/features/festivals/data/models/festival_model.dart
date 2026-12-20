@@ -13,6 +13,9 @@ class FestivalModel extends Festival {
     super.deityIds,
     super.rituals,
     super.isTentative,
+    super.tradition,
+    super.regions,
+    super.names,
   });
 
   factory FestivalModel.fromJson(Map<String, dynamic> json) => FestivalModel(
@@ -24,6 +27,9 @@ class FestivalModel extends Festival {
         deityIds: List<String>.from(json['deityIds'] as List? ?? const []),
         rituals: List<String>.from(json['rituals'] as List? ?? const []),
         isTentative: json['isTentative'] as bool? ?? false,
+        tradition: json['tradition'] as String? ?? 'hindu',
+        regions: List<String>.from(json['regions'] as List? ?? const []),
+        names: Map<String, String>.from(json['names'] as Map? ?? const {}),
       );
 
   Map<String, dynamic> toJson() => {
@@ -35,6 +41,9 @@ class FestivalModel extends Festival {
         'deityIds': deityIds,
         'rituals': rituals,
         'isTentative': isTentative,
+        'tradition': tradition,
+        'regions': regions,
+        'names': names,
       };
 
   static DateTime _parseDate(Object? raw) {

@@ -1,6 +1,8 @@
 abstract final class AppConstants {
   static const appName = 'Bhakti Marg';
   static const appTagline = 'Your daily path of devotion';
+  static const androidPackage = 'com.bhaktimarg.bhakti_marg';
+  static const playStoreUrl = 'https://play.google.com/store/apps/details?id=$androidPackage';
   static const malaBeads = 108;
   static const defaultJaapTarget = 108;
   static const jaapTargets = [11, 21, 51, 108, 216, 540, 1008];
