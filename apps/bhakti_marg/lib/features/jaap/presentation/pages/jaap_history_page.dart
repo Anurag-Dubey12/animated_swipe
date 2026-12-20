@@ -92,7 +92,7 @@ class _JaapHistoryPageState extends State<JaapHistoryPage> {
                                   child: Column(
                                     crossAxisAlignment: CrossAxisAlignment.start,
                                     children: [
-                                      Text(x.mantraText, maxLines: 1, overflow: TextOverflow.ellipsis, style: AppTypography.devanagari(size: 16, height: 1.4)),
+                                      Text(x.mantraText, maxLines: 1, overflow: TextOverflow.ellipsis, style: AppTypography.script(x.mantraText, size: 16, height: 1.4)),
                                       Text('${fmt.format(x.startedAt)} · ${formatDuration(x.duration)}', style: context.text.bodySmall?.copyWith(color: context.colors.onSurfaceVariant)),
                                     ],
                                   ),

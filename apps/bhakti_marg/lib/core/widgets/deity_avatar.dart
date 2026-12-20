@@ -70,7 +70,7 @@ class _Emblem extends StatelessWidget {
         child: FittedBox(
           child: Text(
             symbol,
-            style: AppTypography.devanagari(size: size * 0.42, color: Colors.white, weight: FontWeight.w600, height: 1.1)
+            style: AppTypography.script(symbol, size: size * 0.42, color: Colors.white, weight: FontWeight.w600, height: 1.1)
                 .copyWith(shadows: [Shadow(color: primary.withValues(alpha: 0.8), blurRadius: 6)]),
           ),
         ),

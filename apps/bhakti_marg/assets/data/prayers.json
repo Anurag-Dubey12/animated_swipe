@@ -12,7 +12,8 @@
   "transliteration": "",
   "meaning": "Composed by Goswami Tulsidas in Awadhi, the forty verses praise Hanuman's strength, wisdom and devotion to Shri Rama, and ask him to remove fear, illness and obstacles.",
   "audioUrl": "",
-  "order": 0
+  "order": 0,
+  "language": "hi"
  },
  {
   "id": "om-jai-jagdish-hare",
@@ -28,7 +29,8 @@
   "transliteration": "",
   "meaning": "The most widely sung aarti, written by Pandit Shardha Ram Phillauri in the 19th century. It praises the Lord as mother, father and refuge, and asks for devotion and freedom from sorrow.",
   "audioUrl": "",
-  "order": 1
+  "order": 1,
+  "language": "hi"
  },
  {
   "id": "jai-ganesh-deva",
@@ -42,7 +44,8 @@
   "transliteration": "",
   "meaning": "The beloved aarti of Shri Ganesha, sung at the start of every puja and especially during Ganesh Chaturthi.",
   "audioUrl": "",
-  "order": 2
+  "order": 2,
+  "language": "hi"
  },
  {
   "id": "om-jai-shiv-omkara",
@@ -56,7 +59,8 @@
   "transliteration": "",
   "meaning": "Aarti of Lord Shiva as Omkara, the sacred sound Om, in whom Brahma, Vishnu and Shiva are one.",
   "audioUrl": "",
-  "order": 3
+  "order": 3,
+  "language": "hi"
  },
  {
   "id": "om-jai-lakshmi-mata",
@@ -70,7 +74,8 @@
   "transliteration": "",
   "meaning": "Aarti of Mahalakshmi, sung on Fridays and on Diwali night for prosperity and well-being.",
   "audioUrl": "",
-  "order": 4
+  "order": 4,
+  "language": "hi"
  },
  {
   "id": "jai-ambe-gauri",
@@ -85,7 +90,8 @@
   "transliteration": "",
   "meaning": "Aarti of Maa Durga (Ambe), sung especially during the nine nights of Navratri.",
   "audioUrl": "",
-  "order": 5
+  "order": 5,
+  "language": "hi"
  },
  {
   "id": "aarti-kunj-bihari",
@@ -99,7 +105,8 @@
   "transliteration": "",
   "meaning": "Aarti of Krishna as Kunj Bihari, the one who wanders the groves of Vrindavan. Opening stanza and refrain.",
   "audioUrl": "",
-  "order": 6
+  "order": 6,
+  "language": "hi"
  },
  {
   "id": "gayatri-mantra",
@@ -113,7 +120,8 @@
   "transliteration": "Om bhur bhuvah svah, tat savitur varenyam, bhargo devasya dhimahi, dhiyo yo nah prachodayat.",
   "meaning": "We meditate on the glorious radiance of the divine Savitr; may it illuminate our intellect. (Rig Veda 3.62.10)",
   "audioUrl": "",
-  "order": 7
+  "order": 7,
+  "language": "sa"
  },
  {
   "id": "mahamrityunjaya",
@@ -127,7 +135,8 @@
   "transliteration": "Om tryambakam yajamahe sugandhim pushtivardhanam, urvarukamiva bandhanan mrityor mukshiya maamritat.",
   "meaning": "We worship the three-eyed Lord who is fragrant and nourishes all. As the ripe cucumber is freed from the vine, may he free us from death, not from immortality. (Rig Veda 7.59.12)",
   "audioUrl": "",
-  "order": 8
+  "order": 8,
+  "language": "sa"
  },
  {
   "id": "vakratunda",
@@ -141,7 +150,8 @@
   "transliteration": "Vakratunda mahakaya suryakoti samaprabha, nirvighnam kuru me deva sarva-karyeshu sarvada.",
   "meaning": "O Lord of the curved trunk and mighty form, radiant as a million suns, make all my works free of obstacles, always.",
   "audioUrl": "",
-  "order": 9
+  "order": 9,
+  "language": "sa"
  },
  {
   "id": "karpur-gauram",
@@ -155,7 +165,8 @@
   "transliteration": "Karpura-gauram karunavataram, samsara-saram bhujagendra-haram, sada vasantam hridayaravinde, bhavam bhavani-sahitam namami.",
   "meaning": "I bow to Shiva, white as camphor, compassion incarnate, the essence of existence, garlanded by the serpent king, ever dwelling in the lotus of the heart, together with Bhavani.",
   "audioUrl": "",
-  "order": 10
+  "order": 10,
+  "language": "sa"
  },
  {
   "id": "manojavam",
@@ -169,7 +180,8 @@
   "transliteration": "Manojavam maruta-tulya-vegam jitendriyam buddhimatam varishtham, vatatmajam vanara-yutha-mukhyam shri-rama-dutam sharanam prapadye.",
   "meaning": "I take refuge in the messenger of Shri Rama, swift as the mind and the wind, master of the senses, foremost of the wise, son of Vayu and leader of the vanaras.",
   "audioUrl": "",
-  "order": 11
+  "order": 11,
+  "language": "sa"
  },
  {
   "id": "sarva-mangala",
@@ -184,7 +196,8 @@
   "transliteration": "Sarva-mangala-mangalye shive sarvartha-sadhike, sharanye tryambake gauri narayani namo'stu te.",
   "meaning": "Salutations to you, O Narayani, the auspiciousness of all that is auspicious, giver of every aim, the refuge, the three-eyed Gauri. (Devi Mahatmya)",
   "audioUrl": "",
-  "order": 12
+  "order": 12,
+  "language": "sa"
  },
  {
   "id": "ya-kundendu",
@@ -198,7 +211,8 @@
   "transliteration": "",
   "meaning": "May goddess Saraswati, white as the jasmine, the moon and snow, clad in white, holding the veena, seated on a white lotus, ever worshipped by Brahma, Vishnu and Shiva, protect me and remove all dullness.",
   "audioUrl": "",
-  "order": 13
+  "order": 13,
+  "language": "sa"
  },
  {
   "id": "hare-krishna-mahamantra",
@@ -213,7 +227,8 @@
   "transliteration": "Hare Krishna Hare Krishna Krishna Krishna Hare Hare, Hare Rama Hare Rama Rama Rama Hare Hare.",
   "meaning": "The great mantra of sixteen names from the Kali-Santarana Upanishad, chanted for devotion and inner peace.",
   "audioUrl": "",
-  "order": 14
+  "order": 14,
+  "language": "sa"
  },
  {
   "id": "shanti-mantra",
@@ -227,7 +242,8 @@
   "transliteration": "Om saha navavatu, saha nau bhunaktu, saha viryam karavavahai, tejasvi navadhitamastu ma vidvishavahai, om shantih shantih shantih.",
   "meaning": "May we be protected together, nourished together, may we work with vigour together; may our study be illuminating and may we not quarrel. Om peace, peace, peace. (Katha / Taittiriya Upanishad)",
   "audioUrl": "",
-  "order": 15
+  "order": 15,
+  "language": "sa"
  },
  {
   "id": "shantakaram",
@@ -241,7 +257,8 @@
   "transliteration": "",
   "meaning": "I bow to Vishnu, the peaceful one resting on the serpent, lotus-naveled lord of the gods, support of the universe, vast as the sky, dark as the cloud, beloved of Lakshmi, lotus-eyed, reached by yogis in meditation, remover of the fear of worldly existence, the one lord of all worlds.",
   "audioUrl": "",
-  "order": 16
+  "order": 16,
+  "language": "sa"
  },
  {
   "id": "vasudeva-sutam",
@@ -255,7 +272,8 @@
   "transliteration": "Vasudeva-sutam devam kamsa-chanura-mardanam, devaki-paramanandam krishnam vande jagadgurum.",
   "meaning": "I bow to Krishna, the divine son of Vasudeva, destroyer of Kamsa and Chanura, the supreme joy of Devaki, the teacher of the world.",
   "audioUrl": "",
-  "order": 17
+  "order": 17,
+  "language": "sa"
  },
  {
   "id": "guru-brahma",
@@ -270,7 +288,8 @@
   "transliteration": "Gurur brahma gurur vishnuh gurur devo maheshvarah, guruh sakshat parabrahma tasmai shri gurave namah.",
   "meaning": "The guru is Brahma, Vishnu and Maheshvara; the guru is the supreme Brahman itself. Salutations to that revered guru.",
   "audioUrl": "",
-  "order": 18
+  "order": 18,
+  "language": "sa"
  },
  {
   "id": "shani-stotra",
@@ -284,7 +303,8 @@
   "transliteration": "Nilanjana-samabhasam ravi-putram yamagrajam, chhaya-martanda-sambhutam tam namami shanaishcharam.",
   "meaning": "I bow to Shanaishchara, dark as blue collyrium, son of the Sun and elder brother of Yama, born of Chhaya and Surya.",
   "audioUrl": "",
-  "order": 19
+  "order": 19,
+  "language": "sa"
  },
  {
   "id": "aditya-japakusuma",
@@ -298,7 +318,8 @@
   "transliteration": "Japakusuma-sankasham kashyapeyam mahadyutim, tamo'rim sarva-papaghnam pranato'smi divakaram.",
   "meaning": "I bow to the Sun, red as the hibiscus flower, son of Kashyapa, of great radiance, the enemy of darkness and destroyer of all sins.",
   "audioUrl": "",
-  "order": 20
+  "order": 20,
+  "language": "sa"
  },
  {
   "id": "ram-dhun",
@@ -313,7 +334,8 @@
   "transliteration": "Shri Ram Jai Ram Jai Jai Ram.",
   "meaning": "The thirteen-syllable Rama taraka mantra, chanted for peace and protection.",
   "audioUrl": "",
-  "order": 21
+  "order": 21,
+  "language": "sa"
  },
  {
   "id": "jagannath-ashtakam",
@@ -327,7 +349,8 @@
   "transliteration": "",
   "meaning": "May Jagannath Swami, who sometimes sings joyfully in the forests on the banks of the Kalindi, whose feet are worshipped by Lakshmi, Shiva, Brahma, Indra and Ganesha, become visible to my eyes. (Adi Shankaracharya)",
   "audioUrl": "",
-  "order": 22
+  "order": 22,
+  "language": "sa"
  },
  {
   "id": "om-meditation",
@@ -341,7 +364,8 @@
   "transliteration": "",
   "meaning": "A continuous drone tuned to 136.1 Hz, the traditional 'Om' frequency, for meditation and japa.",
   "audioUrl": "asset:assets/audio/om_drone.wav",
-  "order": 23
+  "order": 23,
+  "language": "hi"
  },
  {
   "id": "temple-ambience",
@@ -355,7 +379,8 @@
   "transliteration": "",
   "meaning": "Original temple-bell ambience for focus and prayer.",
   "audioUrl": "asset:assets/audio/temple_ambience.wav",
-  "order": 24
+  "order": 24,
+  "language": "hi"
  },
  {
   "id": "shankh-naad",
@@ -369,6 +394,217 @@
   "transliteration": "",
   "meaning": "A single conch call, traditionally blown at the start and end of aarti.",
   "audioUrl": "asset:assets/audio/shankh.wav",
-  "order": 25
+  "order": 25,
+  "language": "hi"
+ },
+ {
+  "id": "mool-mantar",
+  "title": "Mool Mantar",
+  "titleHi": "ਮੂਲ ਮੰਤਰ",
+  "type": "gurbani",
+  "deityIds": [
+   "waheguru",
+   "guru_nanak"
+  ],
+  "language": "pa",
+  "lyrics": "ੴ ਸਤਿ ਨਾਮੁ ਕਰਤਾ ਪੁਰਖੁ ਨਿਰਭਉ ਨਿਰਵੈਰੁ\nਅਕਾਲ ਮੂਰਤਿ ਅਜੂਨੀ ਸੈਭੰ ਗੁਰ ਪ੍ਰਸਾਦਿ ॥\n॥ ਜਪੁ ॥\nਆਦਿ ਸਚੁ ਜੁਗਾਦਿ ਸਚੁ ॥\nਹੈ ਭੀ ਸਚੁ ਨਾਨਕ ਹੋਸੀ ਭੀ ਸਚੁ ॥੧॥",
+  "transliteration": "Ik Onkar, Sat Naam, Karta Purakh, Nirbhau, Nirvair,\nAkaal Moorat, Ajooni, Saibhang, Gur Prasaad.\nJap.\nAad sach, jugaad sach,\nHai bhi sach, Nanak hosi bhi sach.",
+  "meaning": "One Creator. Truth is the Name. The creative being, without fear, without hate, of timeless form, beyond birth, self-existent, realised by the Guru's grace. Meditate: true in the beginning, true through the ages, true now, and, says Nanak, forever true.",
+  "audioUrl": "",
+  "order": 26
+ },
+ {
+  "id": "deh-shiva-bar-mohe",
+  "title": "Deh Shiva Bar Mohe Ehai",
+  "titleHi": "ਦੇਹ ਸਿਵਾ ਬਰੁ ਮੋਹਿ ਇਹੈ",
+  "type": "gurbani",
+  "deityIds": [
+   "guru_gobind_singh",
+   "waheguru"
+  ],
+  "language": "pa",
+  "lyrics": "ਦੇਹ ਸਿਵਾ ਬਰੁ ਮੋਹਿ ਇਹੈ ਸੁਭ ਕਰਮਨ ਤੇ ਕਬਹੂੰ ਨ ਟਰੋਂ ॥\nਨ ਡਰੋਂ ਅਰਿ ਸੋ ਜਬ ਜਾਇ ਲਰੋਂ ਨਿਸਚੈ ਕਰਿ ਅਪੁਨੀ ਜੀਤ ਕਰੋਂ ॥\nਅਰੁ ਸਿਖ ਹੌਂ ਆਪਨੇ ਹੀ ਮਨ ਕੌ ਇਹ ਲਾਲਚ ਹਉ ਗੁਨ ਤਉ ਉਚਰੋਂ ॥\nਜਬ ਆਵ ਕੀ ਅਉਧ ਨਿਦਾਨ ਬਨੈ ਅਤਿ ਹੀ ਰਨ ਮੈ ਤਬ ਜੂਝ ਮਰੋਂ ॥",
+  "transliteration": "Deh Shiva bar mohe ehai, shubh karman te kabhoon na taron.\nNa daron ar so jab jaye laron, nischai kar apuni jeet karon.\nAr Sikh haun apne hi man ko, ih laalach hau gun tau ucharon.\nJab aav ki audh nidaan banai, at hi ran mai tab joojh maron.",
+  "meaning": "Grant me this boon, O Lord: may I never turn away from righteous deeds; may I never fear the enemy in battle and win with certainty; may my mind be taught only to sing Your praises; and when the end of life comes, may I die fighting bravely. By Guru Gobind Singh Ji.",
+  "audioUrl": "",
+  "order": 27
+ },
+ {
+  "id": "navkar-mantra",
+  "title": "Navkar Mantra",
+  "titleHi": "णमोकार मंत्र",
+  "type": "mantra",
+  "deityIds": [
+   "mahavir",
+   "parshvanath",
+   "rishabhdev"
+  ],
+  "language": "pra",
+  "lyrics": "णमो अरिहंताणं।\nणमो सिद्धाणं।\nणमो आयरियाणं।\nणमो उवज्झायाणं।\nणमो लोए सव्वसाहूणं।\nएसो पंच णमोक्कारो, सव्व पावप्पणासणो।\nमंगलाणं च सव्वेसिं, पढमं हवइ मंगलं॥",
+  "transliteration": "Namo Arihantanam. Namo Siddhanam. Namo Ayariyanam.\nNamo Uvajjhayanam. Namo Loe Savva Sahunam.\nEso pancha namokkaro, savva pavappanasano,\nMangalanam cha savvesim, padhamam havai mangalam.",
+  "meaning": "I bow to the Arihantas, to the Siddhas, to the Acharyas, to the Upadhyayas and to all the sadhus of the world. This fivefold salutation destroys all sins and is the first and foremost of all that is auspicious.",
+  "audioUrl": "",
+  "order": 28
+ },
+ {
+  "id": "tisarana",
+  "title": "Tisarana · Three Refuges",
+  "titleHi": "त्रिशरण",
+  "type": "mantra",
+  "deityIds": [
+   "buddha"
+  ],
+  "language": "pi",
+  "lyrics": "नमो तस्स भगवतो अरहतो सम्मासम्बुद्धस्स॥ (३)\n\nबुद्धं सरणं गच्छामि।\nधम्मं सरणं गच्छामि।\nसंघं सरणं गच्छामि।",
+  "transliteration": "Namo tassa bhagavato arahato samma sambuddhassa (3)\nBuddham saranam gacchami.\nDhammam saranam gacchami.\nSangham saranam gacchami.",
+  "meaning": "Homage to the Blessed One, the Worthy One, the Fully Enlightened One. I go for refuge to the Buddha. I go for refuge to the Dhamma. I go for refuge to the Sangha.",
+  "audioUrl": "",
+  "order": 29
+ },
+ {
+  "id": "sukhkarta-dukhharta",
+  "title": "Sukhkarta Dukhharta",
+  "titleHi": "सुखकर्ता दुःखहर्ता",
+  "type": "aarti",
+  "deityIds": [
+   "ganesha"
+  ],
+  "language": "mr",
+  "lyrics": "सुखकर्ता दुःखहर्ता वार्ता विघ्नाची।\nनुरवी पुरवी प्रेम कृपा जयाची।\nसर्वांगी सुंदर उटी शेंदुराची।\nकंठी झळके माळ मुक्ताफळांची॥\nजय देव जय देव जय मंगलमूर्ती।\nदर्शनमात्रे मन कामना पुरती॥ जय देव जय देव॥\n\nरत्नखचित फरा तुज गौरीकुमरा।\nचंदनाची उटी कुंकुमकेशरा।\nहिरेजडित मुकुट शोभतो बरा।\nरुणझुणती नूपुरे चरणी घागरिया॥ जय देव जय देव॥\n\nलंबोदर पीतांबर फणिवरबंधना।\nसरळ सोंड वक्रतुंड त्रिनयना।\nदास रामाचा वाट पाहे सदना।\nसंकटी पावावे निर्वाणी रक्षावे सुरवरवंदना॥ जय देव जय देव॥",
+  "transliteration": "",
+  "meaning": "The Marathi aarti of Ganpati Bappa by Samarth Ramdas, sung in every home and pandal during Ganeshotsav. Ganesha brings joy, removes sorrow and ends the very mention of obstacles; just his darshan fulfils the heart's wishes.",
+  "audioUrl": "",
+  "order": 30
+ },
+ {
+  "id": "yuge-atthavis",
+  "title": "Yuge Atthavis Vitevari Ubha",
+  "titleHi": "युगे अठ्ठावीस विटेवरी उभा",
+  "type": "aarti",
+  "deityIds": [
+   "vitthal",
+   "tukaram",
+   "dnyaneshwar"
+  ],
+  "language": "mr",
+  "lyrics": "युगे अठ्ठावीस विटेवरी उभा।\nवामांगी रखुमाई दिसे दिव्य शोभा।\nपुंडलिकाचे भेटी परब्रह्म आले गा।\nचरणी वाहे भीमा उद्धरी जगा॥\nजय देव जय देव जय पांडुरंगा।\nरखुमाईवल्लभा राईच्या वल्लभा पावे जिवलगा॥ जय देव जय देव॥\n\nतुळसीमाळा गळा कर ठेवुनी कटी।\nकासे पीतांबर कस्तुरी लल्लाटी।\nदेव सुरवर नित्य येती भेटी।\nगरुड हनुमंत पुढे उभे राहती॥ जय देव जय देव॥",
+  "transliteration": "",
+  "meaning": "The aarti of Vitthal of Pandharpur by Sant Namdev (opening stanzas). For twenty-eight yugas the Lord has stood on the brick, with Rakhumai at his left, having come to meet his devotee Pundalik on the banks of the Bhima.",
+  "audioUrl": "",
+  "order": 31
+ },
+ {
+  "id": "vaishnav-jan-to",
+  "title": "Vaishnav Jan To",
+  "titleHi": "વૈષ્ણવ જન તો",
+  "type": "bhajan",
+  "deityIds": [
+   "krishna",
+   "vishnu",
+   "shrinathji",
+   "dwarkadhish"
+  ],
+  "language": "gu",
+  "lyrics": "વૈષ્ણવ જન તો તેને કહીએ, જે પીડ પરાઈ જાણે રે,\nપર દુઃખે ઉપકાર કરે તો યે, મન અભિમાન ન આણે રે.\n\nસકળ લોકમાં સહુને વંદે, નિંદા ન કરે કેની રે,\nવાચ કાછ મન નિશ્ચળ રાખે, ધન ધન જનની તેની રે.\n\nસમદૃષ્ટિ ને તૃષ્ણા ત્યાગી, પરસ્ત્રી જેને માત રે,\nજિહ્વા થકી અસત્ય ન બોલે, પરધન નવ ઝાલે હાથ રે.\n\nમોહ માયા વ્યાપે નહિ જેને, દૃઢ વૈરાગ્ય જેના મનમાં રે,\nરામ નામ શુ તાળી રે લાગી, સકળ તીરથ તેના તનમાં રે.\n\nવણલોભી ને કપટરહિત છે, કામ ક્રોધ નિવાર્યાં રે,\nભણે નરસૈયો તેનું દર્શન કરતાં, કુળ એકોતેર તાર્યાં રે.",
+  "transliteration": "Vaishnav jan to tene kahiye je peed paraayi jaane re,\nPar dukhe upkaar kare to ye man abhimaan na aane re.",
+  "meaning": "By the 15th-century Gujarati saint Narsinh Mehta: a true devotee is one who feels the pain of others, helps them without pride, respects everyone, keeps speech and mind pure, and is absorbed in the name of Ram.",
+  "audioUrl": "",
+  "order": 32
+ },
+ {
+  "id": "kabir-dohe",
+  "title": "Kabir ke Dohe",
+  "titleHi": "कबीर के दोहे",
+  "type": "bhajan",
+  "deityIds": [
+   "kabir"
+  ],
+  "language": "hi",
+  "lyrics": "दुःख में सुमिरन सब करे, सुख में करे न कोय।\nजो सुख में सुमिरन करे, दुःख काहे को होय॥\n\nबुरा जो देखन मैं चला, बुरा न मिलिया कोय।\nजो दिल खोजा आपना, मुझसा बुरा न कोय॥\n\nपोथी पढ़ि पढ़ि जग मुआ, पंडित भया न कोय।\nढाई आखर प्रेम का, पढ़े सो पंडित होय॥\n\nमाला फेरत जुग भया, फिरा न मन का फेर।\nकर का मनका डार दे, मन का मनका फेर॥\n\nकाल करे सो आज कर, आज करे सो अब।\nपल में परलय होएगी, बहुरि करेगा कब॥",
+  "transliteration": "",
+  "meaning": "Timeless couplets of Sant Kabir: remember God in joy as in sorrow; look for fault in yourself before others; the two and a half letters of 'prem' (love) make one truly learned; turn the beads of the mind, not only of the mala.",
+  "audioUrl": "",
+  "order": 33
+ },
+ {
+  "id": "payo-ji-maine",
+  "title": "Payo Ji Maine Ram Ratan Dhan Payo",
+  "titleHi": "पायो जी मैंने राम रतन धन पायो",
+  "type": "bhajan",
+  "deityIds": [
+   "mirabai",
+   "krishna",
+   "rama"
+  ],
+  "language": "hi",
+  "lyrics": "पायो जी मैंने राम रतन धन पायो।\nवस्तु अमोलक दी मेरे सतगुरु, किरपा कर अपनायो॥\n\nजनम जनम की पूँजी पाई, जग में सभी खोवायो।\nखरच न खूटे, चोर न लूटे, दिन दिन बढ़त सवायो॥\n\nसत की नाव खेवटिया सतगुरु, भवसागर तर आयो।\nमीरा के प्रभु गिरधर नागर, हरख हरख जस गायो॥",
+  "transliteration": "",
+  "meaning": "Meerabai sings of finding the priceless jewel of Ram's name, given by her true Guru: a treasure that never runs out, cannot be stolen and grows every day.",
+  "audioUrl": "",
+  "order": 34
+ },
+ {
+  "id": "jaya-radha-madhava",
+  "title": "Jaya Radha Madhava",
+  "titleHi": "जय राधा माधव",
+  "type": "bhajan",
+  "deityIds": [
+   "radha",
+   "krishna",
+   "chaitanya"
+  ],
+  "language": "hi",
+  "lyrics": "जय राधा-माधव कुञ्जबिहारी।\nगोपीजनवल्लभ गिरिवरधारी॥\nयशोदानन्दन व्रजजनरंजन।\nयामुनतीर-वनचारी॥",
+  "transliteration": "Jaya Radha-Madhava Kunja-bihari,\nGopi-jana-vallabha Giri-vara-dhari,\nYashoda-nandana Vraja-jana-ranjana,\nYamuna-tira-vana-chari.",
+  "meaning": "Glory to Radha and Madhava who play in the groves of Vrindavan; beloved of the gopis, lifter of Govardhan, darling of Yashoda, delight of Braj, who wanders the forests on the Yamuna's banks.",
+  "audioUrl": "",
+  "order": 35
+ },
+ {
+  "id": "ya-devi-bangla",
+  "title": "Ya Devi Sarvabhuteshu (Bangla)",
+  "titleHi": "যা দেবী সর্বভূতেষু",
+  "type": "stotra",
+  "deityIds": [
+   "durga",
+   "kali",
+   "kamakhya"
+  ],
+  "language": "bn",
+  "lyrics": "যা দেবী সর্বভূতেষু মাতৃরূপেণ সংস্থিতা।\nনমস্তস্যৈ নমস্তস্যৈ নমস্তস্যৈ নমো নমঃ॥\n\nযা দেবী সর্বভূতেষু শক্তিরূপেণ সংস্থিতা।\nনমস্তস্যৈ নমস্তস্যৈ নমস্তস্যৈ নমো নমঃ॥\n\nযা দেবী সর্বভূতেষু শান্তিরূপেণ সংস্থিতা।\nনমস্তস্যৈ নমস্তস্যৈ নমস্তস্যৈ নমো নমঃ॥",
+  "transliteration": "Ya Devi sarvabhuteshu matrirupena samsthita,\nNamastasyai namastasyai namastasyai namo namah.",
+  "meaning": "From the Devi Mahatmya (Chandi Path), recited at Durga Puja: salutations again and again to the Goddess who dwells in all beings as the Mother, as Power and as Peace.",
+  "audioUrl": "",
+  "order": 36
+ },
+ {
+  "id": "saravana-bhava",
+  "title": "Om Saravana Bhava",
+  "titleHi": "ஓம் சரவண பவ",
+  "type": "mantra",
+  "deityIds": [
+   "kartikeya"
+  ],
+  "language": "ta",
+  "lyrics": "ஓம் சரவண பவ\nமுருகா சரணம்",
+  "transliteration": "Om Saravana Bhava. Muruga Saranam.",
+  "meaning": "The six-syllable mantra of Lord Murugan, born in the Saravana pond. Chanted especially on Sashti, Krittikai and Thaipusam.",
+  "audioUrl": "",
+  "order": 37
+ },
+ {
+  "id": "swamiye-saranam",
+  "title": "Swamiye Saranam Ayyappa",
+  "titleHi": "சுவாமியே சரணம் ஐயப்பா",
+  "type": "mantra",
+  "deityIds": [
+   "ayyappa"
+  ],
+  "language": "ta",
+  "lyrics": "சுவாமியே சரணம் ஐயப்பா\nஹரிஹர சுதனே சரணம் ஐயப்பா",
+  "transliteration": "Swamiye Saranam Ayyappa. Harihara Sudhane Saranam Ayyappa.",
+  "meaning": "The sharanam ghosham chanted by Sabarimala pilgrims during their 41-day vratam and the climb of the eighteen holy steps.",
+  "audioUrl": "",
+  "order": 38
  }
 ]

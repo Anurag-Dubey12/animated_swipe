@@ -262,7 +262,7 @@ class _CompletionOverlay extends StatelessWidget {
               Text('May $deityName bless you and your family.\nTake prasad and share it with loved ones.',
                   textAlign: TextAlign.center, style: context.text.bodyMedium?.copyWith(height: 1.5)),
               const SizedBox(height: 10),
-              Text(mantra, textAlign: TextAlign.center, style: AppTypography.devanagari(size: 18, color: context.colors.primary)),
+              Text(mantra, textAlign: TextAlign.center, style: AppTypography.script(mantra, size: 18, color: context.colors.primary)),
               const SizedBox(height: 20),
               Row(
                 children: [

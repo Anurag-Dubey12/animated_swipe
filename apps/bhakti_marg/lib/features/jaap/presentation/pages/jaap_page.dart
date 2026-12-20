@@ -125,7 +125,7 @@ class _JaapPageState extends State<JaapPage> with SingleTickerProviderStateMixin
                                 child: Column(
                                   crossAxisAlignment: CrossAxisAlignment.start,
                                   children: [
-                                    Text(m?.textHi ?? '', maxLines: 2, overflow: TextOverflow.ellipsis, style: AppTypography.devanagari(size: 20, color: context.colors.primary, height: 1.4)),
+                                    Text(m?.textHi ?? '', maxLines: 2, overflow: TextOverflow.ellipsis, style: AppTypography.script(m?.textHi ?? '', size: 20, color: context.colors.primary, height: 1.4)),
                                     Text(m?.text ?? '', maxLines: 1, overflow: TextOverflow.ellipsis, style: context.text.bodySmall),
                                   ],
                                 ),

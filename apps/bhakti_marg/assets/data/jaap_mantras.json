@@ -134,5 +134,469 @@
   "deityId": "rama",
   "defaultTarget": 108,
   "order": 16
+ },
+ {
+  "id": "kali-mool",
+  "text": "Om Kreem Kalikayai Namah",
+  "textHi": "ॐ क्रीं कालिकायै नमः",
+  "deityId": "kali",
+  "defaultTarget": 108,
+  "order": 17
+ },
+ {
+  "id": "parvati-mool",
+  "text": "Om Uma Maheshwarabhyam Namah",
+  "textHi": "ॐ उमामहेश्वराभ्यां नमः",
+  "deityId": "parvati",
+  "defaultTarget": 108,
+  "order": 18
+ },
+ {
+  "id": "kartikeya-mool",
+  "text": "Om Saravanabhavaya Namah",
+  "textHi": "ॐ शरवणभवाय नमः",
+  "deityId": "kartikeya",
+  "defaultTarget": 108,
+  "order": 19
+ },
+ {
+  "id": "venkateswara-mool",
+  "text": "Om Namo Venkateshaya",
+  "textHi": "ॐ नमो वेङ्कटेशाय",
+  "deityId": "venkateswara",
+  "defaultTarget": 108,
+  "order": 20
+ },
+ {
+  "id": "jagannath-mool",
+  "text": "Jai Jagannath",
+  "textHi": "जय जगन्नाथ",
+  "deityId": "jagannath",
+  "defaultTarget": 108,
+  "order": 21
+ },
+ {
+  "id": "radha-mool",
+  "text": "Radhe Radhe",
+  "textHi": "राधे राधे",
+  "deityId": "radha",
+  "defaultTarget": 108,
+  "order": 22
+ },
+ {
+  "id": "sita-mool",
+  "text": "Om Shri Sitayai Namah",
+  "textHi": "ॐ श्री सीतायै नमः",
+  "deityId": "sita",
+  "defaultTarget": 108,
+  "order": 23
+ },
+ {
+  "id": "brahma-mool",
+  "text": "Om Brahmane Namah",
+  "textHi": "ॐ ब्रह्मणे नमः",
+  "deityId": "brahma",
+  "defaultTarget": 108,
+  "order": 24
+ },
+ {
+  "id": "narasimha-mool",
+  "text": "Om Namo Bhagavate Narasimhaya",
+  "textHi": "ॐ नमो भगवते नरसिंहाय",
+  "deityId": "narasimha",
+  "defaultTarget": 108,
+  "order": 25
+ },
+ {
+  "id": "ganga-mool",
+  "text": "Om Namo Gangayai Vishwarupinyai Narayanyai Namo Namah",
+  "textHi": "ॐ नमो गङ्गायै विश्वरूपिण्यै नारायण्यै नमो नमः",
+  "deityId": "ganga",
+  "defaultTarget": 108,
+  "order": 26
+ },
+ {
+  "id": "gayatri-mool",
+  "text": "Om Bhur Bhuvah Svah",
+  "textHi": "ॐ भूर्भुवः स्वः",
+  "deityId": "gayatri",
+  "defaultTarget": 108,
+  "order": 27
+ },
+ {
+  "id": "annapurna-mool",
+  "text": "Om Annapurnayai Namah",
+  "textHi": "ॐ अन्नपूर्णायै नमः",
+  "deityId": "annapurna",
+  "defaultTarget": 108,
+  "order": 28
+ },
+ {
+  "id": "santoshi-mool",
+  "text": "Jai Santoshi Maa",
+  "textHi": "जय संतोषी माँ",
+  "deityId": "santoshi",
+  "defaultTarget": 108,
+  "order": 29
+ },
+ {
+  "id": "vaishno-mool",
+  "text": "Jai Mata Di",
+  "textHi": "जय माता दी",
+  "deityId": "vaishno",
+  "defaultTarget": 108,
+  "order": 30
+ },
+ {
+  "id": "bhairav-mool",
+  "text": "Om Kaal Bhairavaya Namah",
+  "textHi": "ॐ काल भैरवाय नमः",
+  "deityId": "bhairav",
+  "defaultTarget": 108,
+  "order": 31
+ },
+ {
+  "id": "dattatreya-mool",
+  "text": "Digambara Digambara Shripad Vallabh Digambara",
+  "textHi": "दिगंबरा दिगंबरा श्रीपाद वल्लभ दिगंबरा",
+  "deityId": "dattatreya",
+  "defaultTarget": 108,
+  "order": 32
+ },
+ {
+  "id": "tulsi-mool",
+  "text": "Om Tulasyai Namah",
+  "textHi": "ॐ तुलस्यै नमः",
+  "deityId": "tulsi",
+  "defaultTarget": 108,
+  "order": 33
+ },
+ {
+  "id": "navagraha-mool",
+  "text": "Om Navagrahaya Namah",
+  "textHi": "ॐ नवग्रहाय नमः",
+  "deityId": "navagraha",
+  "defaultTarget": 108,
+  "order": 34
+ },
+ {
+  "id": "khatu_shyam-mool",
+  "text": "Jai Shri Shyam",
+  "textHi": "जय श्री श्याम",
+  "deityId": "khatu_shyam",
+  "defaultTarget": 108,
+  "order": 35
+ },
+ {
+  "id": "ramdevji-mool",
+  "text": "Jai Baba Ramdev",
+  "textHi": "जय बाबा रामदेव",
+  "deityId": "ramdevji",
+  "defaultTarget": 108,
+  "order": 36
+ },
+ {
+  "id": "chhathi_maiya-mool",
+  "text": "Jai Chhathi Maiya",
+  "textHi": "जय छठी मैया",
+  "deityId": "chhathi_maiya",
+  "defaultTarget": 108,
+  "order": 37
+ },
+ {
+  "id": "vitthal-mool",
+  "text": "Jay Jay Ram Krishna Hari",
+  "textHi": "जय जय राम कृष्ण हरी",
+  "deityId": "vitthal",
+  "defaultTarget": 108,
+  "order": 38
+ },
+ {
+  "id": "khandoba-mool",
+  "text": "Yelkot Yelkot Jai Malhar",
+  "textHi": "येळकोट येळकोट जय मल्हार",
+  "deityId": "khandoba",
+  "defaultTarget": 108,
+  "order": 39
+ },
+ {
+  "id": "sai_baba-mool",
+  "text": "Om Sai Ram",
+  "textHi": "ॐ साईं राम",
+  "deityId": "sai_baba",
+  "defaultTarget": 108,
+  "order": 40
+ },
+ {
+  "id": "dnyaneshwar-mool",
+  "text": "Dnyanoba Mauli Tukaram",
+  "textHi": "ज्ञानोबा माऊली तुकाराम",
+  "deityId": "dnyaneshwar",
+  "defaultTarget": 108,
+  "order": 41
+ },
+ {
+  "id": "tukaram-mool",
+  "text": "Pandurang Hari",
+  "textHi": "पांडुरंग हरी",
+  "deityId": "tukaram",
+  "defaultTarget": 108,
+  "order": 42
+ },
+ {
+  "id": "swami_samarth-mool",
+  "text": "Shri Swami Samarth",
+  "textHi": "श्री स्वामी समर्थ",
+  "deityId": "swami_samarth",
+  "defaultTarget": 108,
+  "order": 43
+ },
+ {
+  "id": "tulja_bhavani-mool",
+  "text": "Aai Raja Udo Udo",
+  "textHi": "आई राजा उदो उदो",
+  "deityId": "tulja_bhavani",
+  "defaultTarget": 108,
+  "order": 44
+ },
+ {
+  "id": "shrinathji-mool",
+  "text": "Shri Krishnah Sharanam Mama",
+  "textHi": "श्रीकृष्णः शरणं मम",
+  "deityId": "shrinathji",
+  "defaultTarget": 108,
+  "order": 45
+ },
+ {
+  "id": "dwarkadhish-mool",
+  "text": "Jai Dwarkadhish",
+  "textHi": "जय द्वारकाधीश",
+  "deityId": "dwarkadhish",
+  "defaultTarget": 108,
+  "order": 46
+ },
+ {
+  "id": "ambaji-mool",
+  "text": "Jai Ambe",
+  "textHi": "जय अंबे",
+  "deityId": "ambaji",
+  "defaultTarget": 108,
+  "order": 47
+ },
+ {
+  "id": "jalaram-mool",
+  "text": "Jai Jalaram",
+  "textHi": "जय जलाराम",
+  "deityId": "jalaram",
+  "defaultTarget": 108,
+  "order": 48
+ },
+ {
+  "id": "kamakhya-mool",
+  "text": "Om Kamakhyayai Namah",
+  "textHi": "ॐ कामाख्यायै नमः",
+  "deityId": "kamakhya",
+  "defaultTarget": 108,
+  "order": 49
+ },
+ {
+  "id": "chaitanya-mool",
+  "text": "Shri Krishna Chaitanya Prabhu Nityananda",
+  "textHi": "श्रीकृष्ण चैतन्य प्रभु नित्यानंद",
+  "deityId": "chaitanya",
+  "defaultTarget": 108,
+  "order": 50
+ },
+ {
+  "id": "ramakrishna-mool",
+  "text": "Om Namo Bhagavate Ramakrishnaya",
+  "textHi": "ॐ नमो भगवते रामकृष्णाय",
+  "deityId": "ramakrishna",
+  "defaultTarget": 108,
+  "order": 51
+ },
+ {
+  "id": "ayyappa-mool",
+  "text": "Swamiye Saranam Ayyappa",
+  "textHi": "स्वामिये शरणम् अय्यप्पा",
+  "deityId": "ayyappa",
+  "defaultTarget": 108,
+  "order": 52
+ },
+ {
+  "id": "meenakshi-mool",
+  "text": "Om Meenakshyai Namah",
+  "textHi": "ॐ मीनाक्ष्यै नमः",
+  "deityId": "meenakshi",
+  "defaultTarget": 108,
+  "order": 53
+ },
+ {
+  "id": "guruvayurappan-mool",
+  "text": "Om Namo Narayanaya",
+  "textHi": "ॐ नमो नारायणाय",
+  "deityId": "guruvayurappan",
+  "defaultTarget": 108,
+  "order": 54
+ },
+ {
+  "id": "ranganatha-mool",
+  "text": "Om Shri Ranganathaya Namah",
+  "textHi": "ॐ श्री रङ्गनाथाय नमः",
+  "deityId": "ranganatha",
+  "defaultTarget": 108,
+  "order": 55
+ },
+ {
+  "id": "mariamman-mool",
+  "text": "Om Shakti",
+  "textHi": "ॐ शक्ति",
+  "deityId": "mariamman",
+  "defaultTarget": 108,
+  "order": 56
+ },
+ {
+  "id": "chamundeshwari-mool",
+  "text": "Om Aim Hreem Kleem Chamundaye Vichche",
+  "textHi": "ॐ ऐं ह्रीं क्लीं चामुण्डायै विच्चे",
+  "deityId": "chamundeshwari",
+  "defaultTarget": 108,
+  "order": 57
+ },
+ {
+  "id": "raghavendra-mool",
+  "text": "Om Shri Raghavendraya Namah",
+  "textHi": "ॐ श्री राघवेन्द्राय नमः",
+  "deityId": "raghavendra",
+  "defaultTarget": 108,
+  "order": 58
+ },
+ {
+  "id": "jwala_ji-mool",
+  "text": "Jai Jwala Maa",
+  "textHi": "जय ज्वाला माँ",
+  "deityId": "jwala_ji",
+  "defaultTarget": 108,
+  "order": 59
+ },
+ {
+  "id": "chintpurni-mool",
+  "text": "Jai Maa Chintpurni",
+  "textHi": "जय माँ चिंतपूर्णी",
+  "deityId": "chintpurni",
+  "defaultTarget": 108,
+  "order": 60
+ },
+ {
+  "id": "balak_nath-mool",
+  "text": "Jai Baba Balak Nath",
+  "textHi": "जय बाबा बालक नाथ",
+  "deityId": "balak_nath",
+  "defaultTarget": 108,
+  "order": 61
+ },
+ {
+  "id": "valmiki-mool",
+  "text": "Om Shri Valmikaye Namah",
+  "textHi": "ॐ श्री वाल्मीकये नमः",
+  "deityId": "valmiki",
+  "defaultTarget": 108,
+  "order": 62
+ },
+ {
+  "id": "ravidas-mool",
+  "text": "Jai Guru Ravidas",
+  "textHi": "जय गुरु रविदास",
+  "deityId": "ravidas",
+  "defaultTarget": 108,
+  "order": 63
+ },
+ {
+  "id": "kabir-mool",
+  "text": "Sat Saheb",
+  "textHi": "सत साहेब",
+  "deityId": "kabir",
+  "defaultTarget": 108,
+  "order": 64
+ },
+ {
+  "id": "mirabai-mool",
+  "text": "Mere To Giridhar Gopal",
+  "textHi": "मेरे तो गिरधर गोपाल",
+  "deityId": "mirabai",
+  "defaultTarget": 108,
+  "order": 65
+ },
+ {
+  "id": "jhulelal-mool",
+  "text": "Ayo Lal Jhulelal",
+  "textHi": "आयो लाल झूलेलाल",
+  "deityId": "jhulelal",
+  "defaultTarget": 108,
+  "order": 66
+ },
+ {
+  "id": "vishwakarma-mool",
+  "text": "Om Vishwakarmane Namah",
+  "textHi": "ॐ विश्वकर्मणे नमः",
+  "deityId": "vishwakarma",
+  "defaultTarget": 108,
+  "order": 67
+ },
+ {
+  "id": "waheguru-mool",
+  "text": "Waheguru",
+  "textHi": "ਵਾਹਿਗੁਰੂ",
+  "deityId": "waheguru",
+  "defaultTarget": 108,
+  "order": 68
+ },
+ {
+  "id": "guru_nanak-mool",
+  "text": "Ik Onkar Satnam",
+  "textHi": "ੴ ਸਤਿ ਨਾਮੁ",
+  "deityId": "guru_nanak",
+  "defaultTarget": 108,
+  "order": 69
+ },
+ {
+  "id": "guru_gobind_singh-mool",
+  "text": "Waheguru Ji Ka Khalsa, Waheguru Ji Ki Fateh",
+  "textHi": "ਵਾਹਿਗੁਰੂ ਜੀ ਕਾ ਖ਼ਾਲਸਾ, ਵਾਹਿਗੁਰੂ ਜੀ ਕੀ ਫ਼ਤਹਿ",
+  "deityId": "guru_gobind_singh",
+  "defaultTarget": 108,
+  "order": 70
+ },
+ {
+  "id": "mahavir-mool",
+  "text": "Namo Arihantanam",
+  "textHi": "णमो अरिहंताणं",
+  "deityId": "mahavir",
+  "defaultTarget": 108,
+  "order": 71
+ },
+ {
+  "id": "parshvanath-mool",
+  "text": "Om Hreem Shri Parshvanathaya Namah",
+  "textHi": "ॐ ह्रीं श्री पार्श्वनाथाय नमः",
+  "deityId": "parshvanath",
+  "defaultTarget": 108,
+  "order": 72
+ },
+ {
+  "id": "rishabhdev-mool",
+  "text": "Om Hreem Shri Adinathaya Namah",
+  "textHi": "ॐ ह्रीं श्री आदिनाथाय नमः",
+  "deityId": "rishabhdev",
+  "defaultTarget": 108,
+  "order": 73
+ },
+ {
+  "id": "buddha-mool",
+  "text": "Buddham Saranam Gacchami",
+  "textHi": "बुद्धं शरणं गच्छामि",
+  "deityId": "buddha",
+  "defaultTarget": 108,
+  "order": 74
  }
 ]

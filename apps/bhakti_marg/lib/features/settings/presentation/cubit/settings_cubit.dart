@@ -1,7 +1,7 @@
 import 'package:clock/clock.dart';
 import 'package:equatable/equatable.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:material_ui/material_ui.dart' show ThemeMode;
+import 'package:material_ui/material_ui.dart' show Locale, ThemeMode;
 
 import '../../../../core/services/ads/ads_service.dart';
 import '../../../../core/services/haptics_service.dart';
@@ -57,6 +57,7 @@ class SettingsCubit extends Cubit<SettingsState> {
 
   Future<void> setThemeMode(AppThemeMode mode) => update((s) => s.copyWith(themeMode: mode));
   Future<void> setIshtaDeity(String id) => update((s) => s.copyWith(ishtaDeityId: id));
+  Future<void> setLanguage(String code) => update((s) => s.copyWith(languageCode: code));
   Future<void> setSound(bool v) => update((s) => s.copyWith(soundEnabled: v));
   Future<void> setHaptics(bool v) => update((s) => s.copyWith(hapticsEnabled: v));
   Future<void> setLocation(String name) => update((s) => s.copyWith(locationName: name));

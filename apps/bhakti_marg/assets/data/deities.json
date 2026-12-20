@@ -27,6 +27,27 @@
    "Laddoo",
    "Sindoor"
   ],
+  "tradition": "hindu",
+  "category": "deva",
+  "regions": [
+   "pan_india",
+   "maharashtra",
+   "karnataka",
+   "andhra"
+  ],
+  "names": {
+   "en": "Ganesha",
+   "hi": "श्री गणेश",
+   "mr": "श्री गणपती",
+   "pa": "ਸ਼੍ਰੀ ਗਣੇਸ਼",
+   "ta": "விநாயகர்",
+   "bn": "শ্রী গণেশ",
+   "gu": "શ્રી ગણેશ",
+   "or": "ଶ୍ରୀ ଗଣେଶ",
+   "te": "వినాయకుడు",
+   "kn": "ಗಣೇಶ",
+   "ml": "ഗണപതി"
+  },
   "order": 0,
   "imageUrl": ""
  },
@@ -58,6 +79,24 @@
    "Dhatura",
    "White flowers"
   ],
+  "tradition": "hindu",
+  "category": "deva",
+  "regions": [
+   "pan_india"
+  ],
+  "names": {
+   "en": "Shiva",
+   "hi": "भगवान शिव",
+   "mr": "भगवान शिव",
+   "pa": "ਭਗਵਾਨ ਸ਼ਿਵ",
+   "ta": "சிவபெருமான்",
+   "bn": "ভগবান শিব",
+   "gu": "ભગવાન શિવ",
+   "or": "ଭଗବାନ ଶିବ",
+   "te": "శివుడు",
+   "kn": "ಶಿವ",
+   "ml": "പരമശിവൻ"
+  },
   "order": 1,
   "imageUrl": ""
  },
@@ -88,6 +127,24 @@
    "Banana",
    "Yellow sweets"
   ],
+  "tradition": "hindu",
+  "category": "deva",
+  "regions": [
+   "pan_india"
+  ],
+  "names": {
+   "en": "Vishnu",
+   "hi": "भगवान विष्णु",
+   "mr": "भगवान विष्णु",
+   "pa": "ਭਗਵਾਨ ਵਿਸ਼ਨੂੰ",
+   "ta": "மகாவிஷ்ணு",
+   "bn": "ভগবান বিষ্ণু",
+   "gu": "ભગવાન વિષ્ણુ",
+   "or": "ଭଗବାନ ବିଷ୍ଣୁ",
+   "te": "భగవాన్ విష్ణు",
+   "kn": "ಭಗವಾನ್ ವಿಷ್ಣು",
+   "ml": "ഭഗവാൻ വിഷ്ണു"
+  },
   "order": 2,
   "imageUrl": ""
  },
@@ -119,6 +176,28 @@
    "Flute",
    "Panchamrit"
   ],
+  "tradition": "hindu",
+  "category": "avatar",
+  "regions": [
+   "pan_india",
+   "up",
+   "gujarat",
+   "bengal",
+   "odisha"
+  ],
+  "names": {
+   "en": "Krishna",
+   "hi": "श्री कृष्ण",
+   "mr": "श्री कृष्ण",
+   "pa": "ਸ਼੍ਰੀ ਕ੍ਰਿਸ਼ਨ",
+   "ta": "ஸ்ரீ கிருஷ்ணர்",
+   "bn": "শ্রী কৃষ্ণ",
+   "gu": "શ્રી કૃષ્ણ",
+   "or": "ଶ୍ରୀ କୃଷ୍ଣ",
+   "te": "శ్రీ కృష్ణుడు",
+   "kn": "ಶ್ರೀ ಕೃಷ್ಣ",
+   "ml": "ശ്രീകൃഷ്ണൻ"
+  },
   "order": 3,
   "imageUrl": ""
  },
@@ -148,6 +227,26 @@
    "Fruits",
    "Yellow flowers"
   ],
+  "tradition": "hindu",
+  "category": "avatar",
+  "regions": [
+   "pan_india",
+   "up",
+   "bihar"
+  ],
+  "names": {
+   "en": "Rama",
+   "hi": "श्री राम",
+   "mr": "श्री राम",
+   "pa": "ਸ਼੍ਰੀ ਰਾਮ",
+   "ta": "ஸ்ரீ ராமர்",
+   "bn": "শ্রী রাম",
+   "gu": "શ્રી રામ",
+   "or": "ଶ୍ରୀ ରାମ",
+   "te": "శ్రీ రాముడు",
+   "kn": "ಶ್ರೀ ರಾಮ",
+   "ml": "ശ്രീരാമൻ"
+  },
   "order": 4,
   "imageUrl": ""
  },
@@ -180,6 +279,28 @@
    "Red flowers",
    "Gud-chana"
   ],
+  "tradition": "hindu",
+  "category": "deva",
+  "regions": [
+   "pan_india",
+   "up",
+   "rajasthan",
+   "andhra",
+   "karnataka"
+  ],
+  "names": {
+   "en": "Hanuman",
+   "hi": "श्री हनुमान",
+   "mr": "मारुती",
+   "pa": "ਸ਼੍ਰੀ ਹਨੂਮਾਨ",
+   "ta": "ஆஞ்சநேயர்",
+   "bn": "শ্রী হনুমান",
+   "gu": "શ્રી હનુમાન",
+   "or": "ଶ୍ରୀ ହନୁମାନ",
+   "te": "ఆంజనేయ స్వామి",
+   "kn": "ಆಂಜನೇಯ",
+   "ml": "ശ്രീ ഹനുമാൻ"
+  },
   "order": 5,
   "imageUrl": ""
  },
@@ -211,6 +332,26 @@
    "Halwa-puri",
    "Sindoor"
   ],
+  "tradition": "hindu",
+  "category": "devi",
+  "regions": [
+   "pan_india",
+   "bengal",
+   "assam"
+  ],
+  "names": {
+   "en": "Durga",
+   "hi": "माँ दुर्गा",
+   "mr": "माँ दुर्गा",
+   "pa": "ਮਾਂ ਦੁਰਗਾ",
+   "ta": "துர்கை அம்மன்",
+   "bn": "মা দুর্গা",
+   "gu": "મા દુર્ગા",
+   "or": "ମା ଦୁର୍ଗା",
+   "te": "మా దుర్గా",
+   "kn": "ಮಾ ದುರ್ಗಾ",
+   "ml": "മാ ദുര്ഗാ"
+  },
   "order": 6,
   "imageUrl": ""
  },
@@ -241,6 +382,25 @@
    "Kumkum",
    "White sweets"
   ],
+  "tradition": "hindu",
+  "category": "devi",
+  "regions": [
+   "pan_india",
+   "maharashtra"
+  ],
+  "names": {
+   "en": "Lakshmi",
+   "hi": "माँ लक्ष्मी",
+   "mr": "माँ लक्ष्मी",
+   "pa": "ਮਾਂ ਲਕਸ਼ਮੀ",
+   "ta": "மகாலட்சுமி",
+   "bn": "মা লক্ষ্মী",
+   "gu": "મા લક્ષ્મી",
+   "or": "ମା ଲକ୍ଷ୍ମୀ",
+   "te": "మా లక్ష్మీ",
+   "kn": "ಮಾ ಲಕ್ಷ್ಮೀ",
+   "ml": "മാ ലക്ഷ്മീ"
+  },
   "order": 7,
   "imageUrl": ""
  },
@@ -270,6 +430,25 @@
    "Yellow sweets",
    "Kesar kheer"
   ],
+  "tradition": "hindu",
+  "category": "devi",
+  "regions": [
+   "pan_india",
+   "bengal"
+  ],
+  "names": {
+   "en": "Saraswati",
+   "hi": "माँ सरस्वती",
+   "mr": "माँ सरस्वती",
+   "pa": "ਮਾਂ ਸਰਸਵਤੀ",
+   "ta": "சரஸ்வதி தேவி",
+   "bn": "মা সরস্বতী",
+   "gu": "મા સરસ્વતી",
+   "or": "ମା ସରସ୍ୱତୀ",
+   "te": "మా సరస్వతీ",
+   "kn": "ಮಾ ಸರಸ್ವತೀ",
+   "ml": "മാ സരസ്വതീ"
+  },
   "order": 8,
   "imageUrl": ""
  },
@@ -299,6 +478,26 @@
    "Lemon garland",
    "Incense"
   ],
+  "tradition": "hindu",
+  "category": "devi",
+  "regions": [
+   "bengal",
+   "assam",
+   "odisha"
+  ],
+  "names": {
+   "en": "Kali",
+   "hi": "माँ काली",
+   "mr": "माँ काली",
+   "pa": "ਮਾਂ ਕਾਲੀ",
+   "ta": "காளி அம்மன்",
+   "bn": "মা কালী",
+   "gu": "મા કાલી",
+   "or": "ମା କାଲୀ",
+   "te": "మా కాలీ",
+   "kn": "ಮಾ ಕಾಲೀ",
+   "ml": "മാ കാലീ"
+  },
   "order": 9,
   "imageUrl": ""
  },
@@ -329,6 +528,25 @@
    "Flowers",
    "Fruits"
   ],
+  "tradition": "hindu",
+  "category": "devi",
+  "regions": [
+   "pan_india",
+   "himalaya"
+  ],
+  "names": {
+   "en": "Parvati",
+   "hi": "माँ पार्वती",
+   "mr": "माँ पार्वती",
+   "pa": "ਮਾਂ ਪਾਰਵਤੀ",
+   "ta": "பார்வதி தேவி",
+   "bn": "মা পার্বতী",
+   "gu": "મા પાર્વતી",
+   "or": "ମା ପାର୍ୱତୀ",
+   "te": "మా పార్వతీ",
+   "kn": "ಮಾ ಪಾರ್ವತೀ",
+   "ml": "മാ പാര്വതീ"
+  },
   "order": 10,
   "imageUrl": ""
  },
@@ -358,6 +576,26 @@
    "Wheat",
    "Red sandalwood"
   ],
+  "tradition": "hindu",
+  "category": "deva",
+  "regions": [
+   "pan_india",
+   "bihar",
+   "odisha"
+  ],
+  "names": {
+   "en": "Surya",
+   "hi": "सूर्य देव",
+   "mr": "सूर्य देव",
+   "pa": "ਸੂਰਜ ਦੇਵਤਾ",
+   "ta": "சூரிய பகவான்",
+   "bn": "সূর্য দেব",
+   "gu": "સૂર્ય દેવ",
+   "or": "ସୂର୍ଯ ଦେବ",
+   "te": "సూర్య దేవ్",
+   "kn": "ಸೂರ್ಯ ದೇವ್",
+   "ml": "സൂര്യ ദേവ്"
+  },
   "order": 11,
   "imageUrl": ""
  },
@@ -386,6 +624,25 @@
    "Blue flowers",
    "Black urad"
   ],
+  "tradition": "hindu",
+  "category": "deva",
+  "regions": [
+   "pan_india",
+   "maharashtra"
+  ],
+  "names": {
+   "en": "Shani Dev",
+   "hi": "शनि देव",
+   "mr": "शनि देव",
+   "pa": "ਸ਼ਨੀ ਦੇਵ",
+   "ta": "சனி பகவான்",
+   "bn": "শনি দেব",
+   "gu": "શનિ દેવ",
+   "or": "ଶନି ଦେବ",
+   "te": "శని దేవ్",
+   "kn": "ಶನಿ ದೇವ್",
+   "ml": "ശനി ദേവ്"
+  },
   "order": 12,
   "imageUrl": ""
  },
@@ -415,6 +672,26 @@
    "Fruits",
    "Vel"
   ],
+  "tradition": "hindu",
+  "category": "deva",
+  "regions": [
+   "tamil_nadu",
+   "kerala",
+   "karnataka"
+  ],
+  "names": {
+   "en": "Kartikeya",
+   "hi": "भगवान कार्तिकेय",
+   "mr": "कार्तिकेय",
+   "pa": "ਭਗਵਾਨ ਕਾਰਤਿਕੇਯ",
+   "ta": "முருகன்",
+   "bn": "ভগবান কার্তিকেয়",
+   "gu": "ભગવાન કાર્તિકેય",
+   "or": "ଭଗବାନ କାର୍ତିକେୟ",
+   "te": "సుబ్రహ్మణ్య స్వామి",
+   "kn": "ಸುಬ್ರಹ್ಮಣ್ಯ",
+   "ml": "മുരുകൻ"
+  },
   "order": 13,
   "imageUrl": ""
  },
@@ -443,6 +720,26 @@
    "Lotus",
    "Camphor"
   ],
+  "tradition": "hindu",
+  "category": "avatar",
+  "regions": [
+   "andhra",
+   "karnataka",
+   "tamil_nadu"
+  ],
+  "names": {
+   "en": "Venkateswara",
+   "hi": "श्री वेंकटेश्वर",
+   "mr": "श्री बालाजी",
+   "pa": "ਸ਼੍ਰੀ ਵੈਂਕਟੇਸ਼ਵਰ",
+   "ta": "ஸ்ரீ வெங்கடேஸ்வரர்",
+   "bn": "শ্রী বেঙ্কটেশ্বর",
+   "gu": "શ્રી વેંકટેશ્વર",
+   "or": "ଶ୍ରୀ ବେଙ୍କଟେଶ୍ୱର",
+   "te": "శ్రీ వేంకటేశ్వర స్వామి",
+   "kn": "ಶ್ರೀ ವೆಂಕಟೇಶ್ವರ",
+   "ml": "ശ്രീ വേങ്കടേശ്വർ"
+  },
   "order": 14,
   "imageUrl": ""
  },
@@ -471,7 +768,2432 @@
    "Flowers",
    "Khaja"
   ],
+  "tradition": "hindu",
+  "category": "avatar",
+  "regions": [
+   "odisha",
+   "bengal"
+  ],
+  "names": {
+   "en": "Jagannath",
+   "hi": "श्री जगन्नाथ",
+   "mr": "श्री जगन्नाथ",
+   "pa": "ਸ਼੍ਰੀ ਜਗਨਨਾਥ",
+   "ta": "ஸ்ரீ ஜெகந்நாதர்",
+   "bn": "প্রভু জগন্নাথ",
+   "gu": "શ્રી જગન્નાથ",
+   "or": "ମହାପ୍ରଭୁ ଜଗନ୍ନାଥ",
+   "te": "శ్రీ జగన్నాథ్",
+   "kn": "ಶ್ರೀ ಜಗನ್ನಾಥ್",
+   "ml": "ശ്രീ ജഗന്നാഥ്"
+  },
   "order": 15,
+  "imageUrl": ""
+ },
+ {
+  "id": "radha",
+  "name": "Radha",
+  "nameHi": "श्री राधा",
+  "title": "Radharani · Queen of Vrindavan",
+  "symbol": "राधे",
+  "primaryColor": "#C2185B",
+  "secondaryColor": "#F2C14E",
+  "description": "The eternal beloved of Shri Krishna, worshipped as the embodiment of pure devotion. In Braj, devotees greet each other with 'Radhe Radhe'.",
+  "mantra": "Radhe Radhe",
+  "mantraHi": "राधे राधे",
+  "otherNames": [
+   "Radharani",
+   "Kishori",
+   "Shyama",
+   "Vrindavaneshwari"
+  ],
+  "weekdays": [
+   5
+  ],
+  "offerings": [
+   "Makhan mishri",
+   "Rose",
+   "Tulsi",
+   "Kheer"
+  ],
+  "tradition": "hindu",
+  "category": "devi",
+  "regions": [
+   "up",
+   "bengal",
+   "pan_india"
+  ],
+  "names": {
+   "en": "Radha",
+   "hi": "श्री राधा",
+   "mr": "श्री राधा",
+   "pa": "ਸ਼੍ਰੀ ਰਾਧਾ",
+   "ta": "ஸ்ரீ ராதா",
+   "bn": "শ্রী রাধা",
+   "gu": "શ્રી રાધા",
+   "or": "ଶ୍ରୀ ରାଧା",
+   "te": "శ్రీ రాధా",
+   "kn": "ಶ್ರೀ ರಾಧಾ",
+   "ml": "ശ്രീ രാധാ"
+  },
+  "order": 16,
+  "imageUrl": ""
+ },
+ {
+  "id": "sita",
+  "name": "Sita",
+  "nameHi": "माता सीता",
+  "title": "Janaki · Mother of the earth",
+  "symbol": "सीता",
+  "primaryColor": "#B5446E",
+  "secondaryColor": "#F0A04B",
+  "description": "Daughter of King Janaka and consort of Shri Rama, revered for her purity, strength and patience. Sita Navami celebrates her appearance.",
+  "mantra": "Om Shri Sitayai Namah",
+  "mantraHi": "ॐ श्री सीतायै नमः",
+  "otherNames": [
+   "Janaki",
+   "Vaidehi",
+   "Maithili",
+   "Siya"
+  ],
+  "weekdays": [
+   5
+  ],
+  "offerings": [
+   "Red chunri",
+   "Sindoor",
+   "Fruits",
+   "Flowers"
+  ],
+  "tradition": "hindu",
+  "category": "devi",
+  "regions": [
+   "up",
+   "bihar",
+   "pan_india"
+  ],
+  "names": {
+   "en": "Sita",
+   "hi": "माता सीता",
+   "mr": "माता सीता",
+   "pa": "ਮਾਤਾ ਸੀਤਾ",
+   "ta": "சீதா தேவி",
+   "bn": "মাতা সীতা",
+   "gu": "માતા સીતા",
+   "or": "ମାତା ସୀତା",
+   "te": "మాతా సీతా",
+   "kn": "ಮಾತಾ ಸೀತಾ",
+   "ml": "മാതാ സീതാ"
+  },
+  "order": 17,
+  "imageUrl": ""
+ },
+ {
+  "id": "brahma",
+  "name": "Brahma",
+  "nameHi": "भगवान ब्रह्मा",
+  "title": "Srishtikarta · The creator",
+  "symbol": "ॐ",
+  "primaryColor": "#A86B1F",
+  "secondaryColor": "#E9C46A",
+  "description": "The four-faced creator of the Trimurti, born from the lotus of Vishnu's navel. His most famous temple is at Pushkar in Rajasthan.",
+  "mantra": "Om Brahmane Namah",
+  "mantraHi": "ॐ ब्रह्मणे नमः",
+  "otherNames": [
+   "Prajapati",
+   "Chaturmukha",
+   "Vidhata"
+  ],
+  "weekdays": [],
+  "offerings": [
+   "Lotus",
+   "White flowers",
+   "Ghee lamp"
+  ],
+  "tradition": "hindu",
+  "category": "deva",
+  "regions": [
+   "rajasthan",
+   "pan_india"
+  ],
+  "names": {
+   "en": "Brahma",
+   "hi": "भगवान ब्रह्मा",
+   "mr": "भगवान ब्रह्मा",
+   "pa": "ਭਗਵਾਨ ਬ੍ਰਹਮਾ",
+   "ta": "பிரம்மா",
+   "bn": "ভগবান ব্রহ্মা",
+   "gu": "ભગવાન બ્રહ્મા",
+   "or": "ଭଗବାନ ବ୍ରହ୍ମା",
+   "te": "భగవాన్ బ్రహ్మా",
+   "kn": "ಭಗವಾನ್ ಬ್ರಹ್ಮಾ",
+   "ml": "ഭഗവാൻ ബ്രഹ്മാ"
+  },
+  "order": 18,
+  "imageUrl": ""
+ },
+ {
+  "id": "narasimha",
+  "name": "Narasimha",
+  "nameHi": "भगवान नरसिंह",
+  "title": "Protector of devotees",
+  "symbol": "ॐ",
+  "primaryColor": "#C2410C",
+  "secondaryColor": "#FBBF24",
+  "description": "The half-man, half-lion avatar of Vishnu who appeared from a pillar to protect the child devotee Prahlad from Hiranyakashipu.",
+  "mantra": "Om Namo Bhagavate Narasimhaya",
+  "mantraHi": "ॐ नमो भगवते नरसिंहाय",
+  "otherNames": [
+   "Narasimha",
+   "Nrisimha",
+   "Lakshmi Narasimha"
+  ],
+  "weekdays": [
+   6
+  ],
+  "offerings": [
+   "Panakam",
+   "Tulsi",
+   "Jaggery",
+   "Flowers"
+  ],
+  "tradition": "hindu",
+  "category": "avatar",
+  "regions": [
+   "andhra",
+   "karnataka",
+   "tamil_nadu",
+   "odisha"
+  ],
+  "names": {
+   "en": "Narasimha",
+   "hi": "भगवान नरसिंह",
+   "mr": "भगवान नरसिंह",
+   "pa": "ਭਗਵਾਨ ਨਰਸਿੰਘ",
+   "ta": "நரசிம்மர்",
+   "bn": "ভগবান নরসিংহ",
+   "gu": "ભગવાન નરસિંહ",
+   "or": "ଭଗବାନ ନରସିଂହ",
+   "te": "భగవాన్ నరసింహ్",
+   "kn": "ಭಗವಾನ್ ನರಸಿಂಹ್",
+   "ml": "ഭഗവാൻ നരസിംഹ്"
+  },
+  "order": 19,
+  "imageUrl": ""
+ },
+ {
+  "id": "ganga",
+  "name": "Ganga Maa",
+  "nameHi": "माँ गंगा",
+  "title": "The purifying river goddess",
+  "symbol": "गं",
+  "primaryColor": "#0E7490",
+  "secondaryColor": "#F2C14E",
+  "description": "The holy river who descended from heaven through Shiva's locks at the prayer of Bhagiratha. A dip in the Ganga is believed to wash away sins.",
+  "mantra": "Om Namo Gangayai Vishwarupinyai Narayanyai Namo Namah",
+  "mantraHi": "ॐ नमो गङ्गायै विश्वरूपिण्यै नारायण्यै नमो नमः",
+  "otherNames": [
+   "Bhagirathi",
+   "Jahnavi",
+   "Mandakini"
+  ],
+  "weekdays": [],
+  "offerings": [
+   "Diya on leaf boat",
+   "Flowers",
+   "Milk"
+  ],
+  "tradition": "hindu",
+  "category": "sacred",
+  "regions": [
+   "up",
+   "himalaya",
+   "bihar",
+   "bengal"
+  ],
+  "names": {
+   "en": "Ganga Maa",
+   "hi": "माँ गंगा",
+   "mr": "माँ गंगा",
+   "pa": "ਗੰਗਾ ਮਾਂ",
+   "ta": "கங்கா தேவி",
+   "bn": "মা গঙ্গা",
+   "gu": "મા ગંગા",
+   "or": "ମା ଗଙ୍ଗା",
+   "te": "మా గంగా",
+   "kn": "ಮಾ ಗಂಗಾ",
+   "ml": "മാ ഗങ്ഗാ"
+  },
+  "order": 20,
+  "imageUrl": ""
+ },
+ {
+  "id": "gayatri",
+  "name": "Gayatri Mata",
+  "nameHi": "माँ गायत्री",
+  "title": "Vedamata · Mother of the Vedas",
+  "symbol": "ॐ",
+  "primaryColor": "#D97706",
+  "secondaryColor": "#FDE68A",
+  "description": "The goddess personifying the Gayatri mantra, the most revered verse of the Rig Veda, recited at sunrise and sunset for wisdom and light.",
+  "mantra": "Om Bhur Bhuvah Svah",
+  "mantraHi": "ॐ भूर्भुवः स्वः",
+  "otherNames": [
+   "Savitri",
+   "Vedamata"
+  ],
+  "weekdays": [
+   7
+  ],
+  "offerings": [
+   "Arghya to the sun",
+   "Yellow flowers",
+   "Ghee lamp"
+  ],
+  "tradition": "hindu",
+  "category": "devi",
+  "regions": [
+   "pan_india"
+  ],
+  "names": {
+   "en": "Gayatri Mata",
+   "hi": "माँ गायत्री",
+   "mr": "माँ गायत्री",
+   "pa": "ਗਾਇਤਰੀ ਮਾਤਾ",
+   "ta": "காயத்ரி தேவி",
+   "bn": "মা গায়ত্রী",
+   "gu": "મા ગાયત્રી",
+   "or": "ମା ଗାୟତ୍ରୀ",
+   "te": "మా గాయత్రీ",
+   "kn": "ಮಾ ಗಾಯತ್ರೀ",
+   "ml": "മാ ഗായത്രീ"
+  },
+  "order": 21,
+  "imageUrl": ""
+ },
+ {
+  "id": "annapurna",
+  "name": "Annapurna",
+  "nameHi": "माँ अन्नपूर्णा",
+  "title": "Goddess of nourishment",
+  "symbol": "अं",
+  "primaryColor": "#B45309",
+  "secondaryColor": "#FCD34D",
+  "description": "A form of Parvati who feeds the world, worshipped in Kashi. Devotees thank her before meals and pray that no home goes hungry.",
+  "mantra": "Om Annapurnayai Namah",
+  "mantraHi": "ॐ अन्नपूर्णायै नमः",
+  "otherNames": [
+   "Annapoorneshwari",
+   "Annada"
+  ],
+  "weekdays": [
+   5
+  ],
+  "offerings": [
+   "Rice",
+   "Kheer",
+   "Grains",
+   "Flowers"
+  ],
+  "tradition": "hindu",
+  "category": "devi",
+  "regions": [
+   "up",
+   "karnataka",
+   "pan_india"
+  ],
+  "names": {
+   "en": "Annapurna",
+   "hi": "माँ अन्नपूर्णा",
+   "mr": "माँ अन्नपूर्णा",
+   "pa": "ਮਾਂ ਅੰਨਪੂਰਨਾ",
+   "ta": "அன்னபூரணி",
+   "bn": "মা অন্নপূর্ণা",
+   "gu": "મા અન્નપૂર્ણા",
+   "or": "ମା ଅନ୍ନପୂର୍ଣା",
+   "te": "మా అన్నపూర్ణా",
+   "kn": "ಮಾ ಅನ್ನಪೂರ್ಣಾ",
+   "ml": "മാ അന്നപൂര്ണാ"
+  },
+  "order": 22,
+  "imageUrl": ""
+ },
+ {
+  "id": "santoshi",
+  "name": "Santoshi Maa",
+  "nameHi": "संतोषी माँ",
+  "title": "Goddess of contentment",
+  "symbol": "मां",
+  "primaryColor": "#DC2626",
+  "secondaryColor": "#FBBF24",
+  "description": "The mother of contentment, worshipped on sixteen Fridays with gud-chana. Those keeping her vrat avoid sour food on Friday.",
+  "mantra": "Jai Santoshi Maa",
+  "mantraHi": "जय संतोषी माँ",
+  "otherNames": [
+   "Santoshi Mata"
+  ],
+  "weekdays": [
+   5
+  ],
+  "offerings": [
+   "Gud-chana",
+   "Red flowers",
+   "Ghee lamp"
+  ],
+  "tradition": "hindu",
+  "category": "devi",
+  "regions": [
+   "up",
+   "rajasthan",
+   "pan_india"
+  ],
+  "names": {
+   "en": "Santoshi Maa",
+   "hi": "संतोषी माँ",
+   "mr": "संतोषी माँ",
+   "pa": "ਸੰਤੋਸ਼ੀ ਮਾਂ",
+   "ta": "சந்தோஷி மாதா",
+   "bn": "সন্তোষী মা",
+   "gu": "સંતોષી મા",
+   "or": "ସନ୍ତୋଷୀ ମା",
+   "te": "సంతోషీ మా",
+   "kn": "ಸಂತೋಷೀ ಮಾ",
+   "ml": "സന്തോഷീ മാ"
+  },
+  "order": 23,
+  "imageUrl": ""
+ },
+ {
+  "id": "vaishno",
+  "name": "Vaishno Devi",
+  "nameHi": "माता वैष्णो देवी",
+  "title": "Mata Rani of Trikuta",
+  "symbol": "मां",
+  "primaryColor": "#BE123C",
+  "secondaryColor": "#F59E0B",
+  "description": "The mother goddess who resides as three pindis in a cave on Trikuta hill in Jammu, visited by millions who greet each other with 'Jai Mata Di'.",
+  "mantra": "Jai Mata Di",
+  "mantraHi": "जय माता दी",
+  "otherNames": [
+   "Mata Rani",
+   "Sherawali",
+   "Trikuta"
+  ],
+  "weekdays": [
+   2,
+   5
+  ],
+  "offerings": [
+   "Red chunri",
+   "Coconut",
+   "Halwa-chana",
+   "Flowers"
+  ],
+  "tradition": "hindu",
+  "category": "devi",
+  "regions": [
+   "himalaya",
+   "punjab",
+   "pan_india"
+  ],
+  "names": {
+   "en": "Vaishno Devi",
+   "hi": "माता वैष्णो देवी",
+   "mr": "माता वैष्णो देवी",
+   "pa": "ਮਾਤਾ ਵੈਸ਼ਣੋ ਦੇਵੀ",
+   "ta": "வைஷ்ணோ தேவி",
+   "bn": "মাতা বৈষ্ণো দেবী",
+   "gu": "માતા વૈષ્ણો દેવી",
+   "or": "ମାତା ବୈଷ୍ଣୋ ଦେବୀ",
+   "te": "మాతా వైష్ణో దేవీ",
+   "kn": "ಮಾತಾ ವೈಷ್ಣೋ ದೇವೀ",
+   "ml": "മാതാ വൈഷ്ണോ ദേവീ"
+  },
+  "order": 24,
+  "imageUrl": ""
+ },
+ {
+  "id": "bhairav",
+  "name": "Kaal Bhairav",
+  "nameHi": "श्री काल भैरव",
+  "title": "Kotwal of Kashi",
+  "symbol": "ॐ",
+  "primaryColor": "#1F2937",
+  "secondaryColor": "#DC2626",
+  "description": "The fierce form of Shiva who guards Kashi and the faithful. Devotees seek his protection from fear and negativity on Kaal Bhairav Ashtami.",
+  "mantra": "Om Kaal Bhairavaya Namah",
+  "mantraHi": "ॐ काल भैरवाय नमः",
+  "otherNames": [
+   "Bhairavnath",
+   "Kshetrapal"
+  ],
+  "weekdays": [
+   7,
+   2
+  ],
+  "offerings": [
+   "Mustard oil lamp",
+   "Black sesame",
+   "Imarti",
+   "Coconut"
+  ],
+  "tradition": "hindu",
+  "category": "deva",
+  "regions": [
+   "up",
+   "maharashtra",
+   "pan_india"
+  ],
+  "names": {
+   "en": "Kaal Bhairav",
+   "hi": "श्री काल भैरव",
+   "mr": "श्री काल भैरव",
+   "pa": "ਸ਼੍ਰੀ ਕਾਲ ਭੈਰਵ",
+   "ta": "கால பைரவர்",
+   "bn": "শ্রী কাল ভৈরব",
+   "gu": "શ્રી કાલ ભૈરવ",
+   "or": "ଶ୍ରୀ କାଲ ଭୈରବ",
+   "te": "శ్రీ కాల్ భైరవ్",
+   "kn": "ಶ್ರೀ ಕಾಲ್ ಭೈರವ್",
+   "ml": "ശ്രീ കാൽ ഭൈരവ്"
+  },
+  "order": 25,
+  "imageUrl": ""
+ },
+ {
+  "id": "dattatreya",
+  "name": "Dattatreya",
+  "nameHi": "श्री दत्तात्रेय",
+  "title": "Gurudev · The universal teacher",
+  "symbol": "ॐ",
+  "primaryColor": "#7C2D12",
+  "secondaryColor": "#F59E0B",
+  "description": "The three-headed form of Brahma, Vishnu and Shiva, the Adi Guru of yogis. Deeply loved in Maharashtra, Karnataka and Gujarat, especially at Ganagapur and Girnar.",
+  "mantra": "Digambara Digambara Shripad Vallabh Digambara",
+  "mantraHi": "दिगंबरा दिगंबरा श्रीपाद वल्लभ दिगंबरा",
+  "otherNames": [
+   "Datta",
+   "Gurudev Datta",
+   "Avadhuta"
+  ],
+  "weekdays": [
+   4
+  ],
+  "offerings": [
+   "Yellow flowers",
+   "Ghevda bhaji",
+   "Fruits"
+  ],
+  "tradition": "hindu",
+  "category": "deva",
+  "regions": [
+   "maharashtra",
+   "karnataka",
+   "gujarat",
+   "andhra"
+  ],
+  "names": {
+   "en": "Dattatreya",
+   "hi": "श्री दत्तात्रेय",
+   "mr": "श्री दत्तात्रेय",
+   "pa": "ਸ਼੍ਰੀ ਦੱਤਾਤ੍ਰੇਯ",
+   "ta": "தத்தாத்ரேயர்",
+   "bn": "শ্রী দত্তাত্রেয়",
+   "gu": "શ્રી દત્તાત્રેય",
+   "or": "ଶ୍ରୀ ଦତ୍ତାତ୍ରେୟ",
+   "te": "శ్రీ దత్తాత్రేయ్",
+   "kn": "ಶ್ರೀ ದತ್ತಾತ್ರೇಯ್",
+   "ml": "ശ്രീ ദത്താത്രേയ്"
+  },
+  "order": 26,
+  "imageUrl": ""
+ },
+ {
+  "id": "tulsi",
+  "name": "Tulsi Mata",
+  "nameHi": "तुलसी माता",
+  "title": "The sacred basil",
+  "symbol": "तु",
+  "primaryColor": "#15803D",
+  "secondaryColor": "#A3E635",
+  "description": "Holy basil, beloved of Vishnu and Krishna, grown in the courtyard of Hindu homes. Lighting a lamp at the tulsi every evening is a daily ritual.",
+  "mantra": "Om Tulasyai Namah",
+  "mantraHi": "ॐ तुलस्यै नमः",
+  "otherNames": [
+   "Vrinda",
+   "Vishnupriya"
+  ],
+  "weekdays": [],
+  "offerings": [
+   "Water",
+   "Ghee lamp",
+   "Red chunri",
+   "Parikrama"
+  ],
+  "tradition": "hindu",
+  "category": "sacred",
+  "regions": [
+   "pan_india"
+  ],
+  "names": {
+   "en": "Tulsi Mata",
+   "hi": "तुलसी माता",
+   "mr": "तुलसी माता",
+   "pa": "ਤੁਲਸੀ ਮਾਤਾ",
+   "ta": "துளசி தேவி",
+   "bn": "তুলসী মাতা",
+   "gu": "તુલસી માતા",
+   "or": "ତୁଲସୀ ମାତା",
+   "te": "తులసీ మాతా",
+   "kn": "ತುಲಸೀ ಮಾತಾ",
+   "ml": "തുലസീ മാതാ"
+  },
+  "order": 27,
+  "imageUrl": ""
+ },
+ {
+  "id": "navagraha",
+  "name": "Navagraha",
+  "nameHi": "नवग्रह",
+  "title": "The nine celestial influencers",
+  "symbol": "९",
+  "primaryColor": "#334155",
+  "secondaryColor": "#EAB308",
+  "description": "Surya, Chandra, Mangal, Budh, Guru, Shukra, Shani, Rahu and Ketu. Navagraha shrines are found in most South Indian Shiva temples.",
+  "mantra": "Om Navagrahaya Namah",
+  "mantraHi": "ॐ नवग्रहाय नमः",
+  "otherNames": [
+   "Nine planets"
+  ],
+  "weekdays": [
+   6
+  ],
+  "offerings": [
+   "Nine grains",
+   "Nine coloured cloths",
+   "Lamps"
+  ],
+  "tradition": "hindu",
+  "category": "deva",
+  "regions": [
+   "tamil_nadu",
+   "pan_india"
+  ],
+  "names": {
+   "en": "Navagraha",
+   "hi": "नवग्रह",
+   "mr": "नवग्रह",
+   "pa": "ਨਵਗ੍ਰਹਿ",
+   "ta": "நவக்கிரகங்கள்",
+   "bn": "নবগ্রহ",
+   "gu": "નવગ્રહ",
+   "or": "ନବଗ୍ରହ",
+   "te": "నవగ్రహ్",
+   "kn": "ನವಗ್ರಹ್",
+   "ml": "നവഗ്രഹ്"
+  },
+  "order": 28,
+  "imageUrl": ""
+ },
+ {
+  "id": "khatu_shyam",
+  "name": "Khatu Shyam",
+  "nameHi": "श्री खाटू श्याम",
+  "title": "Haare ka Sahara",
+  "symbol": "श्याम",
+  "primaryColor": "#1E3A8A",
+  "secondaryColor": "#F59E0B",
+  "description": "Barbarika, grandson of Bhima, who offered his head to Krishna and was blessed to be worshipped as Shyam. His temple at Khatu in Rajasthan draws huge crowds on Phalgun Ekadashi.",
+  "mantra": "Jai Shri Shyam",
+  "mantraHi": "जय श्री श्याम",
+  "otherNames": [
+   "Shyam Baba",
+   "Barbarika",
+   "Sheesh ke Daani"
+  ],
+  "weekdays": [],
+  "offerings": [
+   "Rose",
+   "Churma",
+   "Ittar",
+   "Nishan flag"
+  ],
+  "tradition": "hindu",
+  "category": "deva",
+  "regions": [
+   "rajasthan",
+   "haryana",
+   "pan_india"
+  ],
+  "names": {
+   "en": "Khatu Shyam",
+   "hi": "श्री खाटू श्याम",
+   "mr": "श्री खाटू श्याम",
+   "pa": "ਸ਼੍ਰੀ ਖਾਟੂ ਸ਼ਿਆਮ",
+   "ta": "காட்டு ஷ்யாம்",
+   "bn": "শ্রী খাটূ শ্যাম",
+   "gu": "શ્રી ખાટૂ શ્યામ",
+   "or": "ଶ୍ରୀ ଖାଟୂ ଶ୍ଯାମ",
+   "te": "శ్రీ ఖాటూ శ్యామ్",
+   "kn": "ಶ್ರೀ ಖಾಟೂ ಶ್ಯಾಮ್",
+   "ml": "ശ്രീ ഖാടൂ ശ്യാമ്"
+  },
+  "order": 29,
+  "imageUrl": ""
+ },
+ {
+  "id": "ramdevji",
+  "name": "Baba Ramdev",
+  "nameHi": "बाबा रामदेव",
+  "title": "Ramsa Pir of Runicha",
+  "symbol": "ॐ",
+  "primaryColor": "#0F766E",
+  "secondaryColor": "#FBBF24",
+  "description": "A 14th-century saint of Rajasthan revered by people of all faiths for his compassion towards the poor. His samadhi is at Ramdevra near Pokhran.",
+  "mantra": "Jai Baba Ramdev",
+  "mantraHi": "जय बाबा रामदेव",
+  "otherNames": [
+   "Ramsa Pir",
+   "Ramdevji",
+   "Runiche ra Dhani"
+  ],
+  "weekdays": [],
+  "offerings": [
+   "Cloth horse",
+   "Churma",
+   "Coconut"
+  ],
+  "tradition": "hindu",
+  "category": "saint",
+  "regions": [
+   "rajasthan",
+   "gujarat"
+  ],
+  "names": {
+   "en": "Baba Ramdev",
+   "hi": "बाबा रामदेव",
+   "mr": "बाबा रामदेव",
+   "pa": "ਬਾਬਾ ਰਾਮਦੇਵ",
+   "ta": "பாபா ராம்தேவ்",
+   "bn": "বাবা রামদেব",
+   "gu": "બાબા રામદેવ",
+   "or": "ବାବା ରାମଦେବ",
+   "te": "బాబా రామదేవ్",
+   "kn": "ಬಾಬಾ ರಾಮದೇವ್",
+   "ml": "ബാബാ രാമദേവ്"
+  },
+  "order": 30,
+  "imageUrl": ""
+ },
+ {
+  "id": "chhathi_maiya",
+  "name": "Chhathi Maiya",
+  "nameHi": "छठी मैया",
+  "title": "Mother of Chhath",
+  "symbol": "☀",
+  "primaryColor": "#EA580C",
+  "secondaryColor": "#FACC15",
+  "description": "Worshipped with Surya during Chhath, the great festival of Bihar, Jharkhand and eastern UP. Devotees fast without water and offer arghya to the setting and rising sun.",
+  "mantra": "Jai Chhathi Maiya",
+  "mantraHi": "जय छठी मैया",
+  "otherNames": [
+   "Shashthi Devi",
+   "Usha"
+  ],
+  "weekdays": [
+   7
+  ],
+  "offerings": [
+   "Thekua",
+   "Sugarcane",
+   "Fruits in bamboo soop",
+   "Arghya"
+  ],
+  "tradition": "hindu",
+  "category": "devi",
+  "regions": [
+   "bihar",
+   "up"
+  ],
+  "names": {
+   "en": "Chhathi Maiya",
+   "hi": "छठी मैया",
+   "mr": "छठी मैया",
+   "pa": "ਛਠੀ ਮਈਆ",
+   "ta": "சட்டி மையா",
+   "bn": "ছঠী মৈয়া",
+   "gu": "છઠી મૈયા",
+   "or": "ଛଠୀ ମୈୟା",
+   "te": "ఛఠీ మైయా",
+   "kn": "ಛಠೀ ಮೈಯಾ",
+   "ml": "ഛഠീ മൈയാ"
+  },
+  "order": 31,
+  "imageUrl": ""
+ },
+ {
+  "id": "vitthal",
+  "name": "Vitthal",
+  "nameHi": "श्री विठ्ठल",
+  "title": "Pandurang of Pandharpur",
+  "symbol": "विठ्ठल",
+  "primaryColor": "#1E3A8A",
+  "secondaryColor": "#F97316",
+  "description": "Krishna standing on a brick with hands on his waist at Pandharpur, the heart of the Varkari tradition. Lakhs of warkaris walk to him for Ashadhi Ekadashi.",
+  "mantra": "Jay Jay Ram Krishna Hari",
+  "mantraHi": "जय जय राम कृष्ण हरी",
+  "otherNames": [
+   "Vithoba",
+   "Pandurang",
+   "Panduranga",
+   "Vitthal-Rakhumai"
+  ],
+  "weekdays": [
+   4
+  ],
+  "offerings": [
+   "Tulsi mala",
+   "Bukka",
+   "Abhang kirtan"
+  ],
+  "tradition": "hindu",
+  "category": "avatar",
+  "regions": [
+   "maharashtra",
+   "karnataka"
+  ],
+  "names": {
+   "en": "Vitthal",
+   "hi": "श्री विठ्ठल",
+   "mr": "श्री विठ्ठल",
+   "pa": "ਸ਼੍ਰੀ ਵਿੱਠਲ",
+   "ta": "பாண்டுரங்க விட்டலர்",
+   "bn": "শ্রী বিঠ্ঠল",
+   "gu": "શ્રી વિઠ્ઠલ",
+   "or": "ଶ୍ରୀ ବିଠ୍ଠଲ",
+   "te": "శ్రీ విఠ్ఠల్",
+   "kn": "ಶ್ರೀ ವಿಠ್ಠಲ",
+   "ml": "ശ്രീ വിഠ്ഠൽ"
+  },
+  "order": 32,
+  "imageUrl": ""
+ },
+ {
+  "id": "khandoba",
+  "name": "Khandoba",
+  "nameHi": "श्री खंडोबा",
+  "title": "Malhari Martand of Jejuri",
+  "symbol": "ॐ",
+  "primaryColor": "#B45309",
+  "secondaryColor": "#FDE047",
+  "description": "A warrior form of Shiva, the kuladevata of many Maharashtrian and Deccan families. At Jejuri devotees shower turmeric (bhandara) chanting 'Yelkot yelkot jai Malhar'.",
+  "mantra": "Yelkot Yelkot Jai Malhar",
+  "mantraHi": "येळकोट येळकोट जय मल्हार",
+  "otherNames": [
+   "Malhari Martand",
+   "Mallanna",
+   "Mailar"
+  ],
+  "weekdays": [
+   7
+  ],
+  "offerings": [
+   "Bhandara (turmeric)",
+   "Puran poli",
+   "Bel"
+  ],
+  "tradition": "hindu",
+  "category": "deva",
+  "regions": [
+   "maharashtra",
+   "karnataka"
+  ],
+  "names": {
+   "en": "Khandoba",
+   "hi": "श्री खंडोबा",
+   "mr": "श्री खंडोबा",
+   "pa": "ਸ਼੍ਰੀ ਖੰਡੋਬਾ",
+   "ta": "கண்டோபா",
+   "bn": "শ্রী খণ্ডোবা",
+   "gu": "શ્રી ખંડોબા",
+   "or": "ଶ୍ରୀ ଖଣ୍ଡୋବା",
+   "te": "శ్రీ ఖండోబా",
+   "kn": "ಶ್ರೀ ಖಂಡೋಬಾ",
+   "ml": "ശ്രീ ഖണ്ഡോബാ"
+  },
+  "order": 33,
+  "imageUrl": ""
+ },
+ {
+  "id": "sai_baba",
+  "name": "Shirdi Sai Baba",
+  "nameHi": "श्री साईं बाबा",
+  "title": "Shraddha & Saburi",
+  "symbol": "ॐ",
+  "primaryColor": "#B45309",
+  "secondaryColor": "#F59E0B",
+  "description": "The saint of Shirdi who taught faith (shraddha) and patience (saburi) and embraced people of every religion. 'Sabka Malik Ek'.",
+  "mantra": "Om Sai Ram",
+  "mantraHi": "ॐ साईं राम",
+  "otherNames": [
+   "Sai Nath",
+   "Sai Baba"
+  ],
+  "weekdays": [
+   4
+  ],
+  "offerings": [
+   "Khichdi",
+   "Udi",
+   "Flowers",
+   "Dakshina"
+  ],
+  "tradition": "hindu",
+  "category": "saint",
+  "regions": [
+   "maharashtra",
+   "pan_india"
+  ],
+  "names": {
+   "en": "Shirdi Sai Baba",
+   "hi": "श्री साईं बाबा",
+   "mr": "श्री साईं बाबा",
+   "pa": "ਸ਼ਿਰਡੀ ਸਾਈਂ ਬਾਬਾ",
+   "ta": "ஷீரடி சாய் பாபா",
+   "bn": "শ্রী সাঈং বাবা",
+   "gu": "શ્રી સાઈં બાબા",
+   "or": "ଶ୍ରୀ ସାଈଂ ବାବା",
+   "te": "శ్రీ సాఈం బాబా",
+   "kn": "ಶ್ರೀ ಸಾಈಂ ಬಾಬಾ",
+   "ml": "ശ്രീ സാഈം ബാബാ"
+  },
+  "order": 34,
+  "imageUrl": ""
+ },
+ {
+  "id": "dnyaneshwar",
+  "name": "Sant Dnyaneshwar",
+  "nameHi": "संत ज्ञानेश्वर",
+  "title": "Mauli · Author of Dnyaneshwari",
+  "symbol": "ॐ",
+  "primaryColor": "#9A3412",
+  "secondaryColor": "#FBBF24",
+  "description": "The 13th-century saint-poet who wrote the Dnyaneshwari, a Marathi commentary on the Gita, at the age of sixteen. His palkhi leads the Pandharpur wari from Alandi.",
+  "mantra": "Dnyanoba Mauli Tukaram",
+  "mantraHi": "ज्ञानोबा माऊली तुकाराम",
+  "otherNames": [
+   "Dnyanoba",
+   "Mauli",
+   "Jnaneshwar"
+  ],
+  "weekdays": [
+   4
+  ],
+  "offerings": [
+   "Tulsi",
+   "Abhang",
+   "Flowers"
+  ],
+  "tradition": "hindu",
+  "category": "saint",
+  "regions": [
+   "maharashtra"
+  ],
+  "names": {
+   "en": "Sant Dnyaneshwar",
+   "hi": "संत ज्ञानेश्वर",
+   "mr": "संत ज्ञानेश्वर",
+   "pa": "ਸੰਤ ਗਿਆਨੇਸ਼ਵਰ",
+   "ta": "ஞானேஸ்வரர்",
+   "bn": "সন্ত জ্ঞানেশ্বর",
+   "gu": "સંત જ્ઞાનેશ્વર",
+   "or": "ସନ୍ତ ଜ୍ଞାନେଶ୍ୱର",
+   "te": "సంత్ జ్ఞానేశ్వర్",
+   "kn": "ಸಂತ್ ಜ್ಞಾನೇಶ್ವರ್",
+   "ml": "സന്ത ജ്ഞാനേശ്വർ"
+  },
+  "order": 35,
+  "imageUrl": ""
+ },
+ {
+  "id": "tukaram",
+  "name": "Sant Tukaram",
+  "nameHi": "संत तुकाराम",
+  "title": "Poet of the abhang",
+  "symbol": "ॐ",
+  "primaryColor": "#166534",
+  "secondaryColor": "#F59E0B",
+  "description": "The 17th-century Varkari saint of Dehu whose abhangs on love for Vitthal are sung across Maharashtra to this day.",
+  "mantra": "Pandurang Hari",
+  "mantraHi": "पांडुरंग हरी",
+  "otherNames": [
+   "Tukoba",
+   "Tukaram Maharaj"
+  ],
+  "weekdays": [
+   4
+  ],
+  "offerings": [
+   "Tulsi",
+   "Abhang kirtan"
+  ],
+  "tradition": "hindu",
+  "category": "saint",
+  "regions": [
+   "maharashtra"
+  ],
+  "names": {
+   "en": "Sant Tukaram",
+   "hi": "संत तुकाराम",
+   "mr": "संत तुकाराम",
+   "pa": "ਸੰਤ ਤੁਕਾਰਾਮ",
+   "ta": "துக்காராம்",
+   "bn": "সন্ত তুকারাম",
+   "gu": "સંત તુકારામ",
+   "or": "ସନ୍ତ ତୁକାରାମ",
+   "te": "సంత్ తుకారామ్",
+   "kn": "ಸಂತ್ ತುಕಾರಾಮ್",
+   "ml": "സന്ത തുകാരാമ്"
+  },
+  "order": 36,
+  "imageUrl": ""
+ },
+ {
+  "id": "swami_samarth",
+  "name": "Swami Samarth",
+  "nameHi": "श्री स्वामी समर्थ",
+  "title": "Akkalkot Maharaj",
+  "symbol": "ॐ",
+  "primaryColor": "#C2410C",
+  "secondaryColor": "#FDE68A",
+  "description": "A 19th-century saint of Akkalkot revered as a form of Dattatreya. His assurance 'Bhiu naka, mi tumchya pathishi aahe' (fear not, I am with you) comforts millions.",
+  "mantra": "Shri Swami Samarth",
+  "mantraHi": "श्री स्वामी समर्थ",
+  "otherNames": [
+   "Akkalkot Swami",
+   "Swami Maharaj"
+  ],
+  "weekdays": [
+   4
+  ],
+  "offerings": [
+   "Flowers",
+   "Naivedya",
+   "Udbatti"
+  ],
+  "tradition": "hindu",
+  "category": "saint",
+  "regions": [
+   "maharashtra",
+   "karnataka"
+  ],
+  "names": {
+   "en": "Swami Samarth",
+   "hi": "श्री स्वामी समर्थ",
+   "mr": "श्री स्वामी समर्थ",
+   "pa": "ਸ਼੍ਰੀ ਸਵਾਮੀ ਸਮਰੱਥ",
+   "ta": "ஸ்ரீ சுவாமி சமர்த்தர்",
+   "bn": "শ্রী স্বামী সমর্থ",
+   "gu": "શ્રી સ્વામી સમર્થ",
+   "or": "ଶ୍ରୀ ସ୍ୱାମୀ ସମର୍ଥ",
+   "te": "శ్రీ స్వామీ సమర్థ",
+   "kn": "ಶ್ರೀ ಸ್ವಾಮೀ ಸಮರ್ಥ",
+   "ml": "ശ്രീ സ്വാമീ സമര്ഥ"
+  },
+  "order": 37,
+  "imageUrl": ""
+ },
+ {
+  "id": "tulja_bhavani",
+  "name": "Tulja Bhavani",
+  "nameHi": "आई तुळजाभवानी",
+  "title": "Kuladevi of Maharashtra",
+  "symbol": "मां",
+  "primaryColor": "#9F1239",
+  "secondaryColor": "#F59E0B",
+  "description": "A form of Durga at Tuljapur who blessed Chhatrapati Shivaji Maharaj with the Bhavani sword. Devotees chant 'Aai Raja Udo Udo'.",
+  "mantra": "Aai Raja Udo Udo",
+  "mantraHi": "आई राजा उदो उदो",
+  "otherNames": [
+   "Bhavani",
+   "Amba",
+   "Tuljai"
+  ],
+  "weekdays": [
+   2,
+   5
+  ],
+  "offerings": [
+   "Green saree",
+   "Bangles",
+   "Puran poli",
+   "Kumkum"
+  ],
+  "tradition": "hindu",
+  "category": "devi",
+  "regions": [
+   "maharashtra"
+  ],
+  "names": {
+   "en": "Tulja Bhavani",
+   "hi": "आई तुळजाभवानी",
+   "mr": "आई तुळजाभवानी",
+   "pa": "ਤੁਲਜਾ ਭਵਾਨੀ",
+   "ta": "துளஜா பவானி",
+   "bn": "আঈ তুলজাভবানী",
+   "gu": "આઈ તુળજાભવાની",
+   "or": "ଆଈ ତୁଳଜାଭବାନୀ",
+   "te": "ఆఈ తుళజాభవానీ",
+   "kn": "ಆಈ ತುಳಜಾಭವಾನೀ",
+   "ml": "ആഈ തുളജാഭവാനീ"
+  },
+  "order": 38,
+  "imageUrl": ""
+ },
+ {
+  "id": "shrinathji",
+  "name": "Shrinathji",
+  "nameHi": "श्रीनाथजी",
+  "title": "Child Krishna lifting Govardhan",
+  "symbol": "श्री",
+  "primaryColor": "#0F766E",
+  "secondaryColor": "#F59E0B",
+  "description": "Seven-year-old Krishna holding up Govardhan hill, worshipped at Nathdwara in the Pushtimarg tradition with eight daily darshans (jhankis).",
+  "mantra": "Shri Krishnah Sharanam Mama",
+  "mantraHi": "श्रीकृष्णः शरणं मम",
+  "otherNames": [
+   "Shrinath",
+   "Govardhannathji",
+   "Thakorji"
+  ],
+  "weekdays": [
+   3
+  ],
+  "offerings": [
+   "Makhan",
+   "Chhappan bhog",
+   "Phool mandli"
+  ],
+  "tradition": "hindu",
+  "category": "avatar",
+  "regions": [
+   "rajasthan",
+   "gujarat"
+  ],
+  "names": {
+   "en": "Shrinathji",
+   "hi": "श्रीनाथजी",
+   "mr": "श्रीनाथजी",
+   "pa": "ਸ਼੍ਰੀਨਾਥ ਜੀ",
+   "ta": "ஸ்ரீநாத்ஜி",
+   "bn": "শ্রীনাথজী",
+   "gu": "શ્રીનાથજી",
+   "or": "ଶ୍ରୀନାଥଜୀ",
+   "te": "శ్రీనాథజీ",
+   "kn": "ಶ್ರೀನಾಥಜೀ",
+   "ml": "ശ്രീനാഥജീ"
+  },
+  "order": 39,
+  "imageUrl": ""
+ },
+ {
+  "id": "dwarkadhish",
+  "name": "Dwarkadhish",
+  "nameHi": "श्री द्वारकाधीश",
+  "title": "King of Dwarka",
+  "symbol": "कृ",
+  "primaryColor": "#1D4ED8",
+  "secondaryColor": "#FACC15",
+  "description": "Krishna as the king of Dwarka on the Gujarat coast, one of the Char Dham. The temple flag is changed several times every day.",
+  "mantra": "Jai Dwarkadhish",
+  "mantraHi": "जय द्वारकाधीश",
+  "otherNames": [
+   "Ranchhodrai",
+   "Dwarkanath"
+  ],
+  "weekdays": [
+   3
+  ],
+  "offerings": [
+   "Tulsi",
+   "Makhan mishri",
+   "Dhaja flag"
+  ],
+  "tradition": "hindu",
+  "category": "avatar",
+  "regions": [
+   "gujarat"
+  ],
+  "names": {
+   "en": "Dwarkadhish",
+   "hi": "श्री द्वारकाधीश",
+   "mr": "श्री द्वारकाधीश",
+   "pa": "ਸ਼੍ਰੀ ਦਵਾਰਕਾਧੀਸ਼",
+   "ta": "துவாரகாதீசர்",
+   "bn": "শ্রী দ্বারকাধীশ",
+   "gu": "શ્રી દ્વારકાધીશ",
+   "or": "ଶ୍ରୀ ଦ୍ୱାରକାଧୀଶ",
+   "te": "శ్రీ ద్వారకాధీశ్",
+   "kn": "ಶ್ರೀ ದ್ವಾರಕಾಧೀಶ್",
+   "ml": "ശ്രീ ദ്വാരകാധീശ്"
+  },
+  "order": 40,
+  "imageUrl": ""
+ },
+ {
+  "id": "ambaji",
+  "name": "Amba Maa",
+  "nameHi": "अंबा माँ",
+  "title": "Shakti of Arasur",
+  "symbol": "मां",
+  "primaryColor": "#B91C1C",
+  "secondaryColor": "#F59E0B",
+  "description": "The mother goddess of Ambaji in Gujarat, a Shakti Peeth worshipped through the sacred Visa Yantra. Navratri garba is danced in her honour.",
+  "mantra": "Jai Ambe",
+  "mantraHi": "जय अंबे",
+  "otherNames": [
+   "Ambaji",
+   "Arasuri Amba",
+   "Jagdamba"
+  ],
+  "weekdays": [
+   2,
+   5
+  ],
+  "offerings": [
+   "Chunri",
+   "Coconut",
+   "Garba"
+  ],
+  "tradition": "hindu",
+  "category": "devi",
+  "regions": [
+   "gujarat",
+   "rajasthan"
+  ],
+  "names": {
+   "en": "Amba Maa",
+   "hi": "अंबा माँ",
+   "mr": "अंबा माँ",
+   "pa": "ਅੰਬਾ ਮਾਂ",
+   "ta": "அம்பா தேவி",
+   "bn": "অম্বা মা",
+   "gu": "અંબા મા",
+   "or": "ଅମ୍ୱା ମା",
+   "te": "అంబా మా",
+   "kn": "ಅಂಬಾ ಮಾ",
+   "ml": "അമ്ബാ മാ"
+  },
+  "order": 41,
+  "imageUrl": ""
+ },
+ {
+  "id": "jalaram",
+  "name": "Jalaram Bapa",
+  "nameHi": "जलाराम बापा",
+  "title": "Saint of Virpur",
+  "symbol": "ॐ",
+  "primaryColor": "#C2410C",
+  "secondaryColor": "#FCD34D",
+  "description": "A Gujarati saint and devotee of Shri Rama whose sadavrat in Virpur has fed every visitor for two centuries. His temple famously accepts no donations.",
+  "mantra": "Jai Jalaram",
+  "mantraHi": "जय जलाराम",
+  "otherNames": [
+   "Bapa",
+   "Jalaram Bapa"
+  ],
+  "weekdays": [
+   4
+  ],
+  "offerings": [
+   "Seva",
+   "Annadaan",
+   "Flowers"
+  ],
+  "tradition": "hindu",
+  "category": "saint",
+  "regions": [
+   "gujarat"
+  ],
+  "names": {
+   "en": "Jalaram Bapa",
+   "hi": "जलाराम बापा",
+   "mr": "जलाराम बापा",
+   "pa": "ਜਲਾਰਾਮ ਬਾਪਾ",
+   "ta": "ஜலாராம் பாபா",
+   "bn": "জলারাম বাপা",
+   "gu": "જલારામ બાપા",
+   "or": "ଜଲାରାମ ବାପା",
+   "te": "జలారామ్ బాపా",
+   "kn": "ಜಲಾರಾಮ್ ಬಾಪಾ",
+   "ml": "ജലാരാമ് ബാപാ"
+  },
+  "order": 42,
+  "imageUrl": ""
+ },
+ {
+  "id": "kamakhya",
+  "name": "Kamakhya Devi",
+  "nameHi": "माँ कामाख्या",
+  "title": "Shakti Peeth of Nilachal",
+  "symbol": "मां",
+  "primaryColor": "#9F1239",
+  "secondaryColor": "#FB7185",
+  "description": "One of the most important Shakti Peeths, on Nilachal hill in Guwahati, Assam. The Ambubachi Mela celebrates the goddess as the creative power of nature.",
+  "mantra": "Om Kamakhyayai Namah",
+  "mantraHi": "ॐ कामाख्यायै नमः",
+  "otherNames": [
+   "Kamakhya",
+   "Kameshwari"
+  ],
+  "weekdays": [
+   2,
+   5
+  ],
+  "offerings": [
+   "Red cloth",
+   "Red hibiscus",
+   "Sindoor"
+  ],
+  "tradition": "hindu",
+  "category": "devi",
+  "regions": [
+   "assam",
+   "bengal"
+  ],
+  "names": {
+   "en": "Kamakhya Devi",
+   "hi": "माँ कामाख्या",
+   "mr": "माँ कामाख्या",
+   "pa": "ਮਾਂ ਕਾਮਾਖਿਆ",
+   "ta": "காமாக்யா தேவி",
+   "bn": "মা কামাখ্যা",
+   "gu": "મા કામાખ્યા",
+   "or": "ମା କାମାଖ୍ଯା",
+   "te": "మా కామాఖ్యా",
+   "kn": "ಮಾ ಕಾಮಾಖ್ಯಾ",
+   "ml": "മാ കാമാഖ്യാ"
+  },
+  "order": 43,
+  "imageUrl": ""
+ },
+ {
+  "id": "chaitanya",
+  "name": "Chaitanya Mahaprabhu",
+  "nameHi": "श्री चैतन्य महाप्रभु",
+  "title": "Golden avatar of sankirtan",
+  "symbol": "ॐ",
+  "primaryColor": "#CA8A04",
+  "secondaryColor": "#F97316",
+  "description": "The 15th-century saint of Nabadwip in Bengal who spread the congregational chanting of the Hare Krishna mahamantra across India.",
+  "mantra": "Shri Krishna Chaitanya Prabhu Nityananda",
+  "mantraHi": "श्रीकृष्ण चैतन्य प्रभु नित्यानंद",
+  "otherNames": [
+   "Gauranga",
+   "Nimai",
+   "Mahaprabhu"
+  ],
+  "weekdays": [],
+  "offerings": [
+   "Tulsi",
+   "Kirtan",
+   "Sweets"
+  ],
+  "tradition": "hindu",
+  "category": "saint",
+  "regions": [
+   "bengal",
+   "odisha"
+  ],
+  "names": {
+   "en": "Chaitanya Mahaprabhu",
+   "hi": "श्री चैतन्य महाप्रभु",
+   "mr": "श्री चैतन्य महाप्रभु",
+   "pa": "ਸ਼੍ਰੀ ਚੈਤੰਨਿਆ ਮਹਾਂਪ੍ਰਭੂ",
+   "ta": "சைதன்ய மகாபிரபு",
+   "bn": "শ্রী চৈতন্য মহাপ্রভু",
+   "gu": "શ્રી ચૈતન્ય મહાપ્રભુ",
+   "or": "ଶ୍ରୀ ଚୈତନ୍ଯ ମହାପ୍ରଭୁ",
+   "te": "శ్రీ చైతన్య మహాప్రభు",
+   "kn": "ಶ್ರೀ ಚೈತನ್ಯ ಮಹಾಪ್ರಭು",
+   "ml": "ശ്രീ ചൈതന്യ മഹാപ്രഭു"
+  },
+  "order": 44,
+  "imageUrl": ""
+ },
+ {
+  "id": "ramakrishna",
+  "name": "Ramakrishna Paramahamsa",
+  "nameHi": "श्री रामकृष्ण परमहंस",
+  "title": "The saint of Dakshineswar",
+  "symbol": "ॐ",
+  "primaryColor": "#B45309",
+  "secondaryColor": "#FDE68A",
+  "description": "The 19th-century mystic and devotee of Maa Kali at Dakshineswar, Kolkata, who taught that all paths lead to the same truth. Guru of Swami Vivekananda.",
+  "mantra": "Om Namo Bhagavate Ramakrishnaya",
+  "mantraHi": "ॐ नमो भगवते रामकृष्णाय",
+  "otherNames": [
+   "Thakur",
+   "Gadadhar"
+  ],
+  "weekdays": [],
+  "offerings": [
+   "Flowers",
+   "Sweets",
+   "Lamp"
+  ],
+  "tradition": "hindu",
+  "category": "saint",
+  "regions": [
+   "bengal"
+  ],
+  "names": {
+   "en": "Ramakrishna Paramahamsa",
+   "hi": "श्री रामकृष्ण परमहंस",
+   "mr": "श्री रामकृष्ण परमहंस",
+   "pa": "ਸ਼੍ਰੀ ਰਾਮਕ੍ਰਿਸ਼ਨ ਪਰਮਹੰਸ",
+   "ta": "ஸ்ரீ ராமகிருஷ்ண பரமஹம்சர்",
+   "bn": "শ্রী রামকৃষ্ণ পরমহংস",
+   "gu": "શ્રી રામકૃષ્ણ પરમહંસ",
+   "or": "ଶ୍ରୀ ରାମକୃଷ୍ଣ ପରମହଂସ",
+   "te": "శ్రీ రామకృష్ణ పరమహంస్",
+   "kn": "ಶ್ರೀ ರಾಮಕೃಷ್ಣ ಪರಮಹಂಸ್",
+   "ml": "ശ്രീ രാമകൃഷ്ണ പരമഹംസ്"
+  },
+  "order": 45,
+  "imageUrl": ""
+ },
+ {
+  "id": "ayyappa",
+  "name": "Ayyappa",
+  "nameHi": "स्वामी अय्यप्पा",
+  "title": "Lord of Sabarimala",
+  "symbol": "ॐ",
+  "primaryColor": "#111827",
+  "secondaryColor": "#F59E0B",
+  "description": "Son of Shiva and Mohini, worshipped at Sabarimala in Kerala. Devotees keep a 41-day vratam in black dress and climb the eighteen holy steps.",
+  "mantra": "Swamiye Saranam Ayyappa",
+  "mantraHi": "स्वामिये शरणम् अय्यप्पा",
+  "otherNames": [
+   "Manikandan",
+   "Dharma Shasta",
+   "Hariharaputra"
+  ],
+  "weekdays": [
+   6
+  ],
+  "offerings": [
+   "Ghee abhishekam",
+   "Aravana payasam",
+   "Appam"
+  ],
+  "tradition": "hindu",
+  "category": "deva",
+  "regions": [
+   "kerala",
+   "tamil_nadu",
+   "karnataka",
+   "andhra"
+  ],
+  "names": {
+   "en": "Ayyappa",
+   "hi": "स्वामी अय्यप्पा",
+   "mr": "स्वामी अय्यप्पा",
+   "pa": "ਸਵਾਮੀ ਅਯੱਪਾ",
+   "ta": "ஐயப்பன்",
+   "bn": "স্বামী আয়াপ্পা",
+   "gu": "સ્વામી અય્યપ્પા",
+   "or": "ସ୍ୱାମୀ ଅୟପ୍ପା",
+   "te": "అయ్యప్ప స్వామి",
+   "kn": "ಅಯ್ಯಪ್ಪ",
+   "ml": "അയ്യപ്പൻ"
+  },
+  "order": 46,
+  "imageUrl": ""
+ },
+ {
+  "id": "meenakshi",
+  "name": "Meenakshi Amman",
+  "nameHi": "माँ मीनाक्षी",
+  "title": "Queen of Madurai",
+  "symbol": "मां",
+  "primaryColor": "#047857",
+  "secondaryColor": "#F59E0B",
+  "description": "The fish-eyed goddess, a form of Parvati who ruled Madurai and married Sundareswarar (Shiva). Her divine wedding is celebrated at Chithirai festival.",
+  "mantra": "Om Meenakshyai Namah",
+  "mantraHi": "ॐ मीनाक्ष्यै नमः",
+  "otherNames": [
+   "Angayarkanni",
+   "Thadathagai"
+  ],
+  "weekdays": [
+   5
+  ],
+  "offerings": [
+   "Jasmine",
+   "Kumkum",
+   "Silk"
+  ],
+  "tradition": "hindu",
+  "category": "devi",
+  "regions": [
+   "tamil_nadu"
+  ],
+  "names": {
+   "en": "Meenakshi Amman",
+   "hi": "माँ मीनाक्षी",
+   "mr": "माँ मीनाक्षी",
+   "pa": "ਮਾਂ ਮੀਨਾਕਸ਼ੀ",
+   "ta": "மீனாட்சி அம்மன்",
+   "bn": "মা মীনাক্ষী",
+   "gu": "મા મીનાક્ષી",
+   "or": "ମା ମୀନାକ୍ଷୀ",
+   "te": "మీనాక్షి అమ్మవారు",
+   "kn": "ಮಾ ಮೀನಾಕ್ಷೀ",
+   "ml": "മാ മീനാക്ഷീ"
+  },
+  "order": 47,
+  "imageUrl": ""
+ },
+ {
+  "id": "guruvayurappan",
+  "name": "Guruvayurappan",
+  "nameHi": "श्री गुरुवायुरप्पन",
+  "title": "Krishna of Guruvayur",
+  "symbol": "कृ",
+  "primaryColor": "#0369A1",
+  "secondaryColor": "#FCD34D",
+  "description": "Four-armed Vishnu worshipped as child Krishna at Guruvayur in Kerala, the 'Dwarka of the South'. The Narayaneeyam was composed in his praise.",
+  "mantra": "Om Namo Narayanaya",
+  "mantraHi": "ॐ नमो नारायणाय",
+  "otherNames": [
+   "Guruvayurappan",
+   "Unnikrishnan",
+   "Kannan"
+  ],
+  "weekdays": [
+   3
+  ],
+  "offerings": [
+   "Palpayasam",
+   "Butter",
+   "Tulsi",
+   "Thulabharam"
+  ],
+  "tradition": "hindu",
+  "category": "avatar",
+  "regions": [
+   "kerala"
+  ],
+  "names": {
+   "en": "Guruvayurappan",
+   "hi": "श्री गुरुवायुरप्पन",
+   "mr": "श्री गुरुवायुरप्पन",
+   "pa": "ਸ਼੍ਰੀ ਗੁਰੂਵਾਯੂਰੱਪਨ",
+   "ta": "குருவாயூரப்பன்",
+   "bn": "শ্রী গুরুবায়ুরপ্পন",
+   "gu": "શ્રી ગુરુવાયુરપ્પન",
+   "or": "ଶ୍ରୀ ଗୁରୁବାୟୁରପ୍ପନ",
+   "te": "శ్రీ గురువాయురప్పన్",
+   "kn": "ಶ್ರೀ ಗುರುವಾಯುರಪ್ಪನ್",
+   "ml": "ഗുരുവായൂരപ്പൻ"
+  },
+  "order": 48,
+  "imageUrl": ""
+ },
+ {
+  "id": "ranganatha",
+  "name": "Ranganatha",
+  "nameHi": "श्री रंगनाथ",
+  "title": "Reclining lord of Srirangam",
+  "symbol": "ॐ",
+  "primaryColor": "#1E40AF",
+  "secondaryColor": "#FBBF24",
+  "description": "Vishnu reclining on Adishesha at Srirangam on the Kaveri, the foremost of the 108 Divya Desams sung by the Alvars.",
+  "mantra": "Om Shri Ranganathaya Namah",
+  "mantraHi": "ॐ श्री रङ्गनाथाय नमः",
+  "otherNames": [
+   "Ranganathar",
+   "Namperumal",
+   "Periya Perumal"
+  ],
+  "weekdays": [
+   6
+  ],
+  "offerings": [
+   "Tulsi",
+   "Pongal",
+   "Flowers"
+  ],
+  "tradition": "hindu",
+  "category": "avatar",
+  "regions": [
+   "tamil_nadu",
+   "karnataka"
+  ],
+  "names": {
+   "en": "Ranganatha",
+   "hi": "श्री रंगनाथ",
+   "mr": "श्री रंगनाथ",
+   "pa": "ਸ਼੍ਰੀ ਰੰਗਨਾਥ",
+   "ta": "ஸ்ரீ ரங்கநாதர்",
+   "bn": "শ্রী রঙ্গনাথ",
+   "gu": "શ્રી રંગનાથ",
+   "or": "ଶ୍ରୀ ରଙ୍ଗନାଥ",
+   "te": "శ్రీ రంగనాథ్",
+   "kn": "ಶ್ರೀ ರಂಗನಾಥ್",
+   "ml": "ശ്രീ രങ്ഗനാഥ്"
+  },
+  "order": 49,
+  "imageUrl": ""
+ },
+ {
+  "id": "mariamman",
+  "name": "Mariamman",
+  "nameHi": "माँ मरियम्मन",
+  "title": "Mother of rain and healing",
+  "symbol": "மா",
+  "primaryColor": "#B91C1C",
+  "secondaryColor": "#FDE047",
+  "description": "The village mother goddess of Tamil Nadu who brings rain and protects from disease. Devotees offer koozh and carry pots of fire or milk at Aadi festivals.",
+  "mantra": "Om Shakti",
+  "mantraHi": "ॐ शक्ति",
+  "otherNames": [
+   "Amman",
+   "Samayapuram Amman"
+  ],
+  "weekdays": [
+   2,
+   5
+  ],
+  "offerings": [
+   "Koozh (millet porridge)",
+   "Neem leaves",
+   "Turmeric water"
+  ],
+  "tradition": "hindu",
+  "category": "devi",
+  "regions": [
+   "tamil_nadu"
+  ],
+  "names": {
+   "en": "Mariamman",
+   "hi": "माँ मरियम्मन",
+   "mr": "माँ मरियम्मन",
+   "pa": "ਮਾਂ ਮਾਰੀਅੰਮਨ",
+   "ta": "மாரியம்மன்",
+   "bn": "মা মরিয়ম্মন",
+   "gu": "મા મરિયમ્મન",
+   "or": "ମା ମରିୟମ୍ମନ",
+   "te": "మా మరియమ్మన్",
+   "kn": "ಮಾ ಮರಿಯಮ್ಮನ್",
+   "ml": "മാ മരിയമ്മൻ"
+  },
+  "order": 50,
+  "imageUrl": ""
+ },
+ {
+  "id": "chamundeshwari",
+  "name": "Chamundeshwari",
+  "nameHi": "माँ चामुंडेश्वरी",
+  "title": "Goddess of Mysuru",
+  "symbol": "मां",
+  "primaryColor": "#7F1D1D",
+  "secondaryColor": "#F59E0B",
+  "description": "Durga who slew Mahishasura, enthroned on Chamundi hill above Mysuru. The royal Mysuru Dasara procession carries her idol on a golden howdah.",
+  "mantra": "Om Aim Hreem Kleem Chamundaye Vichche",
+  "mantraHi": "ॐ ऐं ह्रीं क्लीं चामुण्डायै विच्चे",
+  "otherNames": [
+   "Chamundi",
+   "Nadadevate"
+  ],
+  "weekdays": [
+   2,
+   5
+  ],
+  "offerings": [
+   "Red saree",
+   "Bangles",
+   "Kumkum",
+   "Lemon lamp"
+  ],
+  "tradition": "hindu",
+  "category": "devi",
+  "regions": [
+   "karnataka"
+  ],
+  "names": {
+   "en": "Chamundeshwari",
+   "hi": "माँ चामुंडेश्वरी",
+   "mr": "माँ चामुंडेश्वरी",
+   "pa": "ਮਾਂ ਚਾਮੁੰਡੇਸ਼ਵਰੀ",
+   "ta": "சாமுண்டீஸ்வரி",
+   "bn": "মা চামুণ্ডেশ্বরী",
+   "gu": "મા ચામુંડેશ્વરી",
+   "or": "ମା ଚାମୁଣ୍ଡେଶ୍ୱରୀ",
+   "te": "మా చాముండేశ్వరీ",
+   "kn": "ಚಾಮುಂಡೇಶ್ವರಿ",
+   "ml": "മാ ചാമുണ്ഡേശ്വരീ"
+  },
+  "order": 51,
+  "imageUrl": ""
+ },
+ {
+  "id": "raghavendra",
+  "name": "Guru Raghavendra",
+  "nameHi": "श्री राघवेंद्र स्वामी",
+  "title": "Saint of Mantralayam",
+  "symbol": "ॐ",
+  "primaryColor": "#C2410C",
+  "secondaryColor": "#FCD34D",
+  "description": "The 17th-century Madhva saint whose Brindavana at Mantralayam on the Tungabhadra is visited by devotees from Karnataka, Andhra and Tamil Nadu.",
+  "mantra": "Om Shri Raghavendraya Namah",
+  "mantraHi": "ॐ श्री राघवेन्द्राय नमः",
+  "otherNames": [
+   "Rayaru",
+   "Guru Rayaru"
+  ],
+  "weekdays": [
+   4
+  ],
+  "offerings": [
+   "Tulsi",
+   "Flowers",
+   "Pradakshina"
+  ],
+  "tradition": "hindu",
+  "category": "saint",
+  "regions": [
+   "karnataka",
+   "andhra",
+   "tamil_nadu"
+  ],
+  "names": {
+   "en": "Guru Raghavendra",
+   "hi": "श्री राघवेंद्र स्वामी",
+   "mr": "श्री राघवेंद्र स्वामी",
+   "pa": "ਸ਼੍ਰੀ ਰਾਘਵੇਂਦਰ ਸਵਾਮੀ",
+   "ta": "ஸ்ரீ ராகவேந்திரர்",
+   "bn": "শ্রী রাঘবেন্দ্র স্বামী",
+   "gu": "શ્રી રાઘવેંદ્ર સ્વામી",
+   "or": "ଶ୍ରୀ ରାଘବେନ୍ଦ୍ର ସ୍ୱାମୀ",
+   "te": "శ్రీ రాఘవేంద్ర స్వామీ",
+   "kn": "ಶ್ರೀ ರಾಘವೇಂದ್ರ ಸ್ವಾಮೀ",
+   "ml": "ശ്രീ രാഘവേന്ദ്ര സ്വാമീ"
+  },
+  "order": 52,
+  "imageUrl": ""
+ },
+ {
+  "id": "jwala_ji",
+  "name": "Jwala Ji",
+  "nameHi": "माँ ज्वाला जी",
+  "title": "The eternal flame",
+  "symbol": "मां",
+  "primaryColor": "#C2410C",
+  "secondaryColor": "#FBBF24",
+  "description": "A Shakti Peeth in Kangra, Himachal Pradesh, where the goddess is worshipped as natural flames burning from the rock, with no idol.",
+  "mantra": "Jai Jwala Maa",
+  "mantraHi": "जय ज्वाला माँ",
+  "otherNames": [
+   "Jwalamukhi"
+  ],
+  "weekdays": [
+   2,
+   5
+  ],
+  "offerings": [
+   "Chunri",
+   "Coconut",
+   "Rabri"
+  ],
+  "tradition": "hindu",
+  "category": "devi",
+  "regions": [
+   "himalaya",
+   "punjab"
+  ],
+  "names": {
+   "en": "Jwala Ji",
+   "hi": "माँ ज्वाला जी",
+   "mr": "माँ ज्वाला जी",
+   "pa": "ਮਾਤਾ ਜਵਾਲਾ ਜੀ",
+   "ta": "ஜ்வாலா தேவி",
+   "bn": "মা জ্বালা জী",
+   "gu": "મા જ્વાલા જી",
+   "or": "ମା ଜ୍ୱାଲା ଜୀ",
+   "te": "మా జ్వాలా జీ",
+   "kn": "ಮಾ ಜ್ವಾಲಾ ಜೀ",
+   "ml": "മാ ജ്വാലാ ജീ"
+  },
+  "order": 53,
+  "imageUrl": ""
+ },
+ {
+  "id": "chintpurni",
+  "name": "Mata Chintpurni",
+  "nameHi": "माँ चिंतपूर्णी",
+  "title": "She who removes worries",
+  "symbol": "मां",
+  "primaryColor": "#BE123C",
+  "secondaryColor": "#FCD34D",
+  "description": "Chhinnamastika Devi at Chintpurni in Una, Himachal Pradesh, a beloved shrine for Punjabi families who visit in Navratri and Sawan.",
+  "mantra": "Jai Maa Chintpurni",
+  "mantraHi": "जय माँ चिंतपूर्णी",
+  "otherNames": [
+   "Chhinnamastika"
+  ],
+  "weekdays": [
+   2,
+   5
+  ],
+  "offerings": [
+   "Halwa",
+   "Chunri",
+   "Coconut"
+  ],
+  "tradition": "hindu",
+  "category": "devi",
+  "regions": [
+   "himalaya",
+   "punjab"
+  ],
+  "names": {
+   "en": "Mata Chintpurni",
+   "hi": "माँ चिंतपूर्णी",
+   "mr": "माँ चिंतपूर्णी",
+   "pa": "ਮਾਤਾ ਚਿੰਤਪੁਰਨੀ",
+   "ta": "சிந்த்பூர்ணி தேவி",
+   "bn": "মা চিন্তপূর্ণী",
+   "gu": "મા ચિંતપૂર્ણી",
+   "or": "ମା ଚିନ୍ତପୂର୍ଣୀ",
+   "te": "మా చింతపూర్ణీ",
+   "kn": "ಮಾ ಚಿಂತಪೂರ್ಣೀ",
+   "ml": "മാ ചിന്തപൂര്ണീ"
+  },
+  "order": 54,
+  "imageUrl": ""
+ },
+ {
+  "id": "balak_nath",
+  "name": "Baba Balak Nath",
+  "nameHi": "बाबा बालक नाथ",
+  "title": "Siddh of Deotsidh",
+  "symbol": "ॐ",
+  "primaryColor": "#B45309",
+  "secondaryColor": "#FDE68A",
+  "description": "A child yogi of the Nath tradition worshipped at Deotsidh cave in Himachal Pradesh, dear to devotees from Punjab and Himachal.",
+  "mantra": "Jai Baba Balak Nath",
+  "mantraHi": "जय बाबा बालक नाथ",
+  "otherNames": [
+   "Baba Ji",
+   "Sidh Baba"
+  ],
+  "weekdays": [
+   7
+  ],
+  "offerings": [
+   "Rot (sweet bread)",
+   "Chimta",
+   "Flowers"
+  ],
+  "tradition": "hindu",
+  "category": "saint",
+  "regions": [
+   "himalaya",
+   "punjab"
+  ],
+  "names": {
+   "en": "Baba Balak Nath",
+   "hi": "बाबा बालक नाथ",
+   "mr": "बाबा बालक नाथ",
+   "pa": "ਬਾਬਾ ਬਾਲਕ ਨਾਥ",
+   "ta": "பாபா பாலக் நாத்",
+   "bn": "বাবা বালক নাথ",
+   "gu": "બાબા બાલક નાથ",
+   "or": "ବାବା ବାଲକ ନାଥ",
+   "te": "బాబా బాలక్ నాథ్",
+   "kn": "ಬಾಬಾ ಬಾಲಕ್ ನಾಥ್",
+   "ml": "ബാബാ ബാലക് നാഥ്"
+  },
+  "order": 55,
+  "imageUrl": ""
+ },
+ {
+  "id": "valmiki",
+  "name": "Bhagwan Valmiki",
+  "nameHi": "भगवान वाल्मीकि",
+  "title": "Adi Kavi · First poet",
+  "symbol": "ॐ",
+  "primaryColor": "#9A3412",
+  "secondaryColor": "#FCD34D",
+  "description": "The sage who composed the Ramayana, honoured as the first poet. Valmiki Jayanti is celebrated widely in Punjab and North India on Ashwin Purnima.",
+  "mantra": "Om Shri Valmikaye Namah",
+  "mantraHi": "ॐ श्री वाल्मीकये नमः",
+  "otherNames": [
+   "Maharishi Valmiki",
+   "Adi Kavi"
+  ],
+  "weekdays": [],
+  "offerings": [
+   "Flowers",
+   "Path of Ramayana"
+  ],
+  "tradition": "hindu",
+  "category": "saint",
+  "regions": [
+   "punjab",
+   "up",
+   "pan_india"
+  ],
+  "names": {
+   "en": "Bhagwan Valmiki",
+   "hi": "भगवान वाल्मीकि",
+   "mr": "भगवान वाल्मीकि",
+   "pa": "ਭਗਵਾਨ ਵਾਲਮੀਕਿ",
+   "ta": "வால்மீகி முனிவர்",
+   "bn": "ভগবান বাল্মীকি",
+   "gu": "ભગવાન વાલ્મીકિ",
+   "or": "ଭଗବାନ ବାଲ୍ମୀକି",
+   "te": "భగవాన్ వాల్మీకి",
+   "kn": "ಭಗವಾನ್ ವಾಲ್ಮೀಕಿ",
+   "ml": "ഭഗവാൻ വാല്മീകി"
+  },
+  "order": 56,
+  "imageUrl": ""
+ },
+ {
+  "id": "ravidas",
+  "name": "Guru Ravidas",
+  "nameHi": "गुरु रविदास",
+  "title": "Saint of Begampura",
+  "symbol": "ॐ",
+  "primaryColor": "#7C2D12",
+  "secondaryColor": "#FBBF24",
+  "description": "The 15th-century saint-poet of Kashi who dreamt of Begampura, a city without sorrow or caste. Forty of his hymns are in the Guru Granth Sahib.",
+  "mantra": "Jai Guru Ravidas",
+  "mantraHi": "जय गुरु रविदास",
+  "otherNames": [
+   "Sant Ravidas",
+   "Raidas"
+  ],
+  "weekdays": [],
+  "offerings": [
+   "Kirtan",
+   "Langar seva"
+  ],
+  "tradition": "hindu",
+  "category": "saint",
+  "regions": [
+   "punjab",
+   "up"
+  ],
+  "names": {
+   "en": "Guru Ravidas",
+   "hi": "गुरु रविदास",
+   "mr": "गुरु रविदास",
+   "pa": "ਗੁਰੂ ਰਵਿਦਾਸ ਜੀ",
+   "ta": "குரு ரவிதாஸ்",
+   "bn": "গুরু রবিদাস",
+   "gu": "ગુરુ રવિદાસ",
+   "or": "ଗୁରୁ ରବିଦାସ",
+   "te": "గురు రవిదాస్",
+   "kn": "ಗುರು ರವಿದಾಸ್",
+   "ml": "ഗുരു രവിദാസ്"
+  },
+  "order": 57,
+  "imageUrl": ""
+ },
+ {
+  "id": "kabir",
+  "name": "Sant Kabir",
+  "nameHi": "संत कबीर",
+  "title": "Weaver poet of Kashi",
+  "symbol": "सत",
+  "primaryColor": "#365314",
+  "secondaryColor": "#EAB308",
+  "description": "The 15th-century mystic weaver whose dohas call for inner devotion beyond ritual. His verses are cherished by Hindus, Sikhs and Muslims alike.",
+  "mantra": "Sat Saheb",
+  "mantraHi": "सत साहेब",
+  "otherNames": [
+   "Kabir Das",
+   "Bhagat Kabir"
+  ],
+  "weekdays": [],
+  "offerings": [
+   "Doha path",
+   "Satsang"
+  ],
+  "tradition": "hindu",
+  "category": "saint",
+  "regions": [
+   "up",
+   "punjab",
+   "pan_india"
+  ],
+  "names": {
+   "en": "Sant Kabir",
+   "hi": "संत कबीर",
+   "mr": "संत कबीर",
+   "pa": "ਭਗਤ ਕਬੀਰ ਜੀ",
+   "ta": "கபீர் தாசர்",
+   "bn": "সন্ত কবীর",
+   "gu": "સંત કબીર",
+   "or": "ସନ୍ତ କବୀର",
+   "te": "సంత్ కబీర్",
+   "kn": "ಸಂತ್ ಕಬೀರ್",
+   "ml": "സന്ത കബീർ"
+  },
+  "order": 58,
+  "imageUrl": ""
+ },
+ {
+  "id": "mirabai",
+  "name": "Meerabai",
+  "nameHi": "मीराबाई",
+  "title": "Krishna's devoted poet-princess",
+  "symbol": "मीरा",
+  "primaryColor": "#9D174D",
+  "secondaryColor": "#F9A8D4",
+  "description": "The Rajput princess of Mewar who gave up palace life for love of Giridhar Gopal. Her bhajans are sung across India.",
+  "mantra": "Mere To Giridhar Gopal",
+  "mantraHi": "मेरे तो गिरधर गोपाल",
+  "otherNames": [
+   "Meera",
+   "Mira Bai"
+  ],
+  "weekdays": [],
+  "offerings": [
+   "Bhajan",
+   "Tulsi",
+   "Flowers"
+  ],
+  "tradition": "hindu",
+  "category": "saint",
+  "regions": [
+   "rajasthan",
+   "gujarat",
+   "pan_india"
+  ],
+  "names": {
+   "en": "Meerabai",
+   "hi": "मीराबाई",
+   "mr": "मीराबाई",
+   "pa": "ਮੀਰਾਬਾਈ",
+   "ta": "மீராபாய்",
+   "bn": "মীরাবাঈ",
+   "gu": "મીરાબાઈ",
+   "or": "ମୀରାବାଈ",
+   "te": "మీరాబాఈ",
+   "kn": "ಮೀರಾಬಾಈ",
+   "ml": "മീരാബാഈ"
+  },
+  "order": 59,
+  "imageUrl": ""
+ },
+ {
+  "id": "jhulelal",
+  "name": "Jhulelal",
+  "nameHi": "झूलेलाल",
+  "title": "Ishta Dev of Sindhis",
+  "symbol": "ॐ",
+  "primaryColor": "#0E7490",
+  "secondaryColor": "#FCD34D",
+  "description": "The river deity of the Sindhi community, seen as a form of Varuna, who protected the people of Thatta. Cheti Chand marks his birth and the Sindhi new year.",
+  "mantra": "Ayo Lal Jhulelal",
+  "mantraHi": "आयो लाल झूलेलाल",
+  "otherNames": [
+   "Uderolal",
+   "Darya Lal",
+   "Zinda Pir"
+  ],
+  "weekdays": [
+   5
+  ],
+  "offerings": [
+   "Bahirano (lamp on flour)",
+   "Sweets",
+   "Akho to the river"
+  ],
+  "tradition": "hindu",
+  "category": "deva",
+  "regions": [
+   "sindhi",
+   "gujarat",
+   "maharashtra",
+   "rajasthan"
+  ],
+  "names": {
+   "en": "Jhulelal",
+   "hi": "झूलेलाल",
+   "mr": "झूलेलाल",
+   "pa": "ਝੂਲੇਲਾਲ",
+   "ta": "ஜூலேலால்",
+   "bn": "ঝূলেলাল",
+   "gu": "ઝૂલેલાલ",
+   "or": "ଝୂଲେଲାଲ",
+   "te": "ఝూలేలాల్",
+   "kn": "ಝೂಲೇಲಾಲ್",
+   "ml": "ഝൂലേലാൽ"
+  },
+  "order": 60,
+  "imageUrl": ""
+ },
+ {
+  "id": "vishwakarma",
+  "name": "Vishwakarma",
+  "nameHi": "भगवान विश्वकर्मा",
+  "title": "Divine architect",
+  "symbol": "ॐ",
+  "primaryColor": "#475569",
+  "secondaryColor": "#F59E0B",
+  "description": "The architect of the gods who built Dwarka, Lanka and Indraprastha. Craftspeople and workers worship their tools on Vishwakarma Puja.",
+  "mantra": "Om Vishwakarmane Namah",
+  "mantraHi": "ॐ विश्वकर्मणे नमः",
+  "otherNames": [
+   "Devashilpi"
+  ],
+  "weekdays": [],
+  "offerings": [
+   "Tools tilak",
+   "Flowers",
+   "Sweets"
+  ],
+  "tradition": "hindu",
+  "category": "deva",
+  "regions": [
+   "pan_india",
+   "bengal",
+   "bihar",
+   "punjab"
+  ],
+  "names": {
+   "en": "Vishwakarma",
+   "hi": "भगवान विश्वकर्मा",
+   "mr": "भगवान विश्वकर्मा",
+   "pa": "ਭਗਵਾਨ ਵਿਸ਼ਵਕਰਮਾ",
+   "ta": "விஸ்வகர்மா",
+   "bn": "ভগবান বিশ্বকর্মা",
+   "gu": "ભગવાન વિશ્વકર્મા",
+   "or": "ଭଗବାନ ବିଶ୍ୱକର୍ମା",
+   "te": "భగవాన్ విశ్వకర్మా",
+   "kn": "ಭಗವಾನ್ ವಿಶ್ವಕರ್ಮಾ",
+   "ml": "ഭഗവാൻ വിശ്വകര്മാ"
+  },
+  "order": 61,
+  "imageUrl": ""
+ },
+ {
+  "id": "waheguru",
+  "name": "Waheguru",
+  "nameHi": "वाहेगुरु",
+  "title": "Ik Onkar · The One Creator",
+  "symbol": "ੴ",
+  "primaryColor": "#1E3A8A",
+  "secondaryColor": "#F59E0B",
+  "description": "The Sikh name for the one formless Creator, remembered through naam simran. The Mool Mantar, the opening of the Guru Granth Sahib, describes Waheguru.",
+  "mantra": "Waheguru",
+  "mantraHi": "ਵਾਹਿਗੁਰੂ",
+  "otherNames": [
+   "Ik Onkar",
+   "Akal Purakh",
+   "Satnam"
+  ],
+  "weekdays": [],
+  "offerings": [
+   "Simran",
+   "Ardas",
+   "Seva"
+  ],
+  "tradition": "sikh",
+  "category": "guru",
+  "regions": [
+   "punjab",
+   "pan_india"
+  ],
+  "names": {
+   "en": "Waheguru",
+   "hi": "वाहेगुरु",
+   "mr": "वाहेगुरु",
+   "pa": "ਵਾਹਿਗੁਰੂ",
+   "ta": "வாஹேகுரு",
+   "bn": "বাহেগুরু",
+   "gu": "વાહેગુરુ",
+   "or": "ବାହେଗୁରୁ",
+   "te": "వాహేగురు",
+   "kn": "ವಾಹೇಗುರು",
+   "ml": "വാഹേഗുരു"
+  },
+  "order": 62,
+  "imageUrl": ""
+ },
+ {
+  "id": "guru_nanak",
+  "name": "Guru Nanak Dev Ji",
+  "nameHi": "गुरु नानक देव जी",
+  "title": "First Guru of the Sikhs",
+  "symbol": "ੴ",
+  "primaryColor": "#1D4ED8",
+  "secondaryColor": "#FBBF24",
+  "description": "Born at Talwandi (Nankana Sahib) in 1469, he taught naam japna, kirat karni and vand chhakna: remember God, earn honestly and share. Gurpurab is on Kartik Purnima.",
+  "mantra": "Ik Onkar Satnam",
+  "mantraHi": "ੴ ਸਤਿ ਨਾਮੁ",
+  "otherNames": [
+   "Baba Nanak",
+   "Nanak Shah"
+  ],
+  "weekdays": [],
+  "offerings": [
+   "Kirtan",
+   "Langar seva",
+   "Ardas"
+  ],
+  "tradition": "sikh",
+  "category": "guru",
+  "regions": [
+   "punjab",
+   "pan_india"
+  ],
+  "names": {
+   "en": "Guru Nanak Dev Ji",
+   "hi": "गुरु नानक देव जी",
+   "mr": "गुरु नानक देव जी",
+   "pa": "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ",
+   "ta": "குரு நானக் தேவ் ஜி",
+   "bn": "গুরু নানক দেব জী",
+   "gu": "ગુરુ નાનક દેવ જી",
+   "or": "ଗୁରୁ ନାନକ ଦେବ ଜୀ",
+   "te": "గురు నానక్ దేవ్ జీ",
+   "kn": "ಗುರು ನಾನಕ್ ದೇವ್ ಜೀ",
+   "ml": "ഗുരു നാനക് ദേവ് ജീ"
+  },
+  "order": 63,
+  "imageUrl": ""
+ },
+ {
+  "id": "guru_gobind_singh",
+  "name": "Guru Gobind Singh Ji",
+  "nameHi": "गुरु गोबिंद सिंह जी",
+  "title": "Tenth Guru · Creator of the Khalsa",
+  "symbol": "☬",
+  "primaryColor": "#1E3A8A",
+  "secondaryColor": "#EA580C",
+  "description": "The tenth Guru, who created the Khalsa at Anandpur Sahib on Vaisakhi 1699 and named the Guru Granth Sahib the eternal Guru.",
+  "mantra": "Waheguru Ji Ka Khalsa, Waheguru Ji Ki Fateh",
+  "mantraHi": "ਵਾਹਿਗੁਰੂ ਜੀ ਕਾ ਖ਼ਾਲਸਾ, ਵਾਹਿਗੁਰੂ ਜੀ ਕੀ ਫ਼ਤਹਿ",
+  "otherNames": [
+   "Dashmesh Pita",
+   "Kalgidhar"
+  ],
+  "weekdays": [],
+  "offerings": [
+   "Kirtan",
+   "Seva",
+   "Ardas"
+  ],
+  "tradition": "sikh",
+  "category": "guru",
+  "regions": [
+   "punjab",
+   "pan_india"
+  ],
+  "names": {
+   "en": "Guru Gobind Singh Ji",
+   "hi": "गुरु गोबिंद सिंह जी",
+   "mr": "गुरु गोबिंद सिंह जी",
+   "pa": "ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ",
+   "ta": "குரு கோவிந்த் சிங் ஜி",
+   "bn": "গুরু গোবিন্দ সিংহ জী",
+   "gu": "ગુરુ ગોબિંદ સિંહ જી",
+   "or": "ଗୁରୁ ଗୋବିନ୍ଦ ସିଂହ ଜୀ",
+   "te": "గురు గోబింద్ సింహ్ జీ",
+   "kn": "ಗುರು ಗೋಬಿಂದ್ ಸಿಂಹ್ ಜೀ",
+   "ml": "ഗുരു ഗോബിന്ദ സിംഹ് ജീ"
+  },
+  "order": 64,
+  "imageUrl": ""
+ },
+ {
+  "id": "mahavir",
+  "name": "Bhagwan Mahavir",
+  "nameHi": "भगवान महावीर",
+  "title": "24th Tirthankara",
+  "symbol": "जिन",
+  "primaryColor": "#B45309",
+  "secondaryColor": "#FDE68A",
+  "description": "Vardhamana Mahavira, the 24th Tirthankara, who taught ahimsa, satya, aparigraha and anekantavada. Mahavir Jayanti falls on Chaitra Shukla Trayodashi.",
+  "mantra": "Namo Arihantanam",
+  "mantraHi": "णमो अरिहंताणं",
+  "otherNames": [
+   "Vardhaman",
+   "Vira",
+   "Sanmati"
+  ],
+  "weekdays": [],
+  "offerings": [
+   "Ashtaprakari puja",
+   "Rice (akshat)",
+   "Fruits",
+   "Lamp"
+  ],
+  "tradition": "jain",
+  "category": "tirthankara",
+  "regions": [
+   "gujarat",
+   "rajasthan",
+   "bihar",
+   "pan_india"
+  ],
+  "names": {
+   "en": "Bhagwan Mahavir",
+   "hi": "भगवान महावीर",
+   "mr": "भगवान महावीर",
+   "pa": "ਭਗਵਾਨ ਮਹਾਂਵੀਰ",
+   "ta": "மகாவீரர்",
+   "bn": "ভগবান মহাবীর",
+   "gu": "ભગવાન મહાવીર",
+   "or": "ଭଗବାନ ମହାବୀର",
+   "te": "భగవాన్ మహావీర్",
+   "kn": "ಭಗವಾನ್ ಮಹಾವೀರ್",
+   "ml": "ഭഗവാൻ മഹാവീർ"
+  },
+  "order": 65,
+  "imageUrl": ""
+ },
+ {
+  "id": "parshvanath",
+  "name": "Parshvanath",
+  "nameHi": "भगवान पार्श्वनाथ",
+  "title": "23rd Tirthankara",
+  "symbol": "जिन",
+  "primaryColor": "#1E3A8A",
+  "secondaryColor": "#FCD34D",
+  "description": "The 23rd Tirthankara, shown sheltered by the hood of a serpent. Sammed Shikharji in Jharkhand, where he attained moksha, is a supreme Jain tirtha.",
+  "mantra": "Om Hreem Shri Parshvanathaya Namah",
+  "mantraHi": "ॐ ह्रीं श्री पार्श्वनाथाय नमः",
+  "otherNames": [
+   "Parshva",
+   "Parasnath"
+  ],
+  "weekdays": [],
+  "offerings": [
+   "Ashtaprakari puja",
+   "Sandal",
+   "Akshat"
+  ],
+  "tradition": "jain",
+  "category": "tirthankara",
+  "regions": [
+   "gujarat",
+   "rajasthan",
+   "pan_india"
+  ],
+  "names": {
+   "en": "Parshvanath",
+   "hi": "भगवान पार्श्वनाथ",
+   "mr": "भगवान पार्श्वनाथ",
+   "pa": "ਭਗਵਾਨ ਪਾਰਸ਼ਵਨਾਥ",
+   "ta": "பார்சுவநாதர்",
+   "bn": "ভগবান পার্শ্বনাথ",
+   "gu": "ભગવાન પાર્શ્વનાથ",
+   "or": "ଭଗବାନ ପାର୍ଶ୍ୱନାଥ",
+   "te": "భగవాన్ పార్శ్వనాథ్",
+   "kn": "ಭಗವಾನ್ ಪಾರ್ಶ್ವನಾಥ್",
+   "ml": "ഭഗവാൻ പാര്ശ്വനാഥ്"
+  },
+  "order": 66,
+  "imageUrl": ""
+ },
+ {
+  "id": "rishabhdev",
+  "name": "Rishabhdev (Adinath)",
+  "nameHi": "भगवान ऋषभदेव",
+  "title": "First Tirthankara",
+  "symbol": "जिन",
+  "primaryColor": "#92400E",
+  "secondaryColor": "#FDE68A",
+  "description": "Adinath, the first Tirthankara of this age, who taught agriculture, writing and the arts. Palitana's Shatrunjaya hill is sacred to him.",
+  "mantra": "Om Hreem Shri Adinathaya Namah",
+  "mantraHi": "ॐ ह्रीं श्री आदिनाथाय नमः",
+  "otherNames": [
+   "Adinath",
+   "Vrishabhanath"
+  ],
+  "weekdays": [],
+  "offerings": [
+   "Ashtaprakari puja",
+   "Sugarcane juice",
+   "Akshat"
+  ],
+  "tradition": "jain",
+  "category": "tirthankara",
+  "regions": [
+   "gujarat",
+   "karnataka",
+   "pan_india"
+  ],
+  "names": {
+   "en": "Rishabhdev (Adinath)",
+   "hi": "भगवान ऋषभदेव",
+   "mr": "भगवान ऋषभदेव",
+   "pa": "ਭਗਵਾਨ ਰਿਸ਼ਭਦੇਵ",
+   "ta": "ரிஷபதேவர்",
+   "bn": "ভগবান ঋষভদেব",
+   "gu": "ભગવાન ઋષભદેવ",
+   "or": "ଭଗବାନ ଋଷଭଦେବ",
+   "te": "భగవాన్ ఋషభదేవ్",
+   "kn": "ಭಗವಾನ್ ಋಷಭದೇವ್",
+   "ml": "ഭഗവാൻ ഋഷഭദേവ്"
+  },
+  "order": 67,
+  "imageUrl": ""
+ },
+ {
+  "id": "buddha",
+  "name": "Gautama Buddha",
+  "nameHi": "भगवान बुद्ध",
+  "title": "The Awakened One",
+  "symbol": "☸",
+  "primaryColor": "#B45309",
+  "secondaryColor": "#FDE68A",
+  "description": "Siddhartha Gautama, who attained enlightenment under the Bodhi tree at Bodh Gaya and taught the Four Noble Truths and the Middle Way. Revered by Hindus as an avatar of Vishnu.",
+  "mantra": "Buddham Saranam Gacchami",
+  "mantraHi": "बुद्धं शरणं गच्छामि",
+  "otherNames": [
+   "Shakyamuni",
+   "Tathagata",
+   "Siddhartha"
+  ],
+  "weekdays": [],
+  "offerings": [
+   "Flowers",
+   "Candle / lamp",
+   "Incense",
+   "Meditation"
+  ],
+  "tradition": "buddhist",
+  "category": "buddha",
+  "regions": [
+   "bihar",
+   "up",
+   "maharashtra",
+   "himalaya",
+   "pan_india"
+  ],
+  "names": {
+   "en": "Gautama Buddha",
+   "hi": "भगवान बुद्ध",
+   "mr": "भगवान बुद्ध",
+   "pa": "ਭਗਵਾਨ ਬੁੱਧ",
+   "ta": "புத்தர்",
+   "bn": "ভগবান বুদ্ধ",
+   "gu": "ભગવાન બુદ્ધ",
+   "or": "ଭଗବାନ ବୁଦ୍ଧ",
+   "te": "భగవాన్ బుద్ధ",
+   "kn": "ಭಗವಾನ್ ಬುದ್ಧ",
+   "ml": "ഭഗവാൻ ബുദ്ധ"
+  },
+  "order": 68,
   "imageUrl": ""
  }
 ]

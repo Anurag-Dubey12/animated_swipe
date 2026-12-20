@@ -41,6 +41,7 @@ class AppSettings extends Equatable {
     this.defaultJaapTarget = 108,
     this.keepScreenOnDuringJaap = true,
     this.adFreeUntil,
+    this.languageCode = '',
   });
 
   final AppThemeMode themeMode;
@@ -60,6 +61,8 @@ class AppSettings extends Equatable {
   final bool keepScreenOnDuringJaap;
   /// Set when the user watches a rewarded ad for an ad-free day.
   final DateTime? adFreeUntil;
+  /// UI language ('hi', 'pa', 'ta'…); empty follows the phone language.
+  final String languageCode;
 
   bool isAdFree(DateTime now) => adFreeUntil != null && now.isBefore(adFreeUntil!);
 
@@ -79,6 +82,7 @@ class AppSettings extends Equatable {
     int? defaultJaapTarget,
     bool? keepScreenOnDuringJaap,
     DateTime? adFreeUntil,
+    String? languageCode,
   }) =>
       AppSettings(
         themeMode: themeMode ?? this.themeMode,
@@ -96,12 +100,13 @@ class AppSettings extends Equatable {
         defaultJaapTarget: defaultJaapTarget ?? this.defaultJaapTarget,
         keepScreenOnDuringJaap: keepScreenOnDuringJaap ?? this.keepScreenOnDuringJaap,
         adFreeUntil: adFreeUntil ?? this.adFreeUntil,
+        languageCode: languageCode ?? this.languageCode,
       );
 
   @override
   List<Object?> get props => [
         themeMode, ishtaDeityId, userName, soundEnabled, hapticsEnabled, morningReminder, eveningReminder,
         vratReminders, onboardingComplete, locationName, lyricsScale, showTransliteration, defaultJaapTarget,
-        keepScreenOnDuringJaap, adFreeUntil,
+        keepScreenOnDuringJaap, adFreeUntil, languageCode,
       ];
 }

@@ -30,7 +30,7 @@ Future<JaapMantra?> showMantraPicker(BuildContext context, List<JaapMantra> mant
             color: sel ? context.colors.primary.withValues(alpha: 0.1) : null,
             child: ListTile(
               onTap: () => Navigator.pop(context, m),
-              title: Text(m.textHi, maxLines: 2, overflow: TextOverflow.ellipsis, style: AppTypography.devanagari(size: 18, height: 1.4)),
+              title: Text(m.textHi, maxLines: 2, overflow: TextOverflow.ellipsis, style: AppTypography.script(m.textHi, size: 18, height: 1.4)),
               subtitle: Text(m.text),
               trailing: sel ? Icon(Icons.check_circle_rounded, color: context.colors.primary) : null,
             ),

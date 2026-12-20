@@ -19,6 +19,7 @@ abstract final class AppSettingsModel {
         'defaultJaapTarget': s.defaultJaapTarget,
         'keepScreenOnDuringJaap': s.keepScreenOnDuringJaap,
         'adFreeUntil': s.adFreeUntil?.toIso8601String(),
+        'languageCode': s.languageCode,
       };
 
   static AppSettings fromJson(Map<String, dynamic> j) => AppSettings(
@@ -37,5 +38,6 @@ abstract final class AppSettingsModel {
         defaultJaapTarget: j['defaultJaapTarget'] as int? ?? 108,
         keepScreenOnDuringJaap: j['keepScreenOnDuringJaap'] as bool? ?? true,
         adFreeUntil: DateTime.tryParse(j['adFreeUntil'] as String? ?? ''),
+        languageCode: j['languageCode'] as String? ?? '',
       );
 }

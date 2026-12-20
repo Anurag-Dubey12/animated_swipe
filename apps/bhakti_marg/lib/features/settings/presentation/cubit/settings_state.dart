@@ -7,6 +7,9 @@ class SettingsState extends Equatable {
 
   DivinePalette get palette => DivinePalette.of(settings.ishtaDeityId);
 
+  /// Null follows the device language.
+  Locale? get locale => settings.languageCode.isEmpty ? null : Locale(settings.languageCode);
+
   ThemeMode get themeMode => switch (settings.themeMode) {
         AppThemeMode.light => ThemeMode.light,
         AppThemeMode.dark => ThemeMode.dark,

@@ -6,6 +6,7 @@ enum PrayerType {
   mantra('Mantra', 'मंत्र'),
   stotra('Stotra', 'स्तोत्र'),
   bhajan('Bhajan', 'भजन'),
+  gurbani('Gurbani', 'गुरबाणी'),
   meditation('Meditation', 'ध्यान');
 
   const PrayerType(this.label, this.labelHi);
@@ -28,6 +29,7 @@ class Prayer extends Equatable {
     this.meaning = '',
     this.audioUrl = '',
     this.order = 0,
+    this.language = '',
   });
 
   final String id;
@@ -41,9 +43,29 @@ class Prayer extends Equatable {
   /// `https://...` (e.g. Firebase Storage) or `asset:assets/audio/x.wav`.
   final String audioUrl;
   final int order;
+  /// Language of the text: sa (Sanskrit), hi, mr, gu, pa, bn, ta, pi (Pali), pra (Prakrit)…
+  final String language;
+
+  /// Human label for [language], shown as a small badge.
+  String get languageLabel => switch (language) {
+        'sa' => 'संस्कृत',
+        'hi' => 'हिन्दी',
+        'mr' => 'मराठी',
+        'gu' => 'ગુજરાતી',
+        'pa' => 'ਪੰਜਾਬੀ',
+        'bn' => 'বাংলা',
+        'ta' => 'தமிழ்',
+        'te' => 'తెలుగు',
+        'kn' => 'ಕನ್ನಡ',
+        'ml' => 'മലയാളം',
+        'or' => 'ଓଡ଼ିଆ',
+        'pi' => 'Pali',
+        'pra' => 'Prakrit',
+        _ => '',
+      };
 
   bool get hasAudio => audioUrl.isNotEmpty;
 
   @override
-  List<Object?> get props => [id, title, titleHi, type, deityIds, lyrics, transliteration, meaning, audioUrl, order];
+  List<Object?> get props => [id, title, titleHi, type, deityIds, lyrics, transliteration, meaning, audioUrl, order, language];
 }

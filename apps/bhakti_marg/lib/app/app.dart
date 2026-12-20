@@ -10,6 +10,7 @@ import '../features/jaap/presentation/cubit/jaap_cubit.dart';
 import '../features/settings/presentation/cubit/settings_cubit.dart';
 import 'di/injection.dart';
 import 'router/app_router.dart';
+import '../l10n/app_localizations.dart';
 
 class BhaktiApp extends StatefulWidget {
   const BhaktiApp({super.key});
@@ -32,7 +33,7 @@ class _BhaktiAppState extends State<BhaktiApp> {
         BlocProvider.value(value: sl<JaapCubit>()),
       ],
       child: BlocBuilder<SettingsCubit, SettingsState>(
-        buildWhen: (a, b) => a.palette != b.palette || a.themeMode != b.themeMode,
+        buildWhen: (a, b) => a.palette != b.palette || a.themeMode != b.themeMode || a.locale != b.locale,
         builder: (context, state) => MaterialApp.router(
           title: AppConstants.appName,
           debugShowCheckedModeBanner: false,
@@ -42,6 +43,15 @@ class _BhaktiAppState extends State<BhaktiApp> {
           // Smooth cross-fade when the Ishta Devta (and so the palette) changes.
           themeAnimationDuration: const Duration(milliseconds: 700),
           themeAnimationCurve: Curves.easeInOutCubic,
+          locale: state.locale,
+          supportedLocales: AppLocalizations.supportedLocales,
+          localizationsDelegates: const [AppLocalizations.delegate, ...GlobalMaterialLocalizations.delegates],
+          // Unsupported phone languages fall back to Hindi for Indian locales, else English.
+          localeResolutionCallback: (device, supported) {
+            final code = device?.languageCode;
+            if (supported.any((l) => l.languageCode == code)) return Locale(code!);
+            return device?.countryCode == 'IN' ? const Locale('hi') : const Locale('en');
+          },
           routerConfig: _router,
         ),
       ),

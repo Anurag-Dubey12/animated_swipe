@@ -71,7 +71,7 @@ class PrayerDetailPage extends StatelessWidget {
             child: ListView(
               padding: const EdgeInsets.fromLTRB(20, 8, 20, 120),
               children: [
-                Text(p.titleHi, textAlign: TextAlign.center, style: AppTypography.devanagari(size: 30 * scale, color: context.colors.primary, height: 1.3))
+                Text(p.titleHi, textAlign: TextAlign.center, style: AppTypography.script(p.titleHi, size: 30 * scale, color: context.colors.primary, height: 1.3))
                     .animate()
                     .fadeIn()
                     .slideY(begin: 0.2),
@@ -84,7 +84,7 @@ class PrayerDetailPage extends StatelessWidget {
                   child: SelectableText(
                     p.lyrics,
                     textAlign: TextAlign.center,
-                    style: AppTypography.devanagari(size: 19 * scale, height: 1.9, color: context.colors.onSurface),
+                    style: AppTypography.script(p.lyrics, size: 19 * scale, height: 1.9, color: context.colors.onSurface),
                   ),
                 ).animate().fadeIn(delay: 150.ms),
                 if (settings.showTransliteration && p.transliteration.isNotEmpty) ...[

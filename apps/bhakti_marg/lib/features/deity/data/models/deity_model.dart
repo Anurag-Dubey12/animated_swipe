@@ -17,6 +17,10 @@ class DeityModel extends Deity {
     super.offerings,
     super.imageUrl,
     super.order,
+    super.names,
+    super.tradition,
+    super.category,
+    super.regions,
   });
 
   factory DeityModel.fromJson(Map<String, dynamic> json) => DeityModel(
@@ -35,6 +39,10 @@ class DeityModel extends Deity {
         offerings: List<String>.from(json['offerings'] as List? ?? const []),
         imageUrl: json['imageUrl'] as String? ?? '',
         order: (json['order'] as num?)?.toInt() ?? 0,
+        names: Map<String, String>.from(json['names'] as Map? ?? const {}),
+        tradition: DeityTradition.values.asNameMap()[json['tradition']] ?? DeityTradition.hindu,
+        category: DeityCategory.values.asNameMap()[json['category']] ?? DeityCategory.deva,
+        regions: List<String>.from(json['regions'] as List? ?? const []),
       );
 
   Map<String, dynamic> toJson() => {
@@ -53,6 +61,10 @@ class DeityModel extends Deity {
         'offerings': offerings,
         'imageUrl': imageUrl,
         'order': order,
+        'names': names,
+        'tradition': tradition.name,
+        'category': category.name,
+        'regions': regions,
       };
 
   static int parseColor(Object? raw, int fallback) {

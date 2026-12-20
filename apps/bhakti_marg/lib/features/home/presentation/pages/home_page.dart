@@ -164,7 +164,7 @@ class _DarshanCard extends StatelessWidget {
                         Text(isIshta ? 'YOUR ISHTA DEVTA' : "TODAY'S DARSHAN",
                             style: context.text.labelSmall?.copyWith(color: Colors.white70, letterSpacing: 1.4, fontWeight: FontWeight.w700)),
                         const SizedBox(height: 2),
-                        Text(deity.nameHi, style: AppTypography.devanagari(size: 26, color: Colors.white, height: 1.3)),
+                        Text(deity.nameHi, style: AppTypography.script(deity.nameHi, size: 26, color: Colors.white, height: 1.3)),
                         Text(deity.title, maxLines: 1, overflow: TextOverflow.ellipsis, style: context.text.bodySmall?.copyWith(color: Colors.white.withValues(alpha: 0.85))),
                       ],
                     ),
@@ -172,7 +172,7 @@ class _DarshanCard extends StatelessWidget {
                 ],
               ),
               const SizedBox(height: 14),
-              Text(deity.mantraHi, style: AppTypography.devanagari(size: 18, color: Colors.white, height: 1.4)),
+              Text(deity.mantraHi, style: AppTypography.script(deity.mantraHi, size: 18, color: Colors.white, height: 1.4)),
               const SizedBox(height: 14),
               Row(
                 children: [

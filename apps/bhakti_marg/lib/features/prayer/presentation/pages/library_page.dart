@@ -2,6 +2,10 @@ import 'package:flutter_animate/flutter_animate.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../../../core/theme/app_typography.dart';
+import '../../../../l10n/app_localizations.dart';
+import '../l10n/prayer_type_l10n.dart';
+
 import '../../../../core/services/ads/ad_banner.dart';
 import '../../../../core/utils/load_status.dart';
 import '../../../../core/widgets/common.dart';
@@ -30,10 +34,10 @@ class LibraryPage extends StatelessWidget {
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          Text('Bhakti Library', style: Theme.of(context).textTheme.headlineMedium),
+                          Text(context.l10n.navLibrary, style: AppTypography.script(context.l10n.navLibrary, size: 30, weight: FontWeight.w700)),
                           const SizedBox(height: 12),
                           SearchBar(
-                            hintText: 'Search aarti, chalisa, mantra…',
+                            hintText: '${context.l10n.search}: ${context.l10n.aarti}, ${context.l10n.chalisa}, ${context.l10n.gurbani}…',
                             leading: const Icon(Icons.search_rounded),
                             elevation: const WidgetStatePropertyAll(0),
                             onChanged: cubit.search,
@@ -51,14 +55,14 @@ class LibraryPage extends StatelessWidget {
                         children: [
                           Padding(
                             padding: const EdgeInsets.only(right: 8),
-                            child: ChoiceChip(label: const Text('All'), selected: s.filter == null, onSelected: (_) => cubit.setFilter(null)),
+                            child: ChoiceChip(label: Text(context.l10n.all), selected: s.filter == null, onSelected: (_) => cubit.setFilter(null)),
                           ),
                           for (final t in PrayerType.values.where((t) => s.prayers.any((p) => p.type == t)))
                             Padding(
                               padding: const EdgeInsets.only(right: 8),
                               child: ChoiceChip(
                                 avatar: Text(PrayerTile.emojiFor(t)),
-                                label: Text(t.label),
+                                label: Text(t.localized(context.l10n)),
                                 selected: s.filter == t,
                                 onSelected: (_) => cubit.setFilter(t),
                               ),
@@ -70,7 +74,7 @@ class LibraryPage extends StatelessWidget {
                   if (s.status == LoadStatus.loading || s.status == LoadStatus.initial)
                     const SliverFillRemaining(child: LoadingView())
                   else if (s.visible.isEmpty)
-                    const SliverFillRemaining(child: MessageView(title: 'Nothing found', icon: Icons.search_off_rounded))
+                    SliverFillRemaining(child: MessageView(title: context.l10n.noResults, icon: Icons.search_off_rounded))
                   else
                     SliverPadding(
                       padding: const EdgeInsets.fromLTRB(20, 4, 20, 0),

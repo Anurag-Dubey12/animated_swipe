@@ -12,6 +12,7 @@ class PrayerModel extends Prayer {
     super.meaning,
     super.audioUrl,
     super.order,
+    super.language,
   });
 
   factory PrayerModel.fromJson(Map<String, dynamic> json) => PrayerModel(
@@ -25,6 +26,7 @@ class PrayerModel extends Prayer {
         meaning: json['meaning'] as String? ?? '',
         audioUrl: json['audioUrl'] as String? ?? '',
         order: (json['order'] as num?)?.toInt() ?? 0,
+        language: json['language'] as String? ?? '',
       );
 
   Map<String, dynamic> toJson() => {
@@ -38,5 +40,6 @@ class PrayerModel extends Prayer {
         'meaning': meaning,
         'audioUrl': audioUrl,
         'order': order,
+        'language': language,
       };
 }
