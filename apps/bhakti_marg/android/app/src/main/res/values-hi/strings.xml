@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">भक्ति मार्ग</string>
+    <string name="widget_open_app">आज के दर्शन के लिए भक्ति मार्ग खोलें</string>
+    <string name="widget_streak">🔥 %1$d दिन लगातार</string>
+    <string name="widget_darshan_description">दैनिक दर्शन: आज के देवता, मंत्र और श्लोक</string>
+    <string name="widget_jaap_description">आपका नाम जप और क्रम</string>
+</resources>

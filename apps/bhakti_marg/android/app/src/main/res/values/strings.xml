@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bhakti Marg</string>
+    <string name="widget_open_app">Open Bhakti Marg for today\'s darshan</string>
+    <string name="widget_streak">🔥 %1$d day streak</string>
+    <string name="widget_darshan_description">Daily darshan: today\'s deity, mantra and verse</string>
+    <string name="widget_jaap_description">Your naam jaap count and streak</string>
+</resources>

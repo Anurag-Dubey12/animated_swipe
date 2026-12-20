@@ -9,14 +9,30 @@ class HomeWidgetService {
   static const androidJaap = 'JaapCounterWidget';
   static const iOSName = 'BhaktiWidget';
 
+  /// Screen a widget tap asked for at cold start (consumed by the splash).
+  String? pendingRoute;
+
   Future<void> init() async {
     if (!_supported) return;
     try {
       await HomeWidget.setAppGroupId(appGroupId);
+      pendingRoute = routeFor(await HomeWidget.initiallyLaunchedFromHomeWidget());
     } catch (e) {
       debugPrint('Home widget init: $e');
     }
   }
+
+  /// Widget taps while the app is already running.
+  Stream<String> get taps => _supported
+      ? HomeWidget.widgetClicked.map(routeFor).where((r) => r != null).cast<String>()
+      : const Stream.empty();
+
+  /// `bhaktimarg://jaap` opens the mala; any other tap opens home.
+  static String? routeFor(Uri? uri) => switch (uri?.host) {
+        'jaap' => '/jaap',
+        null => null,
+        _ => '/home',
+      };
 
   Future<void> updateDarshan({
     required String deityName,

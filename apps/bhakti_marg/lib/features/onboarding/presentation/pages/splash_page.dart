@@ -3,8 +3,10 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../../../app/di/injection.dart';
 import '../../../../app/router/routes.dart';
 import '../../../../core/constants/app_constants.dart';
+import '../../../../core/services/home_widget_service.dart';
 import '../../../../core/theme/app_typography.dart';
 import '../../../../core/theme/divine_colors.dart';
 import '../../../../core/widgets/animated_diya.dart';
@@ -26,7 +28,9 @@ class _SplashPageState extends State<SplashPage> {
     Future.delayed(const Duration(milliseconds: 2400), () {
       if (!mounted) return;
       final done = context.read<SettingsCubit>().state.settings.onboardingComplete;
-      context.go(done ? Routes.home : Routes.onboarding);
+      final fromWidget = sl<HomeWidgetService>().pendingRoute;
+      sl<HomeWidgetService>().pendingRoute = null;
+      context.go(done ? (fromWidget ?? Routes.home) : Routes.onboarding);
     });
   }
 

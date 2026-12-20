@@ -1,3 +1,4 @@
+import 'package:bhakti_marg/core/services/home_widget_service.dart';
 import 'package:bhakti_marg/features/festivals/domain/entities/festival.dart';
 import 'package:bhakti_marg/features/likhit_jaap/data/datasources/likhit_local_data_source.dart';
 import 'package:bhakti_marg/features/likhit_jaap/data/repositories/likhit_repository_impl.dart';
@@ -43,5 +44,11 @@ void main() {
       expect(fest(const []).localName('mr'), 'एफ');
       expect(fest(const []).localName('en'), 'F');
     });
+  });
+
+  test('home-screen widget taps route to the right screen', () {
+    expect(HomeWidgetService.routeFor(Uri.parse('bhaktimarg://jaap')), '/jaap');
+    expect(HomeWidgetService.routeFor(Uri.parse('bhaktimarg://darshan')), '/home');
+    expect(HomeWidgetService.routeFor(null), isNull);
   });
 }

@@ -1,7 +1,10 @@
+import 'dart:async';
+
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../core/constants/app_constants.dart';
+import '../core/services/home_widget_service.dart';
 import '../core/theme/app_theme.dart';
 import '../features/audio_player/presentation/cubit/audio_player_cubit.dart';
 import '../features/auth/presentation/cubit/auth_cubit.dart';
@@ -22,6 +25,19 @@ class BhaktiApp extends StatefulWidget {
 
 class _BhaktiAppState extends State<BhaktiApp> {
   late final _router = AppRouter.create();
+  StreamSubscription<String>? _widgetTaps;
+
+  @override
+  void initState() {
+    super.initState();
+    _widgetTaps = sl<HomeWidgetService>().taps.listen(_router.go);
+  }
+
+  @override
+  void dispose() {
+    _widgetTaps?.cancel();
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
