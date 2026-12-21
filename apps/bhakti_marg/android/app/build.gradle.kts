@@ -20,7 +20,8 @@ if (keystorePropertiesFile.exists()) {
 
 android {
     namespace = "com.bhaktimarg.bhakti_marg"
-    compileSdk = flutter.compileSdkVersion
+    // androidx.core 1.19 and flutter_local_notifications need API 37 to compile.
+    compileSdk = maxOf(37, flutter.compileSdkVersion)
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
